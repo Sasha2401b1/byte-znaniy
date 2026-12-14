@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b2241">
+  <meta name="author" content="Бойко Александр Сергеевич">
+  <title>Тайна затонувших врат · След Гипербореи</title>
+  <meta name="description" content="След Гипербореи. Тайна затонувших врат. Информатика, 5 класс. Компьютерные инструменты подготовки текстов. Бойко Александр Сергеевич">
+  <meta name="robots" content="noindex, nofollow, noimageindex">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../reader/reader.css">
+  <!--SESSION-->
+  <noscript><style>body>header,body>nav,body>dialog{display:none!important}body #comic{display:block;width:min(560px,92vw);min-height:0;padding:24px;border-radius:12px}</style></noscript>
+  <script src="../reader/guard.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 116 0c0 2-3 2-3 4.5M12 17v.2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-big" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="i-small" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15.5 4-8 8 8 8"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m-14 0L19 5"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7M10 6.5v7"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3.5v17L20 12z"/></symbol>
+  </defs></svg>
+  <header><div class="rail">
+    <button id="menu" aria-label="Меню и оглавление" title="Оглавление"><svg><use href="#i-menu"/></svg><span>Оглавление</span></button>
+    <a class="brand" style="text-decoration:none;display:inline-flex;align-items:center;gap:6px" title="В каталог комиксов" href="../../index.html?section=comics#materials"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/></svg>Байт знаний</a>
+    <button id="full" aria-label="На весь экран" title="На весь экран"><span>На весь экран</span><svg><use href="#i-big"/></svg></button>
+  </div></header>
+  <main id="comic" tabindex="-1"><noscript>Для чтения комикса откройте файл в браузере с включённым JavaScript.</noscript></main>
+  <nav aria-label="Чтение"><i id="progress"></i><div class="rail">
+    <button id="prev"><svg><use href="#i-left"/></svg><span>Назад</span></button>
+    <button id="index" aria-label="Выбрать страницу" title="Выбрать страницу"><svg><use href="#i-grid"/></svg><b id="num">1</b><span>/</span>35</button>
+    <button id="next"><span>Читать</span><svg><use href="#i-right"/></svg></button>
+  </div></nav>
+  <div role="status" id="status" class="sr"></div>
+  <dialog id="contents" aria-labelledby="heading-index">
+    <div class="bar"><h2 id="heading-index">Оглавление</h2><button class="x" aria-label="Закрыть оглавление"><svg><use href="#i-close"/></svg></button></div>
+    <div class="settings"><button id="letters" aria-pressed="false">Аа <span>Крупный текст</span></button><button id="textmode" aria-label="Краткое содержание и памятки">Краткое содержание</button><button id="help">Как читать</button></div>
+    <div id="manual" hidden>Коснись кадра или карточки, чтобы рассмотреть их крупнее. Внизу можно перейти к соседнему кадру. Листай страницы свайпом, кнопками или стрелками на клавиатуре. В конце страницы раскрой пояснение или выбери ответ на вопрос. Оглавление сохраняет порядок чтения.</div>
+    <div class="switcher" role="group" aria-label="Выбор раздела оглавления">
+      <button id="pagesTab" aria-pressed="true" aria-controls="list">Страницы · 35</button>
+      <button id="videoTab" hidden aria-pressed="false" aria-controls="movies"><svg aria-hidden="true"><use href="#i-play"/></svg>Видео</button>
+    </div>
+    <div id="list"></div><div id="movies" hidden></div>
+  </dialog>
+  <dialog id="light" aria-labelledby="light-title">
+    <div class="bar"><h2 id="light-title">Просмотр кадра</h2><button id="swap" hidden>Кадр</button><button id="zoom" aria-label="Увеличить"><svg><use href="#i-zoom"/></svg></button><button class="x" aria-label="Закрыть кадр"><svg><use href="#i-close"/></svg></button></div>
+    <div id="view"><div id="art"></div><div id="speech"></div></div>
+    <div id="step"><button id="backShot"><svg><use href="#i-left"/></svg>Назад</button><span id="fraction"></span><button id="clipsIndex" hidden>Все видео</button><button id="nextShot">Дальше<svg><use href="#i-right"/></svg></button></div>
+  </dialog>
+  <dialog id="textview" aria-labelledby="text-title">
+    <div class="bar"><h2 id="text-title">Краткое содержание</h2><button class="x" aria-label="Закрыть текст"><svg><use href="#i-close"/></svg></button></div>
+    <div class="reading" tabindex="0"><article id="page-text-1"><h3>01 · Обложка</h3><p class="spoken">Три огня снова появляются у заснеженной арки. Ребятам предстоит собрать доказательства и подготовить отчёт для профессора.</p><p>Компьютерные инструменты подготовки текстов</p><button type="button" data-read="1">Открыть страницу 1</button></article>
+<article id="page-text-2"><h3>02 · Они появились снова!</h3><p class="spoken">На этот раз друзья успевают зарисовать расположение огней. Три светящиеся точки образуют треугольник.</p><p>Для сравнения наблюдений запиши время, направление и положение каждого огня. Оставь место для рисунка.</p><button type="button" data-read="2">Открыть страницу 2</button></article>
+<article id="page-text-3"><h3>03 · С берега мы не всё увидим</h3><p class="spoken">Профессор уже договорился об экспедиции. У команды появится возможность посмотреть на скалы с моря.</p><p>Запись наблюдения должна точно передавать время, место, условия и то, что удалось увидеть. Тогда результаты можно сравнить.</p><button type="button" data-read="3">Открыть страницу 3</button></article>
+<article id="page-text-4"><h3>04 · На палубе исследовательского судна</h3><p class="spoken">Камеры готовы. Нужно вести записи так, чтобы другие участники экспедиции смогли их прочитать и проверить.</p><p>Компьютерные инструменты подготовки текстов позволяют вводить и исправлять текст, копировать и перемещать фрагменты, менять оформление, добавлять рисунки и таблицы, сохранять и печатать документы.</p><button type="button" data-read="4">Открыть страницу 4</button></article>
+<article id="page-text-5"><h3>05 · Источник света — под водой?!</h3><p class="spoken">В 22:14 над морем появляются три огня. Ребята берутся за камеры и открывают журнал наблюдений.</p><p>Отделяй факт от предположения. Команда увидела три источника света. Их происхождение пока неизвестно.</p><button type="button" data-read="5">Открыть страницу 5</button></article>
+<article id="page-text-6"><h3>06 · Сначала — записать всё!</h3><p class="spoken">В журнал едва не попадает рассказ об инопланетянах. Друзья решают сначала точно записать наблюдение.</p><p>Сохрани время, место и исходные снимки. Если сведений не хватает, напиши «не установлено». Для сохранения записи нажми Ctrl+S.</p><button type="button" data-read="6">Открыть страницу 6</button></article>
+<article id="page-text-7"><h3>07 · Не каждая программа для текста одинакова</h3><p class="spoken">Подёлкин предлагает выбрать программу под задачу. Для короткой записи и отчёта нужны разные возможности.</p><p>Простой текстовый редактор, например Блокнот, подходит для обычного текста. Текстовый процессор, например Word, позволяет работать со стилями, таблицами, иллюстрациями и страницами.</p><button type="button" data-read="7">Открыть страницу 7</button></article>
+<article id="page-text-8"><h3>08 · Выбираем формат отчёта</h3><p class="spoken">Ребята решают оставить рабочий документ для исправлений и приготовить отдельную копию для чтения.</p><p>TXT хранит обычный текст. DOCX и ODT сохраняют оформление и объекты. Для передачи документа с фиксированной вёрсткой подходит формат PDF. Простое переименование файла оставляет его содержимое прежним.</p><button type="button" data-read="8">Открыть страницу 8</button></article>
+<article id="page-text-9"><h3>09 · Знакомимся с Microsoft Word</h3><p class="spoken">Команда открывает журнал в Word. На экране видны лента с командами, линейка и рабочая область.</p><p>В строке заголовка видно имя документа. На ленте команды объединены в группы по вкладкам. Мигающий курсор указывает место ввода. Внизу находятся строка состояния и ползунок масштаба.</p><button type="button" data-read="9">Открыть страницу 9</button></article>
+<article id="page-text-10"><h3>10 · Нужный инструмент — под рукой</h3><p class="spoken">Отчёт ещё совсем короткий, но друзья уже сохраняют его и ищут команды для продолжения работы.</p><p>Ctrl+N создаёт документ, Ctrl+O открывает существующий, Ctrl+S сохраняет изменения, Ctrl+P открывает печать и предварительный просмотр. На вкладке «Вставка» найди рисунки и таблицы.</p><button type="button" data-read="10">Открыть страницу 10</button></article>
+<article id="page-text-11"><h3>11 · Соберём наблюдения в отчёт</h3><p class="spoken">Друзья разбивают материал на разделы. У наблюдений, фотографий и вопросов появляются свои заголовки.</p><p>Поставь курсор в заголовок и выбери стиль «Заголовок 1». Для разделов одного уровня используй одинаковый стиль. Для основного текста подойдёт «Обычный».</p><button type="button" data-read="11">Открыть страницу 11</button></article>
+<article id="page-text-12"><h3>12 · Исправить или оформить?</h3><p class="spoken">В черновике нашли ошибку. После исправления решили выделить важное наблюдение цветом.</p><p>Редактирование меняет содержание текста. Форматирование меняет его внешний вид. Исправление буквы относится к редактированию, выбор полужирного начертания — к форматированию.</p><button type="button" data-read="12">Открыть страницу 12</button></article>
+<article id="page-text-13"><h3>13 · Не только клавиатура</h3><p class="spoken">Старую бумажную запись хотят добавить в отчёт. После распознавания вместо точки в конце появилась единица.</p><p>Текст можно набрать, продиктовать, ввести пером или перенести из другого документа. Оптическое распознавание символов (OCR) превращает изображение текста в редактируемые символы. Обязательно сверь результат с оригиналом.</p><button type="button" data-read="13">Открыть страницу 13</button></article>
+<article id="page-text-14"><h3>14 · Шрифт тоже важен</h3><p class="spoken">Заголовок становится заметнее. Ребята учатся менять вид только нужного фрагмента.</p><p>Сначала выдели текст. На вкладке «Главная» в группе «Шрифт» выбери гарнитуру, размер, начертание и цвет. Цвет текста и цвет выделения меняются разными командами.</p><button type="button" data-read="14">Открыть страницу 14</button></article>
+<article id="page-text-15"><h3>15 · Не пробелами!</h3><p class="spoken">Заголовок нужно поставить посередине строки. Подёлкин останавливает длинную череду пробелов.</p><p>Выравнивание относится к абзацу. В Word для Windows используй Ctrl+E по центру, Ctrl+L по левому краю, Ctrl+R по правому, Ctrl+J по ширине.</p><button type="button" data-read="15">Открыть страницу 15</button></article>
+<article id="page-text-16"><h3>16 · Зачем Word нужна линейка?</h3><p class="spoken">Чтобы оформить начало абзаца, друзья включают линейку.</p><p>На вкладке «Вид» включи линейку. Верхний треугольник слева задаёт отступ первой строки, нижний задаёт выступ. Прямоугольник под ними сдвигает весь абзац слева. Справа отдельный маркер управляет правым отступом.</p><button type="button" data-read="16">Открыть страницу 16</button></article>
+<article id="page-text-17"><h3>17 · Поля и интервалы — для читателя</h3><p class="spoken">Строки отчёта теснятся. Команда настраивает страницу и расстояния между строками.</p><p>Поля отделяют область текста от краёв листа. Отступы определяют положение абзаца внутри этой области. Межстрочный интервал задаёт расстояние между строками. Для расстояния между абзацами есть отдельные параметры «Перед» и «После».</p><button type="button" data-read="17">Открыть страницу 17</button></article>
+<article id="page-text-18"><h3>18 · Так делать не надо</h3><p class="spoken">Друзья включают показ скрытых знаков. Теперь лишние пробелы и пустые абзацы сразу видны.</p><p>Кнопка ¶ показывает непечатаемые знаки. Удали лишние пробелы и пустые абзацы. Настрой отступы, выравнивание и интервалы. Масштаб просмотра меняет размер на экране, сохраняя размеры шрифта в документе.</p><button type="button" data-read="18">Открыть страницу 18</button></article>
+<article id="page-text-19"><h3>19 · Текст можно создать и без Word</h3><p class="spoken">Для быстрых заметок Подёлкин показывает текстовый редактор в терминале. Оформленный отчёт останется в Word.</p><p>Дополнительно. В графическом интерфейсе есть окна и меню. В терминале можно работать с текстовым интерфейсом. У программы есть стандартный ввод stdin, стандартный вывод stdout и поток ошибок stderr.</p><button type="button" data-read="19">Открыть страницу 19</button></article>
+<article id="page-text-20"><h3>20 · Своя папка для экспериментов</h3><p class="spoken">Друзья выделяют отдельное место для пробных записей, чтобы случайно не изменить журнал.</p><p>Дополнительно. В CMD и Bash команда mkdir comic_lab создаёт папку, cd comic_lab переводит в неё. Содержимое папки показывают dir в CMD и ls в Bash. Для чтения report.txt используй type report.txt или cat report.txt соответственно.</p><button type="button" data-read="20">Открыть страницу 20</button></article>
+<article id="page-text-21"><h3>21 · Что скрывает морское дно?</h3><p class="spoken">Утром команда спускает аппарат. В журнале нужно различить показания эхолота и изображение с камеры.</p><p>Эхолот помогает изучать глубину и рельеф. Камера аппарата передаёт изображение. Для каждого наблюдения укажи источник сведений и место. Нумерованный список поможет сохранить порядок действий.</p><button type="button" data-read="21">Открыть страницу 21</button></article>
+<article id="page-text-22"><h3>22 · Слишком ровно для случайности</h3><p class="spoken">На экране видны каменные блоки. Похожи ли они на естественные скалы? Команда сохраняет кадр.</p><p>Выбери «Вставка → Рисунки». Добавь снимок, укажи номер, что на нём видно и откуда он получен. Например, «Рисунок 1. Каменные блоки на дне».</p><button type="button" data-read="22">Открыть страницу 22</button></article>
+<article id="page-text-23"><h3>23 · Ещё одни врата</h3><p class="spoken">На дне появляется арка с похожим орнаментом. Друзья замечают три углубления, расположенные треугольником.</p><p>Зафиксируй координаты, глубину, размеры и символы. Возраст и назначение сооружения ещё неизвестны. В учебной папке знак &gt; направляет вывод в файл с перезаписью, а &gt;&gt; добавляет данные в конец.</p><button type="button" data-read="23">Открыть страницу 23</button></article>
+<article id="page-text-24"><h3>24 · Наблюдения превращаются в отчёт</h3><p class="spoken">Фотографии двух арок помещают рядом. Сходство легче заметить, если сравнивать одинаковые признаки.</p><p>Создай таблицу из трёх столбцов и четырёх строк. Назови столбцы «Признак», «Береговая арка», «Подводная арка». Сопоставь форму, орнамент и среду. Сформулируй вывод отдельно.</p><button type="button" data-read="24">Открыть страницу 24</button></article>
+<article id="page-text-25"><h3>25 · Сможем ли мы отправить отчёт?</h3><p class="spoken">На маяке команда проверяет связь перед отправкой материалов.</p><p>Дополнительно. Команда ping отправляет проверочные запросы. Время ответа измеряется в миллисекундах. Некоторые узлы не отвечают на такие запросы. Если ответа нет, проверь ещё и открытие сайта в браузере.</p><button type="button" data-read="25">Открыть страницу 25</button></article>
+<article id="page-text-26"><h3>26 · По какому пути идут данные?</h3><p class="spoken">Ребята узнают, зачем устройству адрес и какие узлы встречаются на пути сообщения.</p><p>Дополнительно. Для просмотра адресов используют ipconfig в Windows и ip addr в Linux. Команды tracert и traceroute помогают проследить маршрут. Звёздочка означает, что ответ не получен за отведённое время.</p><button type="button" data-read="26">Открыть страницу 26</button></article>
+<article id="page-text-27"><h3>27 · Почему арка под водой?</h3><p class="spoken">Команда пишет профессору, чтобы выяснить, как раньше менялись береговая линия и уровень моря.</p><p>В письме укажи тему, кратко опиши наблюдение, перечисли вопросы и проверь вложения. В отчёте оставь рабочую версию с возможностью правки.</p><button type="button" data-read="27">Открыть страницу 27</button></article>
+<article id="page-text-28"><h3>28 · Две программы и одна труба</h3><p class="spoken">Подёлкин предлагает отобрать строки журнала с нужным словом и сразу их отсортировать.</p><p>Дополнительно. Конвейер передаёт вывод первой программы на вход следующей. В учебном файле signals.txt команда findstr в CMD или grep в Bash отбирает строки с SIGNAL. Команда sort упорядочивает результат.</p><button type="button" data-read="28">Открыть страницу 28</button></article>
+<article id="page-text-29"><h3>29 · Справка вместо угадывания</h3><p class="spoken">Опции одной команды могут различаться в разных системах. Друзья сверяются со справкой.</p><p>Дополнительно. В CMD можно вызвать sort /?, в Bash — sort --help или man sort. Для обратной сортировки в этих примерах используются /R в Windows и -r в Linux.</p><button type="button" data-read="29">Открыть страницу 29</button></article>
+<article id="page-text-30"><h3>30 · Сенсация на далёком Севере</h3><p class="spoken">Из института приходит ответ. Масштаб находки удивляет профессора, но сначала нужен возраст сооружения.</p><p>Запиши наблюдения, гипотезы и план исследования раздельно. Команда планирует отобрать образцы, провести анализ и датирование. Древность комплекса пока не установлена.</p><button type="button" data-read="30">Открыть страницу 30</button></article>
+<article id="page-text-31"><h3>31 · Готовимся к новому выходу</h3><p class="spoken">Каждому образцу присвоят номер. До выхода в море нужен бланк для записей.</p><p>Создай таблицу для номера образца, даты и времени, координат и глубины. Поля для будущих измерений оставь пустыми. Единицы измерения укажи в названиях строк.</p><button type="button" data-read="31">Открыть страницу 31</button></article>
+<article id="page-text-32"><h3>32 · Образцы из глубины</h3><p class="spoken">Первый образец получает номер К01. Ребята надеются, что отложения помогут узнать больше о сооружении.</p><p>Укажи номер, место отбора и описание образца. Предположение о составе требует проверки. После анализа добавь результат в ту же запись, чтобы не потерять связь с образцом.</p><button type="button" data-read="32">Открыть страницу 32</button></article>
+<article id="page-text-33"><h3>33 · Под водой скрывается целый комплекс</h3><p class="spoken">За аркой камера показывает стены и проходы. По отдельным снимкам команда составляет схему.</p><p>Вставь схему рядом со снимком. Пронумеруй иллюстрации и добавь ссылки на них в текст. Для гипотезы о назначении комплекса оставь отдельный раздел.</p><button type="button" data-read="33">Открыть страницу 33</button></article>
+<article id="page-text-34"><h3>34 · Ступени в неизвестность</h3><p class="spoken">Аппарат замечает каменные ступени. Где заканчивается лестница, пока не видно.</p><p>Добавь снимок и точную подпись. Перед отправкой проверь номера рисунков, подписи и выводы. Сохрани рабочий документ и обнови копию для чтения.</p><button type="button" data-read="34">Открыть страницу 34</button></article>
+<article id="page-text-35"><h3>35 · Тайна затонувших врат</h3><p class="spoken">Кто построил эти сооружения? Почему они оказались под водой? Как с ними связаны огни? У команды пока больше вопросов, чем ответов.</p><p>Продолжение следует</p><button type="button" data-read="35">Открыть страницу 35</button></article>
+</div>
+  </dialog>
+  <dialog id="veil" aria-labelledby="veil-title">
+    <strong>След Гипербореи</strong>
+    <h2 id="veil-title">Комикс для чтения</h2>
+    <p>Пожалуйста, не копируйте иллюстрации и не распространяйте их без разрешения автора.</p>
+    <small>© 2026 Бойко А.С. Учебный комикс</small>
+    <button type="button" autofocus>Вернуться к чтению</button>
+  </dialog>
+  <dialog id="again" aria-label="Загрузка комикса"><span></span><div><button id="retry">Повторить</button><button id="dismiss">Закрыть</button></div></dialog>
+  <script src="book.js"></script>
+  <script src="../reader/notes.js"></script>
+  <script src="catalog.js"></script>
+  <script src="../reader/tiles.js"></script>
+  <script src="../reader/reader.js"></script>
+</body>
+</html>

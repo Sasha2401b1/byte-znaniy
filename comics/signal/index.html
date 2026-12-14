@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b2241">
+  <meta name="author" content="Бойко Александр Сергеевич">
+  <title>Последний сигнал · След Гипербореи</title>
+  <meta name="description" content="След Гипербореи. Последний сигнал. Информатика, 5 класс. Ввод текстов. Бойко Александр Сергеевич">
+  <meta name="robots" content="noindex, nofollow, noimageindex">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../reader/reader.css">
+  <!--SESSION-->
+  <noscript><style>body>header,body>nav,body>dialog{display:none!important}body #comic{display:block;width:min(560px,92vw);min-height:0;padding:24px;border-radius:12px}</style></noscript>
+  <script src="../reader/guard.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 116 0c0 2-3 2-3 4.5M12 17v.2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-big" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="i-small" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15.5 4-8 8 8 8"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m-14 0L19 5"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7M10 6.5v7"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3.5v17L20 12z"/></symbol>
+  </defs></svg>
+  <header><div class="rail">
+    <button id="menu" aria-label="Меню и оглавление" title="Оглавление"><svg><use href="#i-menu"/></svg><span>Оглавление</span></button>
+    <a class="brand" style="text-decoration:none;display:inline-flex;align-items:center;gap:6px" title="В каталог комиксов" href="../../index.html?section=comics#materials"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/></svg>Байт знаний</a>
+    <button id="full" aria-label="На весь экран" title="На весь экран"><span>На весь экран</span><svg><use href="#i-big"/></svg></button>
+  </div></header>
+  <main id="comic" tabindex="-1"><noscript>Для чтения комикса откройте файл в браузере с включённым JavaScript.</noscript></main>
+  <nav aria-label="Чтение"><i id="progress"></i><div class="rail">
+    <button id="prev"><svg><use href="#i-left"/></svg><span>Назад</span></button>
+    <button id="index" aria-label="Выбрать страницу" title="Выбрать страницу"><svg><use href="#i-grid"/></svg><b id="num">1</b><span>/</span>27</button>
+    <button id="next"><span>Читать</span><svg><use href="#i-right"/></svg></button>
+  </div></nav>
+  <div role="status" id="status" class="sr"></div>
+  <dialog id="contents" aria-labelledby="heading-index">
+    <div class="bar"><h2 id="heading-index">Оглавление</h2><button class="x" aria-label="Закрыть оглавление"><svg><use href="#i-close"/></svg></button></div>
+    <div class="settings"><button id="letters" aria-pressed="false">Аа <span>Крупный текст</span></button><button id="textmode" aria-label="Краткое содержание и памятки">Краткое содержание</button><button id="help">Как читать</button></div>
+    <div id="manual" hidden>Коснись кадра или карточки, чтобы рассмотреть их крупнее. Внизу можно перейти к соседнему кадру. Листай страницы свайпом, кнопками или стрелками на клавиатуре. В конце страницы раскрой пояснение или выбери ответ на вопрос. Оглавление сохраняет порядок чтения.</div>
+    <div class="switcher" role="group" aria-label="Выбор раздела оглавления">
+      <button id="pagesTab" aria-pressed="true" aria-controls="list">Страницы · 27</button>
+      <button id="videoTab" hidden aria-pressed="false" aria-controls="movies"><svg aria-hidden="true"><use href="#i-play"/></svg>Видео</button>
+    </div>
+    <div id="list"></div><div id="movies" hidden></div>
+  </dialog>
+  <dialog id="light" aria-labelledby="light-title">
+    <div class="bar"><h2 id="light-title">Просмотр кадра</h2><button id="swap" hidden>Кадр</button><button id="zoom" aria-label="Увеличить"><svg><use href="#i-zoom"/></svg></button><button class="x" aria-label="Закрыть кадр"><svg><use href="#i-close"/></svg></button></div>
+    <div id="view"><div id="art"></div><div id="speech"></div></div>
+    <div id="step"><button id="backShot"><svg><use href="#i-left"/></svg>Назад</button><span id="fraction"></span><button id="clipsIndex" hidden>Все видео</button><button id="nextShot">Дальше<svg><use href="#i-right"/></svg></button></div>
+  </dialog>
+  <dialog id="textview" aria-labelledby="text-title">
+    <div class="bar"><h2 id="text-title">Краткое содержание</h2><button class="x" aria-label="Закрыть текст"><svg><use href="#i-close"/></svg></button></div>
+    <div class="reading" tabindex="0"><article id="page-text-1"><h3>01 · Обложка</h3><p class="spoken">Каменные ступени уходят в темноту. Пока исследователи готовят погружение, друзья собирают снимки и ведут журнал.</p><p>Ввод текстов</p><button type="button" data-read="1">Открыть страницу 1</button></article>
+<article id="page-text-2"><h3>02 · Куда ведут ступени?</h3><p class="spoken">Красотка и Подёлкин прилетают в университет. Профессор ждёт снимки, записи и фотографии с маяка.</p><p>Сверяй записи со снимками. Какую часть лестницы удалось увидеть? Где она заканчивается, пока неизвестно.</p><button type="button" data-read="2">Открыть страницу 2</button></article>
+<article id="page-text-3"><h3>03 · Как проверить снимки?</h3><p class="spoken">Коллеги подозревают монтаж. Друзья запрашивают оригиналы и открывают новый документ в Word.</p><p>Ввод текста — запись последовательности символов в документ. Введи заголовок «Наблюдения у маяка». На вкладке «Главная» включи ¶. Знак конца абзаца уже есть в пустом документе.</p><button type="button" data-read="3">Открыть страницу 3</button></article>
+<article id="page-text-4"><h3>04 · Три абзаца. Сколько нажатий?</h3><p class="spoken">В отчёте будут заголовок, время наблюдения и вопрос об огнях.</p><p>Набери «Наблюдения у маяка», нажми Enter, введи «В 22:14 мы увидели три огня.», нажми Enter и добавь «Куда они исчезли?». Нажми Ctrl+S и сохрани документ под именем Маяк_5А.docx.</p><button type="button" data-read="4">Открыть страницу 4</button></article>
+<article id="page-text-5"><h3>05 · Куда попали буквы?</h3><p class="spoken">Красотка печатает, но в докладе буквы не появляются. Курсор всё ещё в поле поиска.</p><p>Фокус ввода показывает, какая часть окна принимает нажатия клавиш. Нажми Ctrl+F и введи «огня». Закрой поиск, щёлкни по тексту и найди мигающий курсор. Ctrl+Z отменяет последнее действие.</p><button type="button" data-read="5">Открыть страницу 5</button></article>
+<article id="page-text-6"><h3>06 · Одно слово меняет дело</h3><p class="spoken">На двух снимках разные арки. В докладе нужно уточнить, о какой из них идёт речь.</p><p>В предложении «На снимке видна арка» поставь курсор перед словом «арка». Набери «подводная» и один пробел. Проверь расстояния между словами.</p><button type="button" data-read="6">Открыть страницу 6</button></article>
+<article id="page-text-7"><h3>07 · Почему исчезло слово?</h3><p class="spoken">Вместо целого слова осталась одна буква. Друзья замечают выделенный фрагмент.</p><p>При обычных настройках ввод заменяет выделенный текст. Для отмены нажми Ctrl+Z. В режиме вставки символы справа от курсора сдвигаются, в режиме замены новые буквы занимают их место.</p><button type="button" data-read="7">Открыть страницу 7</button></article>
+<article id="page-text-8"><h3>08 · Ночная съёмка</h3><p class="spoken">Чтобы отличить записи с разных камер, друзья добавляют в журнал обозначение CAM1.</p><p>В Windows нажми Win+Пробел, выбери английскую раскладку, набери CAM1 и верни русскую. Для заглавных букв удерживай Shift. В зависимости от настроек могут также работать Ctrl+Shift или Alt+Shift.</p><button type="button" data-read="8">Открыть страницу 8</button></article>
+<article id="page-text-9"><h3>09 · Три огня над бухтой</h3><p class="spoken">В журнале важно точно записать время. Друзья проверяют, как напечатать номер и двоеточие.</p><p>В стандартной русской раскладке Shift+3 даёт №, Shift+6 даёт двоеточие, Shift+7 — вопросительный знак. Набери «Запись № 3 (маяк). Время — 22:14. Видны огни? Да, все три!».</p><button type="button" data-read="9">Открыть страницу 9</button></article>
+<article id="page-text-10"><h3>10 · А где третий?</h3><p class="spoken">На двух фотографиях видно только два огня. Как записать вопрос так, чтобы его смысл был понятен?</p><p>Точка, запятая, вопросительный и восклицательный знаки примыкают к предыдущему слову. Кавычки и скобки прилегают к заключённому в них тексту. Сравни «Ты видел снимок „Маяк“?» и «Кадр „Где третий?“ (камера № 1)».</p><button type="button" data-read="10">Открыть страницу 10</button></article>
+<article id="page-text-11"><h3>11 · За скалой или перед ней?</h3><p class="spoken">Может быть, третий огонь скрылся за скалой? Для описания направления нужны два похожих знака.</p><p>В слове «северо-восток» дефис пишется без пробелов. В предложении «Северо-восток — направление съёмки» тире отделено пробелами. При переносе из бумажного журнала восстанови разделённое слово.</p><button type="button" data-read="11">Открыть страницу 11</button></article>
+<article id="page-text-12"><h3>12 · Два вечера. Одно место</h3><p class="spoken">На распечатке ребята совмещают вершины. Для сравнения нужно точно указать ширину снимка.</p><p>Неразрывный пробел удерживает рядом части записи, например 15 см или № 5. В Word для Windows нажми Ctrl+Shift+Пробел между числом и единицей измерения.</p><button type="button" data-read="12">Открыть страницу 12</button></article>
+<article id="page-text-13"><h3>13 · Какого знака не хватает?</h3><p class="spoken">Шесть серий, по четыре снимка в каждой. Для расчёта нужен знак умножения.</p><p>Чтобы записать 6 × 4 = 24, вставь × через «Вставка → Символ». В Word для Windows можно набрать 00D7, выделить эти четыре символа и нажать Alt+X. Знак × отличается от буквы х.</p><button type="button" data-read="13">Открыть страницу 13</button></article>
+<article id="page-text-14"><h3>14 · Что означают буквы в коде?</h3><p class="spoken">Для карты нужен знак градуса. У него тоже есть свой код.</p><p>В Word набери 00B0 и нажми Alt+X. Получится °. В шестнадцатеричной записи после 9 идут A, B, C, D, E, F со значениями от 10 до 15. Число 00B0 равно 176 в десятичной системе, а 00F7 равно 247. Запоминать коды не нужно.</p><button type="button" data-read="14">Открыть страницу 14</button></article>
+<article id="page-text-15"><h3>15 · Что между снимками?</h3><p class="spoken">Между двумя кадрами всего пять секунд. Когда в запись добавляют слова, конец строки уезжает вниз.</p><p>Word переносит слова автоматически. Для разделения текста на два абзаца поставь курсор перед началом второго, убери лишний пробел и нажми Enter. Чтобы объединить абзацы, в начале второго нажми Backspace и при необходимости добавь пробел.</p><button type="button" data-read="15">Открыть страницу 15</button></article>
+<article id="page-text-16"><h3>16 · Камера не моргнула</h3><p class="spoken">Камера работала без перерыва, пока огни сближались. Две строки подписи должны оставаться одним абзацем.</p><p>Shift+Enter начинает новую строку внутри абзаца. Enter создаёт следующий абзац. Ctrl+Enter вставляет разрыв страницы. Включи ¶ и сравни знаки.</p><button type="button" data-read="16">Открыть страницу 16</button></article>
+<article id="page-text-17"><h3>17 · Второй наблюдатель</h3><p class="spoken">В 22:14 на судне тоже видели огни. Ребята сверяют две записи.</p><p>После слов «Маяк» и «Судно» нажми Tab и введи время 22:14. При показе непечатаемых знаков стрелка вправо обозначает табуляцию, точка посередине — обычный пробел.</p><button type="button" data-read="17">Открыть страницу 17</button></article>
+<article id="page-text-18"><h3>18 · Скала с другой стороны</h3><p class="spoken">С корабля огонь виден справа от скалы. При наборе следующей записи вдруг появляется цифра 2.</p><p>Word может автоматически начать нумерованный список после «1.» и пробела. Enter продолжает список. Ещё одно нажатие в пустом пункте завершает его. Нежелательное автоматическое изменение можно отменить через Ctrl+Z.</p><button type="button" data-read="18">Открыть страницу 18</button></article>
+<article id="page-text-19"><h3>19 · Одна буква — и смысл другой</h3><p class="spoken">Вместо слова «свет» появилось слово «цвет». Проверка правописания молчит.</p><p>Оба слова есть в словаре. Сверяй запись по смыслу. Во фразе «Три огня.» два слова, семь букв, одна точка и один пробел. Всего девять знаков с пробелом.</p><button type="button" data-read="19">Открыть страницу 19</button></article>
+<article id="page-text-20"><h3>20 · Линии пересеклись!</h3><p class="spoken">Друзья совмещают направления наблюдений. Линии указывают на лестницу, которую снял робот.</p><p>Сохрани Маяк_5А.docx сочетанием Ctrl+S. Через «Сохранить как» создай Маяк_5А_2.docx. Добавь вывод в копию и сравни файлы. Дополнительно. Для просмотра log.txt в CMD используй type log.txt, в Bash — cat log.txt.</p><button type="button" data-read="20">Открыть страницу 20</button></article>
+<article id="page-text-21"><h3>21 · Доклад принят!</h3><p class="spoken">Профессор отправляет экспедицию к лестнице. Пока готовят батискаф, девочки зовут класс на выставку.</p><p>Набери объявление «Выставка „Мир бумаги“». Отдельным абзацем напиши «Сделаем макет маяка по снимкам экспедиции. Кто принесёт картон и линейку длиной 20 см?». В третьем абзаце размести две строки — «Место встречи — кабинет № 5» и «Начало в 14 часов». Сохрани файл Выставка.docx.</p><button type="button" data-read="21">Открыть страницу 21</button></article>
+<article id="page-text-22"><h3>22 · Последняя проверка</h3><p class="spoken">Перед спуском каждый занят своим делом. Сверь объявление с образцом.</p><p>Включи ¶. Должно получиться три абзаца, два неразрывных пробела и один разрыв строки между местом и временем встречи. Сохрани и снова открой документ.</p><button type="button" data-read="22">Открыть страницу 22</button></article>
+<article id="page-text-23"><h3>23 · Начинаем погружение</h3><p class="spoken">Батискаф идёт вниз. Фломастер остаётся на судне и ведёт журнал.</p><p>В новом документе набери «Погружение № 1». Нажми Enter один раз и введи «На борту батискафа двое взрослых и двое ребят.». Проверь два знака ¶ и сохрани Журнал_5А.docx.</p><button type="button" data-read="23">Открыть страницу 23</button></article>
+<article id="page-text-24"><h3>24 · Последний сигнал</h3><p class="spoken">Вместо голоса в наушниках слышен шум. Фломастер записывает последние слова пилота.</p><p>В конце журнала нажми Enter. Набери «Последнее сообщение», нажми Shift+Enter и запиши дословно — «Дошли до площадки. Начинаем осмотр». Проверь, что обе строки образуют один абзац, и нажми Ctrl+S.</p><button type="button" data-read="24">Открыть страницу 24</button></article>
+<article id="page-text-25"><h3>25 · Три часа тишины</h3><p class="spoken">Команда раз за разом вызывает батискаф. Проходит третий час. Начинаются поиски.</p><p>Для каждой строки создай новый абзац. Запиши время и сообщение — «1 ч   Ответа нет.», «2 ч   Связи нет.», «3 ч   Начали поиск.». Между цифрой и «ч» поставь неразрывный пробел, после «ч» нажми Tab. При включённой кнопке ¶ проверь три стрелки табуляции.</p><button type="button" data-read="25">Открыть страницу 25</button></article>
+<article id="page-text-26"><h3>26 · На поверхности!</h3><p class="spoken">Батискаф найден. С палубы видны повреждённые винты. Причину ещё предстоит выяснить.</p><p>Сохрани журнал. Через «Сохранить как» создай Журнал_5А_2.docx. В конце копии нажми Enter и запиши одним абзацем «Батискаф на поверхности. Винты погнуты.». Сохрани копию. Сравни документы через Ctrl+O.</p><button type="button" data-read="26">Открыть страницу 26</button></article>
+<article id="page-text-27"><h3>27 · Где экипаж?</h3><p class="spoken">Люк открыт. Внутри батискафа никого нет. Куда исчезли ребята и взрослые?</p><p>Продолжение следует</p><button type="button" data-read="27">Открыть страницу 27</button></article>
+</div>
+  </dialog>
+  <dialog id="veil" aria-labelledby="veil-title">
+    <strong>След Гипербореи</strong>
+    <h2 id="veil-title">Комикс для чтения</h2>
+    <p>Пожалуйста, не копируйте иллюстрации и не распространяйте их без разрешения автора.</p>
+    <small>© 2026 Бойко А.С. Учебный комикс</small>
+    <button type="button" autofocus>Вернуться к чтению</button>
+  </dialog>
+  <dialog id="again" aria-label="Загрузка комикса"><span></span><div><button id="retry">Повторить</button><button id="dismiss">Закрыть</button></div></dialog>
+  <script src="book.js"></script>
+  <script src="../reader/notes.js"></script>
+  <script src="catalog.js"></script>
+  <script src="../reader/tiles.js"></script>
+  <script src="../reader/reader.js"></script>
+</body>
+</html>
