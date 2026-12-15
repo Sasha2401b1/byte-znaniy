@@ -7,7 +7,7 @@
  const all=$$('.card'), catalog=$('#materials'), grades=$$('.grade');
  const names={it:'Информатика',tech:'Труд (технология)',project:'Индивидуальный проект',comics:'Комиксы'};
  const plain=e=>!(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||e.button>0);
- let section='',grade='',query='',onlySaved=false,limit=6,timer;
+ let format='',section='',grade='',query='',onlySaved=false,limit=12,timer;
  const readSaved=()=>{try{return new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{return new Set()}};
  let saved=readSaved();
  const message=t=>{
@@ -111,11 +111,11 @@
    suggested.hidden=false;
  }
  q.oninput=suggestions;q.onfocus=suggestions;
- erase.onclick=()=>{q.value='';q.focus();suggestions();if(home&&query){query='';limit=6;render();setURL(true)}};
+ erase.onclick=()=>{q.value='';q.focus();suggestions();if(home&&query){query='';limit=12;render();setURL(true)}};
  if(!home)return;
  const more=$('.more'),empty=$('#empty');
  function render(){
-    const available=all.filter(el=>(!section||el.dataset.section===section)&&(!onlySaved||saved.has(el.dataset.id)));
+    const available=all.filter(el=>(!section||el.dataset.section===section||el.dataset.subject===section)&&(!onlySaved||saved.has(el.dataset.id)));
     const gradeSet=new Set(available.map(el=>el.dataset.grade));
     if(!gradeSet.has(grade))grade='';
     grades.forEach(b=>{
@@ -125,20 +125,37 @@
     });
     $('.grades').hidden=!available.length;
     $('.grades').classList.toggle('limited',gradeSet.size<7);
+    $('.courses').hidden=onlySaved||!['5','6'].includes(grade);
+    for(const b of $$('[data-course]')) b.setAttribute('aria-pressed',String(b.dataset.course===(section==='comics'?'':section)));
     const matches=new Set(query?find(query):all);
-    const filtered=available.filter(el=>(!grade||el.dataset.grade===grade)&&matches.has(el));
-    const visible=new Set(filtered.slice(0,limit));
+    const eligible=available.filter(el=>(!grade||el.dataset.grade===grade)&&matches.has(el));
+    const kinds=new Set(eligible.map(el=>el.dataset.kind));
+    if(!kinds.has(format))format='';
+    for(const b of $$('[data-kindpick]')){
+      b.hidden=!!b.dataset.kindpick&&!kinds.has(b.dataset.kindpick);
+      b.setAttribute('aria-pressed',String(format===b.dataset.kindpick));
+    }
+    const filtered=eligible.filter(el=>!format||el.dataset.kind===format);
+    if(!grade&&!query&&!onlySaved&&!format&&!section){
+      const picks=['5-it-info','6-it-info-process','5-it-keyboard','5-tech-technology','6-tech-models','6-tech-workshop','5-it-input','6-it-concept','steps','5-tech-board-work','6-tech-phone-stand','6-it-silence'];
+      const priority=el=>{const n=picks.indexOf(el.dataset.id);return n<0?100:n};
+      filtered.sort((a,b)=>priority(a)-priority(b));
+    }
+    const visible=new Set(filtered.slice(0,grade?filtered.length:limit));
     all.forEach(el=>el.hidden=!visible.has(el));
-    $('#count').textContent='Найдено материалов — '+filtered.length;
-    $('#title').textContent=onlySaved?'Закладки':query?'Результаты поиска':names[section]||'Все материалы';
-    $('#home-link').classList.toggle('current',!(section||grade||query||onlySaved));
+    const grid=$('.catalog-list');
+    const showing=$$('.card').filter(c=>!c.hidden);
+    if([...visible].some((el,i)=>showing[i]!==el))for(const el of visible)grid.append(el);
+    $('#count').textContent='Материалов · '+filtered.length;
+    $('#title').textContent=onlySaved?'Закладки':query?'Результаты поиска':names[section]||(grade?grade+' класс':'Все материалы');
+    $('#home-link').classList.toggle('current',!(section||grade||query||onlySaved||format));
     $('#catalog-link').classList.toggle('current',!onlySaved&&section!=='comics'&&!!(section||grade||query));
     $('#comic-link').classList.toggle('current',section==='comics');
     savedLink.classList.toggle('active',onlySaved);
-    $('.clear-section').hidden=!(section||grade||query||onlySaved);
+    $('.clear-section').hidden=!(section||grade||query||onlySaved||format);
     $('#search-summary').hidden=!query;
     $('#search-summary span').textContent='«'+query+'» · '+filtered.length;
-    more.hidden=filtered.length<=limit;
+    more.hidden=!!grade||filtered.length<=limit;
     empty.hidden=filtered.length>0;
     empty.classList.toggle('for-saved',onlySaved);
     $('#empty h3').textContent=onlySaved?'Закладок пока нет':'Ничего не найдено';
@@ -149,34 +166,37 @@
  }
  function setURL(replace=false){
    const url=new URL(location.href);
-   ['q','grade','section','saved','show'].forEach(s=>url.searchParams.delete(s));
+   ['q','grade','section','saved','show','format'].forEach(s=>url.searchParams.delete(s));
+   if(format)url.searchParams.set('format',format);
    if(query)url.searchParams.set('q',query);
    if(grade)url.searchParams.set('grade',grade);
    if(section)url.searchParams.set('section',section);
    if(onlySaved)url.searchParams.set('saved','1');
-   if(limit>6)url.searchParams.set('show',limit);
+   if(limit>12)url.searchParams.set('show',limit);
    url.hash='materials';
    if(url.href!==location.href)try{history[replace?'replaceState':'pushState'](null,'',url)}catch{}
  }
  function sync(){
    const p=new URLSearchParams(location.search);
-   onlySaved=p.get('saved')==='1';
+   format=p.get('format')||'';onlySaved=p.get('saved')==='1';
    query=(p.get('q')||'').trim().slice(0,96);
    const name=p.get('section');
    section=!onlySaved&&Object.hasOwn(names,name)?name:'';
    grade=p.get('grade')||'';
-   limit=Math.max(6,Math.min(all.length,parseInt(p.get('show'))||6));
+   limit=Math.max(12,Math.min(all.length,parseInt(p.get('show'))||12));
    q.value=query;erase.hidden=!query;close();render();
  }
  function display(next='',savedOnly=false,term=''){
     const fromGrade=grade;
-    section=next;onlySaved=savedOnly;limit=6;query=term;
-    grade=next&&fromGrade&&all.some(c=>c.dataset.grade===fromGrade&&c.dataset.section===next)?fromGrade:'';
+    format='';section=next;onlySaved=savedOnly;limit=12;query=term;
+    grade=next&&fromGrade&&all.some(c=>c.dataset.grade===fromGrade&&(c.dataset.section===next||c.dataset.subject===next))?fromGrade:'';
     q.value=term;erase.hidden=!term;
     close();render();setURL();
     catalog.scrollIntoView();
  }
- grades.forEach(b=>b.onclick=()=>{grade=b.dataset.grade;limit=6;render();setURL();catalog.scrollIntoView()});
+ $$('[data-course]').forEach(b=>b.onclick=()=>{section=b.dataset.course;format='';limit=12;render();setURL();catalog.scrollIntoView()});
+ $$('[data-kindpick]').forEach(b=>b.onclick=()=>{format=b.dataset.kindpick;limit=12;render();setURL();catalog.scrollIntoView()});
+ grades.forEach(b=>b.onclick=()=>{grade=b.dataset.grade;limit=12;render();setURL();catalog.scrollIntoView()});
  $$('#empty .reset,.clear-section,#search-summary button').forEach(b=>b.onclick=()=>display());
  search.onsubmit=e=>{e.preventDefault();const term=q.value.trim();q.blur();display('',false,term)};
  $$('[data-pick]').forEach(el=>el.onclick=e=>{
@@ -186,12 +206,19 @@
  savedLink.onclick=e=>{if(plain(e)){e.preventDefault();display('',!onlySaved)}};
  more.onclick=()=>{
    const previous=all.filter(c=>!c.hidden);
-   limit+=6;render();setURL(true);
-   const first=all.find(c=>!c.hidden&&!previous.includes(c));
+   limit+=12;render();setURL(true);
+   const first=$$('.card').find(c=>!c.hidden&&!previous.includes(c));
    first?.querySelector('h3 a').focus({preventScroll:true});
    if(first&&first.getBoundingClientRect().top>innerHeight*.84)first.scrollIntoView({block:'start'});
  };
  function resume(){
+   for(const c of all){
+     if(!c.dataset.pages)continue;
+     const a=c.querySelector('.read'),url=c.querySelector('h3 a').href;
+     try{const n=Number(localStorage.getItem('byteznaniy-'+c.dataset.id+'-v1-page'));
+     const on=Number.isInteger(n)&&n>1&&n<Number(c.dataset.pages);
+     a.href=url+(on?'#p'+n:'');a.lastChild.textContent=on?'Продолжить · '+n:'Читать'}catch{}
+   }
    const a=$('#featured-read');
    try{
      const n=Number(localStorage.getItem('byteznaniy-steps-v1-page'));
