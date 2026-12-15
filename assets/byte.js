@@ -9,7 +9,9 @@
  const plain=e=>!(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||e.button>0);
  let format='',section='',grade='',query='',onlySaved=false,limit=12,timer;
  const readSaved=()=>{try{return new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{return new Set()}};
- let saved=readSaved();
+ const validIDs=new Set(all.map(c=>c.dataset.id));
+ const currentSaved=()=>new Set([...readSaved()].filter(id=>!home||validIDs.has(id)));
+ let saved=currentSaved();
  const message=t=>{
    clearTimeout(timer);
    $('#toast').textContent=t;
@@ -137,7 +139,7 @@
     }
     const filtered=eligible.filter(el=>!format||el.dataset.kind===format);
     if(!grade&&!query&&!onlySaved&&!format&&!section){
-      const picks=['5-it-info','6-it-info-process','5-it-keyboard','5-tech-technology','6-tech-models','6-tech-workshop','5-it-input','6-it-concept','steps','5-tech-board-work','6-tech-phone-stand','6-it-silence'];
+      const picks=['5-it-info','6-it-info-process','5-it-keyboard','5-tech-technology','6-tech-models','6-it-devices','5-it-input','6-it-concept','steps','5-tech-board-work','6-tech-phone-stand','6-it-silence'];
       const priority=el=>{const n=picks.indexOf(el.dataset.id);return n<0?100:n};
       filtered.sort((a,b)=>priority(a)-priority(b));
     }
@@ -231,6 +233,6 @@
  }
  sync();resume();
  window.addEventListener('popstate',sync);
- window.addEventListener('pageshow',()=>{saved=readSaved();bookmarks();resume();render()});
- window.addEventListener('storage',e=>{if(e.key===KEY){saved=readSaved();bookmarks();render()}});
+ window.addEventListener('pageshow',()=>{saved=currentSaved();bookmarks();resume();render()});
+ window.addEventListener('storage',e=>{if(e.key===KEY){saved=currentSaved();bookmarks();render()}});
 })();
