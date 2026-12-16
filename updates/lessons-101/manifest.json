@@ -1,5 +1,21 @@
 [
   {
+    "id": "pdf-tech-6-029-lesson",
+    "title": "Блюда из молока. Оценка качества продуктов по описаниям",
+    "topic": "Блюда из молока. Оценка качества продуктов по описаниям",
+    "grade": 6,
+    "subject": "tech",
+    "kind": "n",
+    "type": "Конспект",
+    "entry": "materials/trud/06/029/lesson.pdf",
+    "format": "pdf",
+    "pages": 4,
+    "lessonNumber": "29",
+    "bytes": 1068435,
+    "sha256": "e4df9c854b8b552b9968e45d42f2395bbd60966300951b1da476728fcaf454a6",
+    "assets": []
+  },
+  {
     "id": "pdf-tech-7-001-lesson",
     "title": "Дизайн и технологии. Профессии в дизайне",
     "topic": "Дизайн и технологии. Профессии в дизайне",
@@ -432,6 +448,22 @@
     "assets": []
   },
   {
+    "id": "pdf-tech-7-028-lesson",
+    "title": "Сборка конструкции по технологической карте проекта",
+    "topic": "Сборка конструкции по технологической карте проекта",
+    "grade": 7,
+    "subject": "tech",
+    "kind": "n",
+    "type": "Конспект",
+    "entry": "materials/trud/07/028/lesson.pdf",
+    "format": "pdf",
+    "pages": 4,
+    "lessonNumber": "28",
+    "bytes": 923267,
+    "sha256": "6709f991363dc809274a8bfd92ea1c24f8d877b130f22505b245eb17ba040e1a",
+    "assets": []
+  },
+  {
     "id": "pdf-tech-8-001-lesson",
     "title": "Управление в экономике и производстве",
     "topic": "Управление в экономике и производстве",
@@ -619,8 +651,8 @@
     "format": "pdf",
     "pages": 5,
     "lessonNumber": "14",
-    "bytes": 269229,
-    "sha256": "76e90dfa3287ab17248ef5dd5d3c505be663874fa31a92da4de4ea0bd9dd3967",
+    "bytes": 1433119,
+    "sha256": "8e27f30a773c79876201fe5b714044f4d90bb983a7031eb55eace355809fcc10",
     "assets": [],
     "classLabel": "8-А"
   },
@@ -636,8 +668,8 @@
     "format": "pdf",
     "pages": 5,
     "lessonNumber": "14",
-    "bytes": 269228,
-    "sha256": "13d4034a3bef0846c9019bf9481a8cf4d99b0a19d6ff59ebf8862519de31fb3e",
+    "bytes": 1433108,
+    "sha256": "ca19b9465df9f0aa543da252837d8b31aa54832305dd430d414e379717118370",
     "assets": [],
     "classLabel": "8-Б",
     "variantOf": "pdf-tech-8-014-class-a"
@@ -878,8 +910,8 @@
     "format": "pdf",
     "pages": 5,
     "lessonNumber": "15",
-    "bytes": 278642,
-    "sha256": "3776816bbe6e87d9eceb3be90d3b11c568721d3e357715fe36f42e2cab9b4e6d",
+    "bytes": 1638571,
+    "sha256": "a399ebffb2294bf3b5f381f51789813fae77b03fb3245f955ba80f7e691e6497",
     "assets": []
   },
   {
@@ -1086,8 +1118,8 @@
     "format": "pdf",
     "pages": 5,
     "lessonNumber": "14",
-    "bytes": 281881,
-    "sha256": "9d9e4298ef9f67d2a720bed028149988ff8c125d99d0efb94c2d4723068ac7e7",
+    "bytes": 1477441,
+    "sha256": "c61617ad96e59c17c8cbdf2985c542fcd8a597885a630297eef3127837e6bb69",
     "assets": []
   },
   {
@@ -1344,6 +1376,22 @@
     "lessonNumber": "13",
     "bytes": 168069,
     "sha256": "571cf61ce775e9170136d5810fde8c0e8f9713c315790428d4192cd4d7441b05",
+    "assets": []
+  },
+  {
+    "id": "pdf-it-8-014-lesson",
+    "title": "Свойства алгоритма и способы его записи",
+    "topic": "Свойства алгоритма и способы его записи",
+    "grade": 8,
+    "subject": "it",
+    "kind": "n",
+    "type": "Конспект",
+    "entry": "materials/informatika/08/014/lesson.pdf",
+    "format": "pdf",
+    "pages": 3,
+    "lessonNumber": "14",
+    "bytes": 546147,
+    "sha256": "483139ae207493f959d948484a2e6b8d8f687ca5e02e4eb59c1b4ecb43730515",
     "assets": []
   },
   {
