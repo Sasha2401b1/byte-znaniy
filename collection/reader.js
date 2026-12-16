@@ -38,7 +38,7 @@ function scale(){
 async function show(n){
  n=Math.max(1,Math.min(count,Math.round(Number(n)||1)));
  let token=++serial;
- if(page&&page!==n){list[page-1].hidden=true;list[page-1].querySelector('.picture').replaceChildren()}
+ if(page&&page!==n){list[page-1].hidden=true;list[page-1].querySelector('.picture').textContent=''}
  page=n;field.value=n;prev.disabled=n===1;go.disabled=n===count;
  progress.value=n;progress.setAttribute('aria-label','Страница '+page+' из '+count);
  const article=list[n-1],picture=article.querySelector('.picture');
@@ -61,7 +61,7 @@ async function show(n){
   }
   await Promise.all(pieces.map(x=>x.decode()));
   if(token!==serial)return;
-  picture.replaceChildren(...pieces);status.textContent='';
+  picture.textContent='';picture.append(...pieces);status.textContent='';
   for(const k of packs.keys())if(Math.abs(parseInt(k)-g)>1)packs.delete(k);
  }catch{if(token===serial){status.textContent='Не удалось загрузить страницу.';$('#again').hidden=false}}
 }
@@ -87,3 +87,22 @@ const last=e.changedTouches[0],dx=last.clientX-start.clientX;if(Math.abs(dx)>65&
 function fromHash(){show(parseInt(location.hash.slice(2))||read(position,1))}
 window.addEventListener('hashchange',fromHash);fromHash();
 })();
+
+// В старых WebView у сетки с фрагментами нет собственной высоты.
+if (!window.CSS || !CSS.supports('aspect-ratio', '4 / 3')) {
+  const sizeSheet = () => {
+    const sheet = document.querySelector('.sheet:not([hidden])');
+    if (!sheet) return;
+    const frame = sheet.querySelector('.picture');
+    const ratio = parseFloat(sheet.style.getPropertyValue('--ratio'));
+    if (frame && ratio > 0) frame.style.height = (frame.clientWidth / ratio) + 'px';
+  };
+  if (window.ResizeObserver) {
+    const observer = new ResizeObserver(() => requestAnimationFrame(sizeSheet));
+    document.querySelectorAll('.sheet').forEach(s => observer.observe(s));
+  }
+  const changes = new MutationObserver(sizeSheet);
+  changes.observe(document.getElementById('rail'), {childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});
+  window.addEventListener('resize',sizeSheet);
+  sizeSheet();
+}

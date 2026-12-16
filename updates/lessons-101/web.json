@@ -1,0 +1,6079 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "pdf-tech-6-029-lesson",
+      "title": "Блюда из молока. Оценка качества продуктов по описаниям",
+      "topic": "Блюда из молока. Оценка качества продуктов по описаниям",
+      "grade": 6,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "29",
+      "order": 29,
+      "entry": "collection/pdf-tech-6-029-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-e3/b2396e29067251b4437d2.js",
+        "media/course-d7/96baedd17a871caeefcbd.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-001-lesson",
+      "title": "Дизайн и технологии. Профессии в дизайне",
+      "topic": "Дизайн и технологии. Профессии в дизайне",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 2,
+      "lessonNumber": "1",
+      "order": 1,
+      "entry": "collection/pdf-tech-7-001-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-89/fd1b1dd4de8ff0de3af45.js",
+        "media/course-fb/f7b70a9f98b9bda32d0fb.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-002-lesson",
+      "title": "Дизайн-проект разделочной доски",
+      "topic": "Дизайн-проект разделочной доски",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 8,
+      "lessonNumber": "2",
+      "order": 2,
+      "entry": "collection/pdf-tech-7-002-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-e6/0e0d90952968a30a6693e.js",
+        "media/course-c2/9f5d9afe3d13f4b457b1a.js",
+        "media/course-80/08221171ab6048db8f585.js",
+        "media/course-7a/58f498c69df09e36ccb85.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-003-lesson",
+      "title": "Цифровые технологии и управление производством",
+      "topic": "Цифровые технологии и управление производством",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "3",
+      "order": 3,
+      "entry": "collection/pdf-tech-7-003-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-9f/64e7a63f768af040bd055.js",
+        "media/course-c8/03fb33aee52e930ac4be2.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-004-lesson",
+      "title": "Практикум. Цифровые технологии на производстве",
+      "topic": "Практикум. Цифровые технологии на производстве",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 4,
+      "lessonNumber": "4",
+      "order": 4,
+      "entry": "collection/pdf-tech-7-004-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-29/b0feddb433fd8890259ce.js",
+        "media/course-de/67419c480ec06a0fe8dda.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-005-lesson",
+      "title": "Конструкторская документация. Сборочный чертёж",
+      "topic": "Конструкторская документация. Сборочный чертёж",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 9,
+      "lessonNumber": "5",
+      "order": 5,
+      "entry": "collection/pdf-tech-7-005-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-b6/e3c61964195978e8760ca.js",
+        "media/course-6e/d986cdf0fd46086f735c3.js",
+        "media/course-cb/b9db3534c4d98b617f481.js",
+        "media/course-a4/f889b4e1404703d2728ec.js",
+        "media/course-71/f4093059da6e29277f954.js",
+        "media/course-61/293345e5028635e253f72.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-006-lesson",
+      "title": "Как читать сборочные чертежи",
+      "topic": "Как читать сборочные чертежи",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 9,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-tech-7-006-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-ee/eff2e9914255c8519a1ed.js",
+        "media/course-85/044196fe54083cb55ef3c.js",
+        "media/course-37/7e8959608ac8f8800f128.js",
+        "media/course-53/5a970b8d42558065f0386.js",
+        "media/course-8b/172f91312aefa508daffc.js",
+        "media/course-91/74df369b540e7088db9b9.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-007-lesson",
+      "title": "Системы автоматизированного проектирования. КОМПАС-3D",
+      "topic": "Системы автоматизированного проектирования. КОМПАС-3D",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 12,
+      "lessonNumber": "7",
+      "order": 7,
+      "entry": "collection/pdf-tech-7-007-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-5a/bb6a16bf1222b6a2df6d1.js",
+        "media/course-5e/347d2906935b2c498b5cd.js",
+        "media/course-7d/c61a48d7ed287000f90a6.js",
+        "media/course-f8/dfe1f3208c9b3249eac8a.js",
+        "media/course-79/1da5423f8794ab5649170.js",
+        "media/course-8a/a56c726dd69fc313a74c1.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-008-lesson",
+      "title": "Практикум. Создание чертежа в САПР",
+      "topic": "Практикум. Создание чертежа в САПР",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 10,
+      "lessonNumber": "8",
+      "order": 8,
+      "entry": "collection/pdf-tech-7-008-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-58/bed2e6b30267c8fa5cb93.js",
+        "media/course-09/b146e6f251abea0a72cdc.js",
+        "media/course-f5/6b30067ac48ca6eea9383.js",
+        "media/course-b3/8c12e02b62d423e99a6cf.js",
+        "media/course-60/65f75ee2cd24fd65ea03e.js",
+        "media/course-45/4eec6e7ca29d6e9654a95.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-009-lesson",
+      "title": "Построение геометрических фигур в САПР",
+      "topic": "Построение геометрических фигур в САПР",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 13,
+      "lessonNumber": "9",
+      "order": 9,
+      "entry": "collection/pdf-tech-7-009-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-82/dbb43450e3531479b3c79.js",
+        "media/course-bf/391b01f8d1f98df21b51e.js",
+        "media/course-9b/5811c3c217d14402ff9b6.js",
+        "media/course-88/103555ab2020d416087e3.js",
+        "media/course-48/738c95120fe627085c8c1.js",
+        "media/course-2d/c98ee2f0e20700d67ec56.js",
+        "media/course-ba/5170cee960695c09d7677.js",
+        "media/course-db/7fd47bde44dc94aad2c77.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-010-lesson",
+      "title": "Практикум. Геометрические фигуры в КОМПАС-3D",
+      "topic": "Практикум. Геометрические фигуры в КОМПАС-3D",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 6,
+      "lessonNumber": "10",
+      "order": 10,
+      "entry": "collection/pdf-tech-7-010-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-82/4d9254a6a091059289fd5.js",
+        "media/course-e5/c3e4318d2161f0d63fb15.js",
+        "media/course-49/7fa23322edbb2f74d0b05.js",
+        "media/course-54/75052470877248c029484.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-011-lesson",
+      "title": "Чертёж детали и сборочный чертёж",
+      "topic": "Чертёж детали и сборочный чертёж",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 9,
+      "lessonNumber": "11",
+      "order": 11,
+      "entry": "collection/pdf-tech-7-011-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-5d/65d5a52abee625e5a0b9e.js",
+        "media/course-54/d01eb5ad7e9d30a4a6a65.js",
+        "media/course-46/5b3926a4d71bfe8e21e30.js",
+        "media/course-e3/793de0f5495852d3f98c4.js",
+        "media/course-f7/3ef2ef35245a1ecca4266.js",
+        "media/course-fb/565dfc175e5ce140d8859.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-012-lesson",
+      "title": "Профессии, связанные с черчением",
+      "topic": "Профессии, связанные с черчением",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "12",
+      "order": 12,
+      "entry": "collection/pdf-tech-7-012-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-2b/e782ed9a0782ab12060ac.js",
+        "media/course-9e/0f4d4d137faa75ab1100f.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-013-lesson",
+      "title": "Виды и свойства моделей. 3D-моделирование и макетирование",
+      "topic": "Виды и свойства моделей. 3D-моделирование и макетирование",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "13",
+      "order": 13,
+      "entry": "collection/pdf-tech-7-013-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-55/42af99bb79632106beb27.js",
+        "media/course-09/022e47714c27cb7d5e905.js",
+        "media/course-08/fc5bc8b2b337050e360b8.js",
+        "media/course-41/80b764d6fe6c1bf94ee88.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-014-lesson",
+      "title": "Типы макетов. Эскиз домика",
+      "topic": "Типы макетов. Эскиз домика",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "14",
+      "order": 14,
+      "entry": "collection/pdf-tech-7-014-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-e2/894fe64746e0a593a4005.js",
+        "media/course-32/3bbc6438d9baf75a1ae71.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-015-lesson",
+      "title": "Развёртка деталей макета. Графическая документация",
+      "topic": "Развёртка деталей макета. Графическая документация",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "15",
+      "order": 15,
+      "entry": "collection/pdf-tech-7-015-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-60/91880d89e8eaafb822ba0.js",
+        "media/course-0b/acb632661c91d3d76b250.js",
+        "media/course-a5/ff1896794a9b9d08be9dc.js",
+        "media/course-7a/3358a9ebd0706bc4d6dc4.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-016-lesson",
+      "title": "Практикум. Черчение развёртки",
+      "topic": "Практикум. Черчение развёртки",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 4,
+      "lessonNumber": "16",
+      "order": 16,
+      "entry": "collection/pdf-tech-7-016-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-22/c939b8efa6804500178f5.js",
+        "media/course-2a/cb4885610e4a7579708a1.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1584,
+          1122
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-017-lesson",
+      "title": "Объёмные модели и инструменты КОМПАС-3D",
+      "topic": "Объёмные модели и инструменты КОМПАС-3D",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "17",
+      "order": 17,
+      "entry": "collection/pdf-tech-7-017-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-8e/eea135f4829aac2023ea5.js",
+        "media/course-99/56ff5dc9bbe9fd13ed407.js",
+        "media/course-e1/eb508000bfb018271ea75.js",
+        "media/course-09/3ee24cfa82c24fcb1fd49.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-018-lesson",
+      "title": "Практикум. Объёмная модель макета и развёртка",
+      "topic": "Практикум. Объёмная модель макета и развёртка",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 4,
+      "lessonNumber": "18",
+      "order": 18,
+      "entry": "collection/pdf-tech-7-018-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-24/aca9731fb509559330e50.js",
+        "media/course-0c/ae317e663ac74f07ce8d5.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-019-lesson",
+      "title": "Редактирование модели в компьютерной программе",
+      "topic": "Редактирование модели в компьютерной программе",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "19",
+      "order": 19,
+      "entry": "collection/pdf-tech-7-019-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-00/0bc5fb1e4ad8de1cae6cc.js",
+        "media/course-7e/731c211281aebbd666a4f.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-020-lesson",
+      "title": "Практикум. Редактирование чертежа модели",
+      "topic": "Практикум. Редактирование чертежа модели",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 4,
+      "lessonNumber": "20",
+      "order": 20,
+      "entry": "collection/pdf-tech-7-020-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-53/82d0d00b99b6062810a19.js",
+        "media/course-4f/e9b690b2378c17a33a00e.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-021-lesson",
+      "title": "Приёмы макетирования. Профессии в сфере 3D-печати",
+      "topic": "Приёмы макетирования. Профессии в сфере 3D-печати",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "21",
+      "order": 21,
+      "entry": "collection/pdf-tech-7-021-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-9d/3d5b50d22c1ba9b90a5ee.js",
+        "media/course-f6/4d46928284d2f7b758416.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-022-lesson",
+      "title": "Сборка деталей и оценка качества макета",
+      "topic": "Сборка деталей и оценка качества макета",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 5,
+      "lessonNumber": "22",
+      "order": 22,
+      "entry": "collection/pdf-tech-7-022-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-88/2c9a471f7ee937af4c952.js",
+        "media/course-34/d59170161ac68f58ae2da.js",
+        "media/course-85/1ad1b3f5e5429c4e30308.js",
+        "media/course-2e/3b516f1fbe05470fbd812.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-023-lesson",
+      "title": "Конструкционные и композиционные материалы",
+      "topic": "Конструкционные и композиционные материалы",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "23",
+      "order": 23,
+      "entry": "collection/pdf-tech-7-023-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-71/eef1c13f09031799a3d92.js",
+        "media/course-11/57d0a4446cbf5e575f068.js",
+        "media/course-c8/bb529d764403a79719518.js",
+        "media/course-1e/a19521946ffaf9a181c21.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-024-lesson",
+      "title": "Проект изделия. Обоснование и анализ ресурсов",
+      "topic": "Проект изделия. Обоснование и анализ ресурсов",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "24",
+      "order": 24,
+      "entry": "collection/pdf-tech-7-024-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-ec/daba90b3cf778bae6c16f.js",
+        "media/course-2f/9dc78e2a2f11a052b5040.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-025-lesson",
+      "title": "Механическая обработка конструкционных материалов",
+      "topic": "Механическая обработка конструкционных материалов",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "25",
+      "order": 25,
+      "entry": "collection/pdf-tech-7-025-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-d6/90264ce6cdce33ee7f27d.js",
+        "media/course-da/7c7d75d5d31ccbe1e21fc.js",
+        "media/course-62/6aa32e7fda1c259a1c6a7.js",
+        "media/course-88/856e81414d1f4f942f78b.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-026-lesson",
+      "title": "Технологическая карта проекта",
+      "topic": "Технологическая карта проекта",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 5,
+      "lessonNumber": "26",
+      "order": 26,
+      "entry": "collection/pdf-tech-7-026-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-6e/47570b0f64e798b279231.js",
+        "media/course-54/476d977c0c48b34df1674.js",
+        "media/course-67/c34c0fb6e0cc402f98594.js",
+        "media/course-c0/7bf64b76d7c386008666d.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-027-lesson",
+      "title": "Механическая обработка металлов на станках",
+      "topic": "Механическая обработка металлов на станках",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "27",
+      "order": 27,
+      "entry": "collection/pdf-tech-7-027-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-24/e61683e87ec31bbd7cf5c.js",
+        "media/course-b8/0810c3abb1f6ba9f40e27.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-7-028-lesson",
+      "title": "Сборка конструкции по технологической карте проекта",
+      "topic": "Сборка конструкции по технологической карте проекта",
+      "grade": 7,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "28",
+      "order": 28,
+      "entry": "collection/pdf-tech-7-028-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-d7/2c2a235a19a6425906c4c.js",
+        "media/course-fb/fbeebdd50c586e3739fe0.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-001-lesson",
+      "title": "Управление в экономике и производстве",
+      "topic": "Управление в экономике и производстве",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "1",
+      "order": 1,
+      "entry": "collection/pdf-tech-8-001-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-23/de400fcd8b55bbf26e853.js",
+        "media/course-1b/0ba06676e7aeaaa812b08.js",
+        "media/course-3d/f1994cdbfc6b8ee628298.js",
+        "media/course-05/e1c17d7ae293f60988d5f.js"
+      ],
+      "dimensions": [
+        [
+          1584,
+          1122
+        ],
+        [
+          1584,
+          1122
+        ],
+        [
+          1584,
+          1122
+        ],
+        [
+          1584,
+          1122
+        ],
+        [
+          1584,
+          1122
+        ],
+        [
+          1584,
+          1122
+        ],
+        [
+          1584,
+          1122
+        ],
+        [
+          1584,
+          1122
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-002-lesson",
+      "title": "Инновации на производстве",
+      "topic": "Инновации на производстве",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "2",
+      "order": 2,
+      "entry": "collection/pdf-tech-8-002-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-33/8883a1f2486c7fd42eb74.js",
+        "media/course-84/249683ecf9e74a7ec166e.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-003-lesson",
+      "title": "Рынок труда и трудовые ресурсы",
+      "topic": "Рынок труда и трудовые ресурсы",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 9,
+      "lessonNumber": "3",
+      "order": 3,
+      "entry": "collection/pdf-tech-8-003-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-eb/b41b2bbee00eeed1915b2.js",
+        "media/course-87/a1b7ce84696544d4393ba.js",
+        "media/course-03/dbc633a23c7b990d476b3.js",
+        "media/course-18/ed38d62f3c30309ded5b2.js",
+        "media/course-77/09c0205e7dc7a3b04c014.js",
+        "media/course-3b/7152c8c71b737e1499828.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-005-lesson",
+      "title": "Построение трёхмерных моделей в САПР. Профессии",
+      "topic": "Построение трёхмерных моделей в САПР. Профессии",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 10,
+      "lessonNumber": "5",
+      "order": 5,
+      "entry": "collection/pdf-tech-8-005-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-c6/918b31c3ab6ebd6ac89d1.js",
+        "media/course-1a/ad03c04a0e7865fcd795c.js",
+        "media/course-24/946f3a5b40e4065d6e2dd.js",
+        "media/course-fe/2e3598d19d807183538a6.js",
+        "media/course-12/6c2beaccfd9dcdab326b1.js",
+        "media/course-df/10169f7d380bc392ea121.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-006-lesson",
+      "title": "Модели и моделирование в САПР",
+      "topic": "Модели и моделирование в САПР",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-tech-8-006-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-29/a7dad1d9fb45621977501.js",
+        "media/course-d8/debaf2658d899bc31ac95.js",
+        "media/course-23/f7a6345db21d6edb1cfe0.js",
+        "media/course-98/93246ff582463c6de85e5.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-008-lesson",
+      "title": "Практикум. Чертёж цилиндра по трёхмерной модели",
+      "topic": "Практикум. Чертёж цилиндра по трёхмерной модели",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 3,
+      "lessonNumber": "8",
+      "order": 8,
+      "entry": "collection/pdf-tech-8-008-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-d5/b5b14c1cc0a6fd616083e.js",
+        "media/course-17/53fe8bdbe22432613e6bb.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-009-lesson",
+      "title": "Прототипирование и сферы его применения",
+      "topic": "Прототипирование и сферы его применения",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 2,
+      "lessonNumber": "9",
+      "order": 9,
+      "entry": "collection/pdf-tech-8-009-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-d6/b64b4fa452ed37d327213.js",
+        "media/course-db/18f7ca6e3900a5a5769de.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-010-lesson",
+      "title": "Технологии создания визуальных моделей",
+      "topic": "Технологии создания визуальных моделей",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "10",
+      "order": 10,
+      "entry": "collection/pdf-tech-8-010-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-da/961986ca9fd80081bca62.js",
+        "media/course-d7/3f2eddf84f9d0202e8dd1.js",
+        "media/course-ae/25df34695ee58b0a056b2.js",
+        "media/course-fb/6f811f1ea814a3ad08730.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-011-lesson",
+      "title": "Виды прототипов и технология 3D-печати",
+      "topic": "Виды прототипов и технология 3D-печати",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "11",
+      "order": 11,
+      "entry": "collection/pdf-tech-8-011-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-2a/e8f5736e78a83818bea41.js",
+        "media/course-81/3ec5fdf00884bc554c4cb.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-012-lesson",
+      "title": "Проект прототипа. Обоснование и анализ ресурсов",
+      "topic": "Проект прототипа. Обоснование и анализ ресурсов",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "12",
+      "order": 12,
+      "entry": "collection/pdf-tech-8-012-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-f2/b59503181cabc450daf17.js",
+        "media/course-a7/aac1bc64dc29bd90a5f43.js",
+        "media/course-a1/2e7bdb9abda84ca232709.js",
+        "media/course-aa/80714d26153179cbcf60f.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-013-lesson",
+      "title": "Виды 3D-принтеров и эскиз прототипа",
+      "topic": "Виды 3D-принтеров и эскиз прототипа",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "13",
+      "order": 13,
+      "entry": "collection/pdf-tech-8-013-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-dd/c38f8c9f7b2d096c26663.js",
+        "media/course-08/c0c5c9a0e2f818ce3c7d0.js",
+        "media/course-86/d60e302456f92989edf8e.js",
+        "media/course-9f/e68e4e78aeda7a69a8053.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-8-014-class-a",
+      "title": "Устройство 3D-принтера. Рабочий рисунок прототипа",
+      "topic": "Устройство 3D-принтера. Рабочий рисунок прототипа",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "14",
+      "order": 14,
+      "entry": "collection/pdf-tech-8-014-class-a.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-d6/67c3baad945c84ba26583.js",
+        "media/course-ad/4f6d86399bec0f30f1739.js",
+        "media/course-52/1f57a0a3d4ea4cd5f73bc.js",
+        "media/course-1f/3fba961f261649a394701.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ],
+      "classLabel": "8-А",
+      "variants": [
+        {
+          "id": "pdf-tech-8-014-class-b",
+          "title": "Устройство 3D-принтера. Рабочий рисунок прототипа",
+          "topic": "Устройство 3D-принтера. Рабочий рисунок прототипа",
+          "grade": 8,
+          "subject": "tech",
+          "kind": "n",
+          "type": "Конспект",
+          "pages": 5,
+          "lessonNumber": "14",
+          "order": 14,
+          "entry": "collection/pdf-tech-8-014-class-b.html",
+          "format": "tiled-html-v1",
+          "textMode": false,
+          "assets": [
+            "media/course-d6/67c3baad945c84ba26583.js",
+            "media/course-cc/4a8cb4480f633902f687a.js",
+            "media/course-52/1f57a0a3d4ea4cd5f73bc.js",
+            "media/course-76/0028e96a1ac982273a883.js"
+          ],
+          "dimensions": [
+            [
+              1120,
+              1584
+            ],
+            [
+              1120,
+              1584
+            ],
+            [
+              1120,
+              1584
+            ],
+            [
+              1120,
+              1584
+            ],
+            [
+              1120,
+              1584
+            ]
+          ],
+          "classLabel": "8-Б"
+        }
+      ]
+    },
+    {
+      "id": "pdf-tech-9-001-lesson",
+      "title": "Предприниматель и предпринимательство",
+      "topic": "Предприниматель и предпринимательство",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 2,
+      "lessonNumber": "1",
+      "order": 1,
+      "entry": "collection/pdf-tech-9-001-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-8d/0050e8e8ca971879fd484.js",
+        "media/course-b7/926a1f9a62f0bb95930e2.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-002-lesson",
+      "title": "Практикум. Анализ предпринимательской среды",
+      "topic": "Практикум. Анализ предпринимательской среды",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 3,
+      "lessonNumber": "2",
+      "order": 2,
+      "entry": "collection/pdf-tech-9-002-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-c4/7e3dc425797ffa05b61c8.js",
+        "media/course-d2/81c262b251a40a64f9c91.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-003-lesson",
+      "title": "Бизнес-планирование. Разработка бизнес-плана",
+      "topic": "Бизнес-планирование. Разработка бизнес-плана",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "3",
+      "order": 3,
+      "entry": "collection/pdf-tech-9-003-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-a1/b54cc0b7df630d1f5786b.js",
+        "media/course-fd/60744228fe9944b470f09.js",
+        "media/course-50/11a9089143c50255e6a9f.js",
+        "media/course-c8/3fa948c549d67e9e39e48.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-004-lesson",
+      "title": "Идеи для технологического предпринимательства",
+      "topic": "Идеи для технологического предпринимательства",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 11,
+      "lessonNumber": "4",
+      "order": 4,
+      "entry": "collection/pdf-tech-9-004-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-84/278b7b4b9938f886533eb.js",
+        "media/course-4e/2f4342c2898c4544cf980.js",
+        "media/course-5a/d58dd4f5f26c8a7fe40e2.js",
+        "media/course-bf/2b6adbb855c0e2083089e.js",
+        "media/course-df/7e1ab31ec67e0afb8b59b.js",
+        "media/course-fb/98a499dfd4580f620bd61.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-005-lesson",
+      "title": "Объёмные модели в САПР",
+      "topic": "Объёмные модели в САПР",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "5",
+      "order": 5,
+      "entry": "collection/pdf-tech-9-005-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-ac/febaa3a9500ba94a4c9f0.js",
+        "media/course-82/d1e7e9276041b3d34d4fd.js",
+        "media/course-b8/30f489c2a1f3f7cc98ae4.js",
+        "media/course-4f/6c887defeffe162b66adb.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-006-lesson",
+      "title": "Практикум. 3D-модель детали «Вилка» в КОМПАС-3D",
+      "topic": "Практикум. 3D-модель детали «Вилка» в КОМПАС-3D",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 9,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-tech-9-006-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-1e/825152a0f9f1bf0e99079.js",
+        "media/course-71/d304cc01b64cec2efba33.js",
+        "media/course-68/c6da76f60234c0e3bf54e.js",
+        "media/course-dc/75430424b6ac0129c0af2.js",
+        "media/course-f3/d56e6fffd29b9a0a45944.js",
+        "media/course-77/ecc67c3fcce28f9af104c.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-007-lesson",
+      "title": "Разрезы и сечения на чертеже в КОМПАС-3D",
+      "topic": "Разрезы и сечения на чертеже в КОМПАС-3D",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "7",
+      "order": 7,
+      "entry": "collection/pdf-tech-9-007-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-7a/4372b49c11864d789878f.js",
+        "media/course-bc/eda59989b70c21cd5ed32.js",
+        "media/course-30/3411ad841c3e04924ad62.js",
+        "media/course-ec/71e24e236d3196d7312c5.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-008-lesson",
+      "title": "Профессии, связанные с проектированием в САПР",
+      "topic": "Профессии, связанные с проектированием в САПР",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "8",
+      "order": 8,
+      "entry": "collection/pdf-tech-9-008-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-84/6c1cbdf18e0ffadc4600c.js",
+        "media/course-33/0c387fe79a95bbfc95116.js",
+        "media/course-9b/7e163f479f0c0a3a254f1.js",
+        "media/course-27/019846447d3625a54ae28.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-009-lesson",
+      "title": "Аддитивные технологии и прототипирование",
+      "topic": "Аддитивные технологии и прототипирование",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "9",
+      "order": 9,
+      "entry": "collection/pdf-tech-9-009-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-90/77fa310b295b95322c119.js",
+        "media/course-f9/28b49c16d83975c923e47.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-010-lesson",
+      "title": "Применение трёхмерного сканирования",
+      "topic": "Применение трёхмерного сканирования",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "10",
+      "order": 10,
+      "entry": "collection/pdf-tech-9-010-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-14/4b0c9133a18e2c8e5809f.js",
+        "media/course-ee/f9e2cf078ef83f01b08bd.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-011-lesson",
+      "title": "Технологии обратного проектирования",
+      "topic": "Технологии обратного проектирования",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "11",
+      "order": 11,
+      "entry": "collection/pdf-tech-9-011-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-7b/a49b1092b67c921880516.js",
+        "media/course-62/eb0e43af950280e28e24d.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-012-lesson",
+      "title": "Моделирование узлов манипулятора робота",
+      "topic": "Моделирование узлов манипулятора робота",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "12",
+      "order": 12,
+      "entry": "collection/pdf-tech-9-012-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-b3/32ce1ec80c70326da1a5b.js",
+        "media/course-8e/ef58d427fe0b84392f4fd.js",
+        "media/course-13/2f3b1c472c26e0f6d133e.js",
+        "media/course-98/d6bc4a0810aed93f8e61a.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-013-lesson",
+      "title": "Моделирование сложных объектов",
+      "topic": "Моделирование сложных объектов",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "13",
+      "order": 13,
+      "entry": "collection/pdf-tech-9-013-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-4c/d64455bbfc08f3bccf27b.js",
+        "media/course-6b/216f16f5e68e0e2e9157a.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-014-lesson",
+      "title": "3D-печать. Настройки и расчёт слоёв в тетради",
+      "topic": "3D-печать. Настройки и расчёт слоёв в тетради",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "14",
+      "order": 14,
+      "entry": "collection/pdf-tech-9-014-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-19/edf32520ae18cab330193.js",
+        "media/course-a6/a1740cd5c4fe0d6bf60c9.js",
+        "media/course-dd/f1331be322f67749702fb.js",
+        "media/course-fc/920309a073b6712aab1e1.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-tech-9-015-lesson",
+      "title": "Подготовка к 3D-печати и обработка детали. Разбор по схемам",
+      "topic": "Подготовка к 3D-печати и обработка детали. Разбор по схемам",
+      "grade": 9,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "15",
+      "order": 15,
+      "entry": "collection/pdf-tech-9-015-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-bf/e12e22c5b0270d70d3b1e.js",
+        "media/course-5d/f9731eb32f49c577fb34e.js",
+        "media/course-99/e2688f44a90d58c6ccb4f.js",
+        "media/course-2f/1198601b12062b78cff26.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-001-lesson",
+      "title": "Компьютер и правила безопасной работы",
+      "topic": "Компьютер и правила безопасной работы",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "1",
+      "order": 1,
+      "entry": "collection/pdf-it-7-001-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-01/a8955596df7c4db087ba8.js",
+        "media/course-37/117fa584870281143f187.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-002-lesson",
+      "title": "История и развитие компьютеров",
+      "topic": "История и развитие компьютеров",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "2",
+      "order": 2,
+      "entry": "collection/pdf-it-7-002-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-0a/46d658815b30f9917e5fb.js",
+        "media/course-00/605c3e18fb1e3a5a11c08.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-003-lesson",
+      "title": "Программное обеспечение и правовая охрана данных",
+      "topic": "Программное обеспечение и правовая охрана данных",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "3",
+      "order": 3,
+      "entry": "collection/pdf-it-7-003-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-bc/cd8129d5c672ea39f32a3.js",
+        "media/course-65/94130db736ac481447a75.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-004-lesson",
+      "title": "Файлы и папки. Основные операции",
+      "topic": "Файлы и папки. Основные операции",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 11,
+      "lessonNumber": "4",
+      "order": 4,
+      "entry": "collection/pdf-it-7-004-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-46/267fdf5f275fe3af6c97d.js",
+        "media/course-4e/591e82936930dea27734b.js",
+        "media/course-4d/b46d9af5fd3377a286e96.js",
+        "media/course-18/070c242382379f4c7b3cb.js",
+        "media/course-bf/6f129d7e3a22aaf6e3e75.js",
+        "media/course-65/12bf09bac0d6b352f1382.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-005-lesson",
+      "title": "Архивация данных и программы-архиваторы",
+      "topic": "Архивация данных и программы-архиваторы",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "5",
+      "order": 5,
+      "entry": "collection/pdf-it-7-005-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-10/73a8c9da3c987ccd8eed7.js",
+        "media/course-88/e5f30645eb9bbfcc77354.js",
+        "media/course-89/9389e690bd52fb7f1bcc8.js",
+        "media/course-50/b5fa2e7cde3614e0f01ca.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-006-lesson",
+      "title": "Компьютерные вирусы и антивирусные программы",
+      "topic": "Компьютерные вирусы и антивирусные программы",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 4,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-it-7-006-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-d1/06fc0f96f11c2202c9e6a.js",
+        "media/course-d2/113bc8ef4e13030536fcb.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-007-lesson",
+      "title": "Компьютерные сети. Поиск информации в Интернете",
+      "topic": "Компьютерные сети. Поиск информации в Интернете",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "7",
+      "order": 7,
+      "entry": "collection/pdf-it-7-007-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-14/7b769782478a79e9ae591.js",
+        "media/course-90/9edd58b5b181717c0ff14.js",
+        "media/course-65/9574911417b57e833e5ab.js",
+        "media/course-01/d35d547c82c4d8432f247.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-009-lesson",
+      "title": "Информация и данные",
+      "topic": "Информация и данные",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "9",
+      "order": 9,
+      "entry": "collection/pdf-it-7-009-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-0c/d602757380e7fd6595094.js",
+        "media/course-92/74067442ff859350f8baa.js",
+        "media/course-c0/0741ecf4e1f90809ac0e5.js",
+        "media/course-b9/34f72f55097490acf3e15.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-010-lesson",
+      "title": "Информационные процессы",
+      "topic": "Информационные процессы",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "10",
+      "order": 10,
+      "entry": "collection/pdf-it-7-010-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-a4/54ae5a3cb8d63699dbaf6.js",
+        "media/course-5f/209820831a0057fe4f655.js",
+        "media/course-c3/c6c920cf89585c618caa2.js",
+        "media/course-a3/ec484f9ffeb87a220369e.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-011-lesson",
+      "title": "Естественные и формальные языки. Алфавиты",
+      "topic": "Естественные и формальные языки. Алфавиты",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "11",
+      "order": 11,
+      "entry": "collection/pdf-it-7-011-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-9f/2c89e50f6ec95196204dd.js",
+        "media/course-bb/367a1cc8d5e61fb5914ea.js",
+        "media/course-b6/88b53f1e1dba1761fdaf8.js",
+        "media/course-49/4dd77aa38b739de374953.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-012-lesson",
+      "title": "Двоичный алфавит и кодирование символов",
+      "topic": "Двоичный алфавит и кодирование символов",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "12",
+      "order": 12,
+      "entry": "collection/pdf-it-7-012-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-a0/0b0e62328472ea63bfa72.js",
+        "media/course-f8/1bb757c4c0de8beaf4622.js",
+        "media/course-0d/7effd004f910c8fd37332.js",
+        "media/course-36/d679599d9957cb7fd52fa.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-013-lesson",
+      "title": "Представление текста в двоичном алфавите",
+      "topic": "Представление текста в двоичном алфавите",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "13",
+      "order": 13,
+      "entry": "collection/pdf-it-7-013-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-ef/018947f8ec583cfdeec33.js",
+        "media/course-d5/561b252bfb1c5d29796a5.js",
+        "media/course-12/c1164a026ccbaf6c88152.js",
+        "media/course-31/f4254b5e5ac6c97b92ad4.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-7-014-lesson",
+      "title": "Единицы измерения информации и скорости передачи данных",
+      "topic": "Единицы измерения информации и скорости передачи данных",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "14",
+      "order": 14,
+      "entry": "collection/pdf-it-7-014-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-2b/2d812468e524ee0da489a.js",
+        "media/course-fa/841a61a5082254e9be4a5.js",
+        "media/course-48/e6155f32792e257f3f01a.js",
+        "media/course-40/92eb15c6e30096ca19e8d.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-001-lesson",
+      "title": "Непозиционные и позиционные системы счисления",
+      "topic": "Непозиционные и позиционные системы счисления",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "1",
+      "order": 1,
+      "entry": "collection/pdf-it-8-001-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-b3/7438849f16905cd4cb05d.js",
+        "media/course-31/453bf6b75c50b670a7abb.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-002-lesson",
+      "title": "Развёрнутая форма записи числа",
+      "topic": "Развёрнутая форма записи числа",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "2",
+      "order": 2,
+      "entry": "collection/pdf-it-8-002-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-f0/24192b9980a1ee1bf4b98.js",
+        "media/course-f0/0a73219bf2a54dee502cf.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-003-lesson",
+      "title": "Двоичная система счисления и арифметические операции",
+      "topic": "Двоичная система счисления и арифметические операции",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "3",
+      "order": 3,
+      "entry": "collection/pdf-it-8-003-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-18/4ff4bb47c5d2b4704c453.js",
+        "media/course-3f/78bd96d3438f84ac1c2ee.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-004-lesson",
+      "title": "Восьмеричная система счисления",
+      "topic": "Восьмеричная система счисления",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "4",
+      "order": 4,
+      "entry": "collection/pdf-it-8-004-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-dd/5c689fc81df870b7fa267.js",
+        "media/course-1a/a6683e5c00fe7f898eff0.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-005-lesson",
+      "title": "Шестнадцатеричная система счисления",
+      "topic": "Шестнадцатеричная система счисления",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 10,
+      "lessonNumber": "5",
+      "order": 5,
+      "entry": "collection/pdf-it-8-005-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-0d/21a6ed41f42522cd53087.js",
+        "media/course-a8/49bbb387a78372981aaef.js",
+        "media/course-d0/9d7fb332762b4698cd577.js",
+        "media/course-1e/e87cab0b099c8f1aaa786.js",
+        "media/course-90/972f3aac9bfad8029e06e.js",
+        "media/course-f4/9fb28196f5662ab452249.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-006-lesson",
+      "title": "Системы счисления. Повторение",
+      "topic": "Системы счисления. Повторение",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 22,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-it-8-006-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-6a/594ee959d68727ee3418e.js",
+        "media/course-c0/3825ff358b200e0cb204c.js",
+        "media/course-c1/fc7d1e055ac21c136a2f7.js",
+        "media/course-19/b52c3daaeab5ee99e1452.js",
+        "media/course-10/22c41ab85323f01056d1b.js",
+        "media/course-95/36d50c406dc8069fbce26.js",
+        "media/course-9b/ec0b7d17a51f09ba0c1ae.js",
+        "media/course-49/387f4e1c0eb924ea80d0a.js",
+        "media/course-4e/293be86d484b0058d4f5a.js",
+        "media/course-bb/a028ad44059243007daa0.js",
+        "media/course-36/2b622fed8fa303130fc6b.js",
+        "media/course-df/b5eb6521699d7842abfe7.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-006-variant-1",
+      "title": "Контрольная работа по системам счисления. Вариант 1",
+      "topic": "Контрольная работа по системам счисления. Вариант 1",
+      "grade": 8,
+      "subject": "it",
+      "kind": "test",
+      "type": "Контрольная работа",
+      "pages": 2,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-it-8-006-variant-1.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-87/1e6fa899788c4a9dd53bc.js",
+        "media/course-8c/359a8d126e10fd1961917.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-006-variant-2",
+      "title": "Контрольная работа по системам счисления. Вариант 2",
+      "topic": "Контрольная работа по системам счисления. Вариант 2",
+      "grade": 8,
+      "subject": "it",
+      "kind": "test",
+      "type": "Контрольная работа",
+      "pages": 2,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-it-8-006-variant-2.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-b5/355b258d7b321384baf0d.js",
+        "media/course-28/8f8f8a9bd7245ea6b5ad5.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-007-lesson",
+      "title": "Логические высказывания",
+      "topic": "Логические высказывания",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "7",
+      "order": 7,
+      "entry": "collection/pdf-it-8-007-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-1f/3f4e71876dc53fcf31f5a.js",
+        "media/course-8a/79616113c9e396f3f0fbb.js",
+        "media/course-77/7f1e8e4682f87d6416cce.js",
+        "media/course-8b/1db9aa88a44374f9f1d15.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-008-lesson",
+      "title": "Логические операции И, ИЛИ, НЕ",
+      "topic": "Логические операции И, ИЛИ, НЕ",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "8",
+      "order": 8,
+      "entry": "collection/pdf-it-8-008-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-ea/c9368758ea314bc2aa7c9.js",
+        "media/course-8c/487f3099dfd7ae4c3a29f.js",
+        "media/course-e6/cd597c3394551655f2092.js",
+        "media/course-1f/2622acd322a35828e544c.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-009-lesson",
+      "title": "Истинность составного высказывания",
+      "topic": "Истинность составного высказывания",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "9",
+      "order": 9,
+      "entry": "collection/pdf-it-8-009-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-db/3651d743c3af1123acd80.js",
+        "media/course-70/4d77ca0361c80ff805f9e.js",
+        "media/course-23/e22302529e825a98956d9.js",
+        "media/course-7f/3142ef68fb40cd8c72cb6.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-010-lesson",
+      "title": "Таблицы истинности",
+      "topic": "Таблицы истинности",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 10,
+      "lessonNumber": "10",
+      "order": 10,
+      "entry": "collection/pdf-it-8-010-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-79/efeedfb451891ef135866.js",
+        "media/course-fb/97ac891ac6a9ce9461dec.js",
+        "media/course-c4/bcd20f94cf091c4a12b60.js",
+        "media/course-be/50f25ef2c8c07b4e1a25a.js",
+        "media/course-b0/cf51b41775cd07443ea22.js",
+        "media/course-ef/d242caa01176077a9ab7a.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-010-practice",
+      "title": "Практикум. Построение таблиц истинности",
+      "topic": "Практикум. Построение таблиц истинности",
+      "grade": 8,
+      "subject": "it",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 1,
+      "lessonNumber": "10",
+      "order": 10,
+      "entry": "collection/pdf-it-8-010-practice.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-24/c97b77655cb002b22a5b4.js",
+        "media/course-99/46ce0d278645ce5ae0418.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-011-lesson",
+      "title": "Логические элементы",
+      "topic": "Логические элементы",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "11",
+      "order": 11,
+      "entry": "collection/pdf-it-8-011-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-2b/942e42f8e1d2cd58ebde6.js",
+        "media/course-63/8026e64f6a353a07c2e37.js",
+        "media/course-7a/958aa395b1915cadd245c.js",
+        "media/course-e6/37b7e8b09c8f99239dc09.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-012-review",
+      "title": "Подготовка к контрольной. Памятка по алгебре логики",
+      "topic": "Подготовка к контрольной. Памятка по алгебре логики",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Памятка",
+      "pages": 3,
+      "lessonNumber": "12",
+      "order": 12,
+      "entry": "collection/pdf-it-8-012-review.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-5e/fd950d327a9a8de5f24ba.js",
+        "media/course-40/c5cef48d74440a3a14513.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-013-lesson",
+      "title": "Понятие алгоритма. Исполнители алгоритмов",
+      "topic": "Понятие алгоритма. Исполнители алгоритмов",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "13",
+      "order": 13,
+      "entry": "collection/pdf-it-8-013-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-8c/93e5cc4d0300220143bb5.js",
+        "media/course-29/7df2a49f89a38f99fa7b5.js",
+        "media/course-9a/4a83c38af78b0cec21203.js",
+        "media/course-e7/592aa9291eb3ae134aa00.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-8-014-lesson",
+      "title": "Свойства алгоритма и способы его записи",
+      "topic": "Свойства алгоритма и способы его записи",
+      "grade": 8,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "14",
+      "order": 14,
+      "entry": "collection/pdf-it-8-014-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-df/2509fc416a2b12f49a336.js",
+        "media/course-df/febf007a413512fa0e12e.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-001-lesson",
+      "title": "Интернет, IP-адреса и большие данные",
+      "topic": "Интернет, IP-адреса и большие данные",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "1",
+      "order": 1,
+      "entry": "collection/pdf-it-9-001-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-7b/1754871842a3d743b7a44.js",
+        "media/course-27/a2686ac91280e48b4f386.js",
+        "media/course-f2/0f39c087349642fc0bbc9.js",
+        "media/course-1e/e7c417ce622d242504b85.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-002-lesson",
+      "title": "Информационная безопасность",
+      "topic": "Информационная безопасность",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "2",
+      "order": 2,
+      "entry": "collection/pdf-it-9-002-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-03/58f41870be62d8d656b8c.js",
+        "media/course-2f/a461b5175ab90b35be341.js",
+        "media/course-f3/3419c5f5642ed224abddd.js",
+        "media/course-26/0df752264156de1221abe.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-003-lesson",
+      "title": "Безопасность при создании веб-страниц",
+      "topic": "Безопасность при создании веб-страниц",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "3",
+      "order": 3,
+      "entry": "collection/pdf-it-9-003-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-05/7bbdaebf270c4a8eb539d.js",
+        "media/course-fb/c106cdb03ef8473eaf8e3.js",
+        "media/course-21/0d2836c3e7501fe9eaa90.js",
+        "media/course-24/71032042973689e3a4db9.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-004-lesson",
+      "title": "Виды деятельности в сети Интернет",
+      "topic": "Виды деятельности в сети Интернет",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "4",
+      "order": 4,
+      "entry": "collection/pdf-it-9-004-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-82/272bd264e431f1b8e4dba.js",
+        "media/course-45/d84b51e6ddfd322432cc9.js",
+        "media/course-1d/9a865348db5151bce1c40.js",
+        "media/course-17/3cc724611655977191b75.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-005-lesson",
+      "title": "Облачные технологии и онлайн-сервисы",
+      "topic": "Облачные технологии и онлайн-сервисы",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "5",
+      "order": 5,
+      "entry": "collection/pdf-it-9-005-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-9f/faaaf11987ab422a4182e.js",
+        "media/course-7d/d61a2cb4cb29c41710f9a.js",
+        "media/course-16/023dc80e64685a714fff0.js",
+        "media/course-3b/3f45b58df6d787c384b85.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-006-lesson",
+      "title": "Интернет и информационное пространство. Повторение",
+      "topic": "Интернет и информационное пространство. Повторение",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-it-9-006-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-a9/8a436611dc24d7425073e.js",
+        "media/course-18/b0df7f0e7195f0be1a07b.js",
+        "media/course-aa/4c61b451410c2df1c29a6.js",
+        "media/course-9b/26a91e6d94bd69fb55be7.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-007-lesson",
+      "title": "Модели и моделирование. Классификация моделей",
+      "topic": "Модели и моделирование. Классификация моделей",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 9,
+      "lessonNumber": "7",
+      "order": 7,
+      "entry": "collection/pdf-it-9-007-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-4b/9f014b0ce73dc872e0857.js",
+        "media/course-37/e15ee6cd9052aa2384ef7.js",
+        "media/course-8d/69bf9768e6a09a5d10fda.js",
+        "media/course-f5/240d8d136a336b257e61d.js",
+        "media/course-8b/d897f10d322dd9cab0535.js",
+        "media/course-81/16ccfd160e2395d3aaaa0.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-008-lesson",
+      "title": "Табличные модели",
+      "topic": "Табличные модели",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "8",
+      "order": 8,
+      "entry": "collection/pdf-it-9-008-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-16/7344bf9c5abb1d6e36cea.js",
+        "media/course-fa/4e1416f2fb81216b7f50c.js",
+        "media/course-c5/68d4c553baebf7ea22c94.js",
+        "media/course-5e/dede1c5f0e6d45df15b5d.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-009-lesson",
+      "title": "Однотабличная база данных. Составление запросов",
+      "topic": "Однотабличная база данных. Составление запросов",
+      "grade": 9,
+      "subject": "it",
+      "kind": "p",
+      "type": "Практикум",
+      "pages": 6,
+      "lessonNumber": "9",
+      "order": 9,
+      "entry": "collection/pdf-it-9-009-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-23/c78c49d19cc4e423fcb1f.js",
+        "media/course-58/ad0a44e15db67adad225a.js",
+        "media/course-cc/61ac66d58a4e720a0dc9c.js",
+        "media/course-1d/523fff42f2e7b9ba9ba22.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-010-lesson",
+      "title": "Графы. Весовая матрица и длина пути",
+      "topic": "Графы. Весовая матрица и длина пути",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "10",
+      "order": 10,
+      "entry": "collection/pdf-it-9-010-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-bc/80334057a4dd9ecee2b93.js",
+        "media/course-51/88518e9a268884f6cf661.js",
+        "media/course-d8/5c4c6f13329981bfeccae.js",
+        "media/course-ca/d74b1848dcbe5aa8fb02d.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-011-lesson",
+      "title": "Дерево и перебор вариантов",
+      "topic": "Дерево и перебор вариантов",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "11",
+      "order": 11,
+      "entry": "collection/pdf-it-9-011-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-50/5fa122445d2a51786cdb4.js",
+        "media/course-55/90d266f448aa0a811a02c.js",
+        "media/course-51/12ffc6fede44ddf94aa6f.js",
+        "media/course-80/315230fa37b7576c0592a.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-012-lesson",
+      "title": "Математическое моделирование",
+      "topic": "Математическое моделирование",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "12",
+      "order": 12,
+      "entry": "collection/pdf-it-9-012-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-33/bb3623fd56f993409069a.js",
+        "media/course-20/c22283990adb188f61b2f.js",
+        "media/course-3a/9e0c3ca32835781fec926.js",
+        "media/course-cf/5d431860964ab7109be8b.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-9-013-lesson",
+      "title": "Этапы компьютерного моделирования",
+      "topic": "Этапы компьютерного моделирования",
+      "grade": 9,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "13",
+      "order": 13,
+      "entry": "collection/pdf-it-9-013-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-1a/b9456a34ca574d82fa3a6.js",
+        "media/course-7a/2ce3eaac328b9458a1062.js",
+        "media/course-eb/9b56947feb1e6ab52dcab.js",
+        "media/course-8d/732585b4ba26ee80940b7.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-001-lesson",
+      "title": "Техника безопасности и принципы работы компьютера",
+      "topic": "Техника безопасности и принципы работы компьютера",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 2,
+      "lessonNumber": "1",
+      "order": 1,
+      "entry": "collection/pdf-it-10-001-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-20/8c4e23b977f37f37ce9fe.js",
+        "media/course-ce/3a626a65162a0cf166771.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-002-lesson",
+      "title": "Тенденции развития компьютерных технологий",
+      "topic": "Тенденции развития компьютерных технологий",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "2",
+      "order": 2,
+      "entry": "collection/pdf-it-10-002-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-c6/4a3217cf326e761a78fdd.js",
+        "media/course-f0/5a48452f9324b9b1b4fa6.js",
+        "media/course-9c/46c3f751fb04bd40af62b.js",
+        "media/course-17/f1bb7b72f24ee22378a33.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-003-lesson",
+      "title": "Программное обеспечение компьютера",
+      "topic": "Программное обеспечение компьютера",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "3",
+      "order": 3,
+      "entry": "collection/pdf-it-10-003-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-b1/79fa12ad3ce46e6d7433a.js",
+        "media/course-e0/31ebacaff55b739193366.js",
+        "media/course-7f/78990d7c71c52c03f2daf.js",
+        "media/course-ef/3cf550279826da39e8f73.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-004-lesson",
+      "title": "Операции с файлами и папками",
+      "topic": "Операции с файлами и папками",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "4",
+      "order": 4,
+      "entry": "collection/pdf-it-10-004-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-15/a1deb2e7560f098c14db5.js",
+        "media/course-88/4cb1159df6409aa820325.js",
+        "media/course-ed/51d753223eda4e3f48f90.js",
+        "media/course-a6/dbccca627c9a327f5d28a.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-005-lesson",
+      "title": "Работа с прикладными программами",
+      "topic": "Работа с прикладными программами",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 10,
+      "lessonNumber": "5",
+      "order": 5,
+      "entry": "collection/pdf-it-10-005-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-be/2b7e33bb75b235b19bcdd.js",
+        "media/course-30/2e76fc5a6b1b495bf5eb4.js",
+        "media/course-0e/d44f4d1703c5559eb522b.js",
+        "media/course-b9/43712e256174102979b66.js",
+        "media/course-be/afb4a7decacbdd48ed0d0.js",
+        "media/course-fb/8287d73a994cf524e0c8d.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-006-lesson",
+      "title": "Законодательство России в области программного обеспечения",
+      "topic": "Законодательство России в области программного обеспечения",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 16,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-it-10-006-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-5d/449b26afc22d40a18a209.js",
+        "media/course-2b/e09119ed2ec1fa3217865.js",
+        "media/course-b2/4006e492f20968c757bc5.js",
+        "media/course-cf/d5c821a124b7752f2709b.js",
+        "media/course-9a/35e6d2dd55322de1cb79d.js",
+        "media/course-5a/ac77a18a8af5f8d551c67.js",
+        "media/course-0d/fe38175b421acdcbc0bda.js",
+        "media/course-f2/79cc882e002f4169c1b7b.js"
+      ],
+      "dimensions": [
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ],
+        [
+          1124,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-007-lesson",
+      "title": "Двоичное кодирование",
+      "topic": "Двоичное кодирование",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "7",
+      "order": 7,
+      "entry": "collection/pdf-it-10-007-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-68/d1f2fb0125790ede367b4.js",
+        "media/course-3b/4fdb0123ef9bb88a5cb0c.js",
+        "media/course-34/21b10343dc6065069b81a.js",
+        "media/course-1b/63882621afef49daf4081.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-008-lesson",
+      "title": "Подходы к измерению информации",
+      "topic": "Подходы к измерению информации",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 10,
+      "lessonNumber": "8",
+      "order": 8,
+      "entry": "collection/pdf-it-10-008-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-0b/fc580e7cd3514ba65d972.js",
+        "media/course-8a/d1db91b3cf7f87074f363.js",
+        "media/course-ff/cbf137277c055e7f96594.js",
+        "media/course-11/18f3d738a8473f843156c.js",
+        "media/course-36/2a73d077fe62903154b95.js",
+        "media/course-3b/c560a36eb0d0da0a2a4b6.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-009-lesson",
+      "title": "Передача и хранение информации",
+      "topic": "Передача и хранение информации",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "9",
+      "order": 9,
+      "entry": "collection/pdf-it-10-009-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-12/410a86e82205eb0218f1a.js",
+        "media/course-d5/c0a915f82081d7eda201e.js",
+        "media/course-12/fde0df14746a9c7dc4326.js",
+        "media/course-0a/65063a5adad8ebc3cc36b.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-010-lesson",
+      "title": "Обработка информации",
+      "topic": "Обработка информации",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "10",
+      "order": 10,
+      "entry": "collection/pdf-it-10-010-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-be/8183c1556099894aa1d14.js",
+        "media/course-e8/d7f94dd974ceb7efb2ba6.js",
+        "media/course-5c/03b6399b00331c8a7fee4.js",
+        "media/course-16/f2afd4ef83b6ce4badd9d.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-011-lesson",
+      "title": "Системы и взаимодействие их компонентов",
+      "topic": "Системы и взаимодействие их компонентов",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "11",
+      "order": 11,
+      "entry": "collection/pdf-it-10-011-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-86/b0f450e0b23fb5bd5e229.js",
+        "media/course-34/759b77cbc1bd01a674504.js",
+        "media/course-6d/f346d902e9f05144c5631.js",
+        "media/course-fb/76b4a01fe4ef742355f86.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-012-lesson",
+      "title": "Системы счисления и развёрнутая запись числа",
+      "topic": "Системы счисления и развёрнутая запись числа",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "12",
+      "order": 12,
+      "entry": "collection/pdf-it-10-012-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-02/ee6b5605e2a644b246d8a.js",
+        "media/course-4c/81ecace3e84a4d2aa2317.js",
+        "media/course-6c/1714340045f2f00fca990.js",
+        "media/course-ad/658c2352214f551c21f96.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-013-lesson",
+      "title": "Перевод чисел между системами счисления",
+      "topic": "Перевод чисел между системами счисления",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "13",
+      "order": 13,
+      "entry": "collection/pdf-it-10-013-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-a9/c65715a2646d76df6cb01.js",
+        "media/course-e1/bd5888dea2c5dc4b679ba.js",
+        "media/course-68/d81119f474a40496fe447.js",
+        "media/course-4b/e21249edd02a001915cf9.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-10-014-lesson",
+      "title": "Двоичная, восьмеричная и шестнадцатеричная системы счисления",
+      "topic": "Двоичная, восьмеричная и шестнадцатеричная системы счисления",
+      "grade": 10,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "14",
+      "order": 14,
+      "entry": "collection/pdf-it-10-014-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-68/6e80b3cf81f98f8c85124.js",
+        "media/course-a5/56dabadf334cdb7e49350.js",
+        "media/course-e8/8250c48543e4f84e49c02.js",
+        "media/course-c1/4ef4ac20486a195f5ef75.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-001-lesson",
+      "title": "Компьютерные сети, протоколы и адресация",
+      "topic": "Компьютерные сети, протоколы и адресация",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 10,
+      "lessonNumber": "1",
+      "order": 1,
+      "entry": "collection/pdf-it-11-001-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-6f/8aef54e4fa8007db6890f.js",
+        "media/course-4b/aacf6bc290183e56ac2bd.js",
+        "media/course-35/ac509284196e15d05ec07.js",
+        "media/course-31/7d6612bbdeb5b560a5b7f.js",
+        "media/course-23/46bbfb9e2b03c4dafac88.js",
+        "media/course-f8/4439e477f445081adf847.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-002-lesson",
+      "title": "Веб-сайты и интернет-приложения",
+      "topic": "Веб-сайты и интернет-приложения",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "2",
+      "order": 2,
+      "entry": "collection/pdf-it-11-002-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-f9/2f8f606b85e03fff45886.js",
+        "media/course-d5/67468f1d16cb0820fc8c2.js",
+        "media/course-76/c58d67f351ab67383f64f.js",
+        "media/course-60/247b1a0b72f15a96153c6.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-003-lesson",
+      "title": "Виды деятельности и сервисы Интернета",
+      "topic": "Виды деятельности и сервисы Интернета",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "3",
+      "order": 3,
+      "entry": "collection/pdf-it-11-003-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-3a/edd79f27b55bf7d51913a.js",
+        "media/course-09/ec73f2edf7849eaaba6b3.js",
+        "media/course-66/004aee48e70d2cf75e0e5.js",
+        "media/course-87/593eb56f0b1fbf4a8d8d6.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-004-lesson",
+      "title": "Сетевой этикет и проверка информации",
+      "topic": "Сетевой этикет и проверка информации",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "4",
+      "order": 4,
+      "entry": "collection/pdf-it-11-004-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-c9/86337cf5eb0404f22e3ca.js",
+        "media/course-eb/dbb16d6d181750f55d8e8.js",
+        "media/course-c5/7389f13b0efc4547dbf4b.js",
+        "media/course-44/cc5463c39a7f2876fcbfd.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-005-lesson",
+      "title": "Государственные электронные сервисы и образовательные ресурсы",
+      "topic": "Государственные электронные сервисы и образовательные ресурсы",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 9,
+      "lessonNumber": "5",
+      "order": 5,
+      "entry": "collection/pdf-it-11-005-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-57/11acda6e148aa7be99bcd.js",
+        "media/course-8e/7f557fb9f9c630dd36eea.js",
+        "media/course-11/dd6fbd147e096b357df31.js",
+        "media/course-d5/fe2aab9e2990dd545ea38.js",
+        "media/course-2e/6f226e9eb3f98e2a7ab21.js",
+        "media/course-fe/1d1e6d3a1a9cb9efd7554.js"
+      ],
+      "dimensions": [
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ],
+        [
+          1224,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-006-lesson",
+      "title": "Техногенные угрозы и защита информации",
+      "topic": "Техногенные угрозы и защита информации",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "6",
+      "order": 6,
+      "entry": "collection/pdf-it-11-006-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-46/cce3dc653f4ab999680c4.js",
+        "media/course-aa/a7711415fc91dca55106a.js",
+        "media/course-51/9a9cf722b7aafab1d1a02.js",
+        "media/course-7b/09db93330adb680c6520e.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-007-lesson",
+      "title": "Вредоносное программное обеспечение и способы защиты",
+      "topic": "Вредоносное программное обеспечение и способы защиты",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 6,
+      "lessonNumber": "7",
+      "order": 7,
+      "entry": "collection/pdf-it-11-007-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-59/73b77fa2837ea63736ca8.js",
+        "media/course-4e/2f28d352833ebab288170.js",
+        "media/course-e8/01d33ef50d09d3c330255.js",
+        "media/course-f9/f0ceafc736cdc4890ad2b.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-008-lesson",
+      "title": "Организация личного архива информации",
+      "topic": "Организация личного архива информации",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 10,
+      "lessonNumber": "8",
+      "order": 8,
+      "entry": "collection/pdf-it-11-008-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-53/8da64eda9f9692a48115f.js",
+        "media/course-39/9fde162cf619df3c1616a.js",
+        "media/course-1a/8254bab5ea200232ae693.js",
+        "media/course-91/b899bfe8495a1145da062.js",
+        "media/course-62/1b7d23c29a14acce1265c.js",
+        "media/course-a9/3e78a5841b95abee7df75.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-009-lesson",
+      "title": "Модели и представление результатов моделирования",
+      "topic": "Модели и представление результатов моделирования",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "9",
+      "order": 9,
+      "entry": "collection/pdf-it-11-009-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-ff/a73cc0fcc10757bd4fd2d.js",
+        "media/course-45/68570eeb422067db5ce82.js",
+        "media/course-b2/b6ba3a8b13513ce457387.js",
+        "media/course-c0/2b3683b62c0515a356f79.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-010-lesson",
+      "title": "Решение задач на графах",
+      "topic": "Решение задач на графах",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 8,
+      "lessonNumber": "10",
+      "order": 10,
+      "entry": "collection/pdf-it-11-010-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-92/bc11081b102ec8a651458.js",
+        "media/course-08/272c5bc273baac53c03d1.js",
+        "media/course-0b/a88c9e1ab2e3baffe20fd.js",
+        "media/course-fb/30aa4a33547fb63efb729.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-011-lesson",
+      "title": "Деревья и игры двух игроков с полной информацией",
+      "topic": "Деревья и игры двух игроков с полной информацией",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 7,
+      "lessonNumber": "11",
+      "order": 11,
+      "entry": "collection/pdf-it-11-011-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-ed/d63b4fb5b4a568c98bdd0.js",
+        "media/course-52/2f1aeb4eb71cf37d1a3f0.js",
+        "media/course-5d/cb6b11685842e82ddf846.js",
+        "media/course-37/95692744e7a1e361dc7c3.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-012-lesson",
+      "title": "Графы и деревья вокруг нас. Автомобильные дороги",
+      "topic": "Графы и деревья вокруг нас. Автомобильные дороги",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "12",
+      "order": 12,
+      "entry": "collection/pdf-it-11-012-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-ab/b1ce0cc4e15ec89a14a2a.js",
+        "media/course-ca/e734966a18dc8caee7b61.js",
+        "media/course-ec/6afc04326e06e08116380.js",
+        "media/course-a6/5a5a6dd57e945dcd2d2ca.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-013-test",
+      "title": "Контрольная работа по информационному моделированию",
+      "topic": "Контрольная работа по информационному моделированию",
+      "grade": 11,
+      "subject": "it",
+      "kind": "test",
+      "type": "Контрольная работа",
+      "pages": 4,
+      "lessonNumber": "13",
+      "order": 13,
+      "entry": "collection/pdf-it-11-013-test.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-30/51cbca283ad655f5603ad.js",
+        "media/course-10/d489bc2c3fc04fbe8e78f.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    },
+    {
+      "id": "pdf-it-11-014-lesson",
+      "title": "Анализ алгоритмов. Этапы решения задач на компьютере",
+      "topic": "Анализ алгоритмов. Этапы решения задач на компьютере",
+      "grade": 11,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "14",
+      "order": 14,
+      "entry": "collection/pdf-it-11-014-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-ce/6d086597b05ade03dbbf8.js",
+        "media/course-d9/41715a8054e30cd0b5b59.js",
+        "media/course-ee/8967e5d3ebb56949db4d3.js",
+        "media/course-5b/a305c0a5a6943cda1c426.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ]
+    }
+  ]
+}

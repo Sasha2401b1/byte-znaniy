@@ -83,7 +83,7 @@
    box.querySelector('strong').textContent=ok?'Верно!':'Попробуй ещё раз.';
    box.querySelector('span').hidden=!ok;
  });
- function normalize(value){return value.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9]+/g,' ').trim()}
+ function normalize(value){return value.toLowerCase().replace(/ё/g,'е').replace(/[^а-яa-z0-9]+/g,' ').trim()}
  const indexed=all.map(card=>{
    const d=card.dataset;
    return {card,words:normalize([names[d.section],d.tags,d.grade,'класс',card.textContent].join(' ')).split(' ')};
@@ -97,7 +97,7 @@
    erase.hidden=!value;
    if(!home||!value){suggested.hidden=true;return}
    const results=find(value);
-   suggested.replaceChildren();
+   suggested.textContent='';
    for(const el of results.slice(0,4)){
      const a=document.createElement('a'),caption=document.createElement('small');
      a.href=el.querySelector('h3 a').href;
@@ -183,7 +183,7 @@
    format=p.get('format')||'';onlySaved=p.get('saved')==='1';
    query=(p.get('q')||'').trim().slice(0,96);
    const name=p.get('section');
-   section=!onlySaved&&Object.hasOwn(names,name)?name:'';
+   section=!onlySaved&&Object.prototype.hasOwnProperty.call(names,name)?name:'';
    grade=p.get('grade')||'';
    limit=Math.max(12,Math.min(all.length,parseInt(p.get('show'))||12));
    q.value=query;erase.hidden=!query;close();render();
