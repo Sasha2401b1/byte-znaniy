@@ -6,7 +6,7 @@
 html{scroll-padding-top:calc(var(--nav) + 1.25rem);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 Manrope,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}
-h1,h2,h3,.brand,.tile strong{font-family:var(--head);letter-spacing:-.037em;line-height:1.16;font-weight:700}
+h1,h2,h3,.tile strong{font-family:var(--head);letter-spacing:-.037em;line-height:1.16;font-weight:700}
 a{color:inherit;text-decoration:none}
 button,summary,.icon-btn,a{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 button,input{font:inherit;color:inherit;border:0;padding:0;background:none}
@@ -21,9 +21,8 @@ button,.icon-btn{display:inline-flex;align-items:center;justify-content:center}
 #top{position:sticky;z-index:10;top:0;background:white;box-shadow:0 1px 0 #15294b0c}
 .top-inner,.brand,.desktop,.tools,.top-link,.menu-links a,.eyebrow,.eyebrow span,.cta-row,.cta,.catalog-head,.section-title,.grades,.card-top,.subject,.actions,.read,.videos,.getfile,.foot,.crumb,.lesson-file,.lesson-file>div,.lesson-bottom{display:flex;align-items:center}
 .top-inner{height:var(--nav);justify-content:space-between;gap:1.25rem}
-.brand{font-size:clamp(1.2rem,1.9vw,1.6rem);gap:.59rem;white-space:nowrap;letter-spacing:-.052em}
-.brand>svg{width:2.64rem;height:2.6rem;flex:none}
-.brand b{color:var(--blue);font-weight:700}
+.brand{width:clamp(11rem,16vw,13.25rem);max-width:100%;flex-shrink:1;min-width:0}
+.brand>img{display:block;width:100%;height:auto}
 .desktop{height:100%;gap:clamp(1.2rem,2.38vw,2.34rem)}
 .drop{position:relative;height:100%}
 .top-link{gap:.4rem;position:relative;font-size:1rem;height:100%;font-weight:700;list-style:none;white-space:nowrap;letter-spacing:-.015em}
@@ -131,14 +130,13 @@ button,.icon-btn{display:inline-flex;align-items:center;justify-content:center}
 #search-summary button{flex:none;color:var(--blue);font-weight:700}
 footer{background:white;border-top:1px solid var(--line);font-size:.94rem;color:var(--slate)}
 .foot{padding:2.1rem 0 calc(2.1rem + env(safe-area-inset-bottom));justify-content:space-between;gap:2.1rem}
-.foot .brand{font-size:1.22rem;color:var(--ink)}
-.foot .brand svg{width:2.1rem;height:2rem}
+.foot .brand{width:10.75rem}
 .foot-info{max-width:28rem}
 .foot strong{color:var(--ink)}
 .foot p{margin-top:.5rem}
 .foot-links{display:grid;gap:.56rem;color:var(--blue);font-weight:700}
 dialog{padding:2rem;border:none;border-radius:1.5rem;color:var(--ink);width:min(90vw,33rem);box-shadow:0 12px 70px #0001}
-dialog>svg{width:3.3rem;margin-bottom:.75rem}
+dialog>img{display:block;width:3.5rem;height:auto;margin-bottom:.75rem}
 dialog form{position:absolute;top:1rem;right:1rem}
 dialog::backdrop{background:#0718388c}
 dialog p{margin-top:.95rem;line-height:1.65}
@@ -177,7 +175,7 @@ body:has(dialog[open]){overflow:hidden}
 @media(min-width:1001px) and (max-width:1170px){
  .tile{padding-inline:1rem}
  .tile.theme-it .art{right:.2%;width:40%}
- .tools{gap:.5rem}.brand{gap:.44rem}.desktop{gap:1.26rem}
+ .tools{gap:.5rem}.desktop{gap:1.26rem}
 }
 @media(max-width:1000px){
  :root{--gutter:1.5rem;--nav:4.34rem}
@@ -185,8 +183,7 @@ body:has(dialog[open]){overflow:hidden}
  .mobile-only,.top-inner .mobile-only{display:flex}
  #lens{display:none}
  .top-inner{gap:.6rem}
- .brand{font-size:1.43rem}
- .brand>svg{width:2.36rem}
+ .top-inner .brand{width:11.5rem}
  #menu-btn .ic{width:1.5rem;height:1.5rem}
  #menu-btn[aria-expanded=false] .ic-close,#menu-btn[aria-expanded=true] .ic-menu{display:none}
  #phone-nav{position:absolute;right:var(--gutter);top:100%;display:block}
@@ -216,8 +213,7 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:760px){
  :root{--gutter:1.15rem;--nav:4rem}
  .tools{gap:.25rem}
- .brand{font-size:1.3rem;gap:.42rem}
- .brand>svg{width:2.2rem;height:2.3rem}
+ .top-inner .brand{width:10.5rem}
  .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:.83rem}
  .tile{align-items:center;padding:1rem;min-height:6.75rem}
  .tile strong{font-size:1.16rem}
@@ -303,16 +299,14 @@ body:has(dialog[open]){overflow:hidden}
  .grade{font-size:.87rem}
  .tile strong{font-size:1.02rem}
  .tile{min-height:6.4rem;padding:.77rem .83rem}
- .brand{font-size:1.21rem}
- .brand>svg{width:2.02rem}
+ .top-inner .brand{width:9.75rem}
  .cta-row{gap:.76rem}
  .cta{padding:.63rem .98rem}
  .cta-row span{font-size:.84rem}
 }
 @media(max-width:354px){
  .top-inner .icon-btn{width:2.43rem}
- .brand{font-size:1.075rem;gap:.25rem}
- .brand>svg{width:1.78rem}
+ .top-inner .brand{width:8.75rem}
  .cta-row span{display:none}
  .tile strong{font-size:.944rem}
  .tile{padding:.72rem .65rem;min-height:6rem}
