@@ -608,6 +608,41 @@
     "assets": []
   },
   {
+    "id": "pdf-tech-8-014-class-a",
+    "title": "Устройство 3D-принтера. Рабочий рисунок прототипа",
+    "topic": "Устройство 3D-принтера. Рабочий рисунок прототипа",
+    "grade": 8,
+    "subject": "tech",
+    "kind": "n",
+    "type": "Конспект",
+    "entry": "materials/trud/08/014/class-a.pdf",
+    "format": "pdf",
+    "pages": 5,
+    "lessonNumber": "14",
+    "bytes": 269229,
+    "sha256": "76e90dfa3287ab17248ef5dd5d3c505be663874fa31a92da4de4ea0bd9dd3967",
+    "assets": [],
+    "classLabel": "8-А"
+  },
+  {
+    "id": "pdf-tech-8-014-class-b",
+    "title": "Устройство 3D-принтера. Рабочий рисунок прототипа",
+    "topic": "Устройство 3D-принтера. Рабочий рисунок прототипа",
+    "grade": 8,
+    "subject": "tech",
+    "kind": "n",
+    "type": "Конспект",
+    "entry": "materials/trud/08/014/class-b.pdf",
+    "format": "pdf",
+    "pages": 5,
+    "lessonNumber": "14",
+    "bytes": 269228,
+    "sha256": "13d4034a3bef0846c9019bf9481a8cf4d99b0a19d6ff59ebf8862519de31fb3e",
+    "assets": [],
+    "classLabel": "8-Б",
+    "variantOf": "pdf-tech-8-014-class-a"
+  },
+  {
     "id": "pdf-tech-9-001-lesson",
     "title": "Предприниматель и предпринимательство",
     "topic": "Предприниматель и предпринимательство",
@@ -832,6 +867,22 @@
     "assets": []
   },
   {
+    "id": "pdf-tech-9-015-lesson",
+    "title": "Подготовка к 3D-печати и обработка детали. Разбор по схемам",
+    "topic": "Подготовка к 3D-печати и обработка детали. Разбор по схемам",
+    "grade": 9,
+    "subject": "tech",
+    "kind": "n",
+    "type": "Конспект",
+    "entry": "materials/trud/09/015/lesson.pdf",
+    "format": "pdf",
+    "pages": 5,
+    "lessonNumber": "15",
+    "bytes": 278642,
+    "sha256": "3776816bbe6e87d9eceb3be90d3b11c568721d3e357715fe36f42e2cab9b4e6d",
+    "assets": []
+  },
+  {
     "id": "pdf-it-7-001-lesson",
     "title": "Компьютер и правила безопасной работы",
     "topic": "Компьютер и правила безопасной работы",
@@ -1024,6 +1075,22 @@
     "assets": []
   },
   {
+    "id": "pdf-it-7-014-lesson",
+    "title": "Единицы измерения информации и скорости передачи данных",
+    "topic": "Единицы измерения информации и скорости передачи данных",
+    "grade": 7,
+    "subject": "it",
+    "kind": "n",
+    "type": "Конспект",
+    "entry": "materials/informatika/07/014/lesson.pdf",
+    "format": "pdf",
+    "pages": 5,
+    "lessonNumber": "14",
+    "bytes": 281881,
+    "sha256": "9d9e4298ef9f67d2a720bed028149988ff8c125d99d0efb94c2d4723068ac7e7",
+    "assets": []
+  },
+  {
     "id": "pdf-it-8-001-lesson",
     "title": "Непозиционные и позиционные системы счисления",
     "topic": "Непозиционные и позиционные системы счисления",
@@ -1132,7 +1199,7 @@
     "pages": 2,
     "lessonNumber": "6",
     "bytes": 57118,
-    "sha256": "aafeb7810cdadcab0f4bc8bd95d4e4d3826d534dec94c73e303bcc3de2922e2e",
+    "sha256": "8f721c4844ccb934bc219ea70a02fecbf91b8c717766ac37b8ceb4256b56d03c",
     "assets": []
   },
   {
@@ -1148,7 +1215,7 @@
     "pages": 2,
     "lessonNumber": "6",
     "bytes": 56846,
-    "sha256": "89938bea1f4c47af9439e965f7b24197a67494bd80379fe50be4280eb4b07c7f",
+    "sha256": "75031081dc212ac19375d52c95f8171856164138222ad25e20189ec011889c9f",
     "assets": []
   },
   {

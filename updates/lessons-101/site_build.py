@@ -69,9 +69,23 @@ def render(base, manifest):
     need(len(matches)==len(cards)==len(items) and set(cards)==expected,'Состав каталога изменился')
     templates={s:next(cards[x['id']] for x in items if x['subject']==s and x['kind']=='n') for s in SUBJECTS}
     for x in manifest:
+        x=dict(x)
         need(x['id'] not in cards and x['format']=='pdf','Повтор карточки или неверный тип')
         prefix='materials/%s/%02d/%03d/'%(FOLDERS[x['subject']],x['grade'],int(x['lessonNumber']))
         need(x['entry'].startswith(prefix) and re.fullmatch(r'[a-z0-9-]+\.pdf',x['entry'][len(prefix):]),'Неверный путь PDF')
+        if 'variantOf' in x:
+            main=next(i for i in items if i['id']==x['variantOf'])
+            need(main['title']==x['title'] and main['grade']==x['grade'] and main['lessonNumber']==x['lessonNumber'],'Разные темы у групп')
+            main['variants']=[x]
+            row=cards[main['id']]
+            actions=''
+            for v in (main,x):
+                group=escape(v['classLabel'])
+                name=group+' — '+escape(v['title'])+'.pdf'
+                actions+=('<div class="actions"><a class="read" target="_blank" rel="noopener" href="'+v['entry']+'">'+group+' · Открыть ↗</a>'
+                          '<a class="getfile" href="'+v['entry']+'" download="'+name+'" aria-label="Скачать PDF для '+group+'">Скачать PDF ↓</a></div>')
+            cards[main['id']]=row[:row.index('<div class="actions">')]+actions+'</article>'
+            continue
         cards[x['id']]=pdfcard(x,templates[x['subject']])
         items.append(x)
     items.sort(key=order)
@@ -117,5 +131,7 @@ def audit(root,manifest):
         with p.open('rb') as stream: need(stream.read(5)==b'%PDF-',fn)
         paths.add(fn)
     need(paths=={p.relative_to(root).as_posix() for p in root.rglob('*.pdf')},'Проверьте состав PDF')
-    need({x['entry'] for x in doc['items'] if x['format']=='pdf'}==paths,'Ошибка списка PDF')
+    need({v['entry'] for x in doc['items'] if x['format']=='pdf' for v in [x]+x.get('variants',[])}==paths,'Ошибка списка PDF')
+    for x in manifest:
+        need(('href="'+x['entry']+'"') in cards[x.get('variantOf',x['id'])],'Не указана ссылка на PDF')
     return len(cards)
