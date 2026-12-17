@@ -872,6 +872,22 @@
       "lessonNumber": "14–15"
     },
     {
+      "id": "stranger",
+      "title": "Незнакомец в белом",
+      "topic": "Форматирование текста",
+      "grade": 5,
+      "subject": "it",
+      "kind": "c",
+      "order": 32,
+      "pages": 35,
+      "entry": "comics/stranger/index.html",
+      "format": "series-reader",
+      "assets": [
+        "comics/stranger/"
+      ],
+      "lessonNumber": "16"
+    },
+    {
       "id": "5-it-web",
       "title": "Интернет и Всемирная паутина",
       "topic": "Интернет и Всемирная паутина",
@@ -12702,5 +12718,8 @@
       ]
     }
   ],
-  "releaseFormat": "byte-static-v1"
+  "releaseFormat": "byte-static-v1",
+  "approvedComics": [
+    "stranger"
+  ]
 }

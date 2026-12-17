@@ -100,7 +100,7 @@ function showPage(n,update=true){
  $('#num').textContent=n;$('#progress').style.width=(n*100/last)+'%';
  $('#prev span').textContent=isCover?(startPage>1?'К стр. '+startPage:'Помощь'):'Назад';
  $('#prev use').setAttribute('href',isCover?(startPage>1?'#i-right':'#i-help'):'#i-left');
- $('#next span').textContent=isCover?'Читать':n===last?'К обложке':'Дальше';
+ $('#next span').textContent=isCover?'Читать':n===last?'Следующий выпуск':'Дальше';
  $('#status').textContent='Страница '+n+' из '+last+'. '+p.title;
  if(update){
   if(!isCover){save('page',n);startPage=n}
@@ -253,7 +253,7 @@ $('#prev').onclick=()=>{
  else if(startPage>1)showPage(startPage);
  else {openMenu();$('#manual').hidden=false;$('#help').textContent='Скрыть подсказку'}
 };
-$('#next').onclick=()=>showPage(current===last?1:current+1);
+$('#next').onclick=()=>current===last?location.assign('../stranger/index.html'):showPage(current+1);
 $('#menu').onclick=$('#index').onclick=()=>openMenu(false);
 $('#help').onclick=()=>{const el=$('#manual');el.hidden=!el.hidden;$('#help').textContent=el.hidden?'Как читать':'Скрыть подсказку'};
 $('#letters').onclick=()=>{large=!large;save('large',large?'1':'0');markLarge()};
@@ -313,3 +313,4 @@ textview.querySelector('.reading').onclick=e=>{
  if(b){textview.close();showPage(Number(b.dataset.read))}
 };
 markLarge();goHash();
+
