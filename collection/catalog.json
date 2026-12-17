@@ -13159,7 +13159,7 @@
         "media/course-8d/0050e8e8ca971879fd484.js",
         "media/course-b7/926a1f9a62f0bb95930e2.js",
         "lessons/files/546f358c054341e14112.bin",
-        "lessons/files/62416ba0250841dcd731.bin"
+        "lessons/files/fc8570e9785746b700bf.bin"
       ],
       "dimensions": [
         [
@@ -13171,7 +13171,7 @@
           1584
         ]
       ],
-      "summary": "Узнай, за какие решения отвечает предприниматель, и попробуй найти идею для своего дела с помощью мозгового штурма.",
+      "summary": "Придумай идею собственного дела и проведи мозговой штурм. В дополнение к конспекту есть презентация на 13 слайдах.",
       "downloads": [
         {
           "label": "",
@@ -13187,8 +13187,8 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-tech-9-001-lesson-extra.pdf",
           "path": "materials/pdf-tech-9-001-lesson-extra.pdf",
-          "bytes": 664476,
-          "sha256": "62416ba0250841dcd731fbc8857686dc27d3a39b2523fb67c29df264617d11e9",
+          "bytes": 638947,
+          "sha256": "fc8570e9785746b700bfdaceffc91e27c8248ed69252a625816ee0c4e93b0d3c",
           "pages": 13
         }
       ]
@@ -13294,7 +13294,7 @@
           1584
         ]
       ],
-      "summary": "Составь простой бизнес-план, опиши будущий продукт и рассчитай ожидаемые расходы и доходы.",
+      "summary": "Подготовь бизнес-план своего дела. Опиши продукт и покупателей, рассчитай расходы и доходы, затем проверь работу по списку на странице 8.",
       "downloads": [
         {
           "label": "",
@@ -13322,13 +13322,13 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-84/278b7b4b9938f886533eb.js",
-        "media/course-4e/2f4342c2898c4544cf980.js",
-        "media/course-5a/d58dd4f5f26c8a7fe40e2.js",
-        "media/course-bf/2b6adbb855c0e2083089e.js",
-        "media/course-df/7e1ab31ec67e0afb8b59b.js",
-        "media/course-fb/98a499dfd4580f620bd61.js",
-        "lessons/files/b6e5b1fdc85fd8de15ff.bin"
+        "media/course-84/d13b23d1b4-0-0.js",
+        "media/course-4e/d13b23d1b4-0-1.js",
+        "media/course-5a/d13b23d1b4-1-0.js",
+        "media/course-bf/d13b23d1b4-1-1.js",
+        "media/course-df/d13b23d1b4-2-0.js",
+        "media/course-fb/d13b23d1b4-2-1.js",
+        "lessons/files/d13b23d1b408c2453fc1.bin"
       ],
       "dimensions": [
         [
@@ -13376,15 +13376,15 @@
           1584
         ]
       ],
-      "summary": "Найди проблему в школе или повседневной жизни и предложи технологическое решение, полезное для людей.",
+      "summary": "Предложи решение повседневной проблемы с помощью технологии. Объясни, кто им воспользуется, и проверь свою идею по критериям на странице 11.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-tech-9-004-lesson.pdf",
           "path": "materials/pdf-tech-9-004-lesson.pdf",
-          "bytes": 476701,
-          "sha256": "b6e5b1fdc85fd8de15ff8ebda632014b452185011692fa197729c4fc46e353f1",
+          "bytes": 474060,
+          "sha256": "d13b23d1b408c2453fc17cb4d769c1adae641b1574ab5ab17b92ee6ef2e6c0c1",
           "pages": 11
         }
       ]
@@ -13546,11 +13546,12 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-7a/4372b49c11864d789878f.js",
-        "media/course-bc/eda59989b70c21cd5ed32.js",
-        "media/course-30/3411ad841c3e04924ad62.js",
-        "media/course-ec/71e24e236d3196d7312c5.js",
-        "lessons/files/502c8191f3e8528a9a9d.bin"
+        "media/course-7a/298a0488f8-0-0.js",
+        "media/course-bc/298a0488f8-0-1.js",
+        "media/course-30/298a0488f8-1-0.js",
+        "media/course-ec/298a0488f8-1-1.js",
+        "lessons/files/298a0488f8848c14fb71.bin",
+        "materials/9_klass_vtulka_s_burtikom_40_20_60.step"
       ],
       "dimensions": [
         [
@@ -13578,16 +13579,25 @@
           1584
         ]
       ],
-      "summary": "Сравни разрез и сечение и покажи на чертеже внутреннюю форму детали средствами КОМПАС-3D.",
+      "summary": "Скачай модель втулки в формате STEP и открой её в КОМПАС-3D. На листе А4 выполни основной вид, продольный разрез и вынесенное сечение. Инструкция на странице 5.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-tech-9-007-lesson.pdf",
           "path": "materials/pdf-tech-9-007-lesson.pdf",
-          "bytes": 92199,
-          "sha256": "502c8191f3e8528a9a9df5d0c170066af61d7d499ccbc4cd53f56eebe8518d7f",
+          "bytes": 88254,
+          "sha256": "298a0488f8848c14fb7140c52883c949ef9b5bb0f8e8c8e4c7c870da3e4b750e",
           "pages": 6
+        }
+      ],
+      "attachments": [
+        {
+          "path": "materials/9_klass_vtulka_s_burtikom_40_20_60.step",
+          "filename": "9_klass_vtulka_s_burtikom_40_20_60.step",
+          "caption": "Втулка · STEP",
+          "sha256": "8366b6dc3d26cd388214c2759b3feedb886ab4c33bcdcc50d8eb81303726b060",
+          "bytes": 14126
         }
       ]
     },
@@ -13606,11 +13616,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-84/6c1cbdf18e0ffadc4600c.js",
-        "media/course-33/0c387fe79a95bbfc95116.js",
+        "media/course-84/08acef8a64-0-0.js",
+        "media/course-33/08acef8a64-0-1.js",
         "media/course-9b/7e163f479f0c0a3a254f1.js",
         "media/course-27/019846447d3625a54ae28.js",
-        "lessons/files/4b5f8768bf9a856d9208.bin"
+        "lessons/files/08acef8a649e775a5568.bin"
       ],
       "dimensions": [
         [
@@ -13649,8 +13659,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-tech-9-008-lesson.pdf",
           "path": "materials/pdf-tech-9-008-lesson.pdf",
-          "bytes": 618635,
-          "sha256": "4b5f8768bf9a856d9208cdafaede8f2b2c0c52c023475fa819626d4e1b115e69",
+          "bytes": 601641,
+          "sha256": "08acef8a649e775a5568e5beac7b9c6f7eacb9387e4621dc8ebda7a7c69ca41f",
           "pages": 7
         }
       ]
@@ -13720,9 +13730,9 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-14/4b0c9133a18e2c8e5809f.js",
-        "media/course-ee/f9e2cf078ef83f01b08bd.js",
-        "lessons/files/0b93e1ec014c878d87ba.bin"
+        "media/course-14/607fe967db-0-0.js",
+        "media/course-ee/607fe967db-0-1.js",
+        "lessons/files/607fe967db875a2d85c5.bin"
       ],
       "dimensions": [
         [
@@ -13749,8 +13759,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-tech-9-010-lesson.pdf",
           "path": "materials/pdf-tech-9-010-lesson.pdf",
-          "bytes": 89425,
-          "sha256": "0b93e1ec014c878d87baf1107e9bf6b4a75403fd2f53e02dbfda6d0fc3169624",
+          "bytes": 81722,
+          "sha256": "607fe967db875a2d85c5c64680bd931c5d23eecf63adba727d40ef1b230cc7af",
           "pages": 4
         }
       ]
@@ -13852,7 +13862,7 @@
           1584
         ]
       ],
-      "summary": "Разбери устройство робота-манипулятора и выясни, как объединить модели деталей в подвижный узел.",
+      "summary": "По схемам разбери, как соединяются детали манипулятора и вокруг какой оси они движутся. На странице 6 ответь на вопросы в тетради.",
       "downloads": [
         {
           "label": "",
@@ -13902,7 +13912,7 @@
           1584
         ]
       ],
-      "summary": "На примере настольной лампы разбери, как соединяются детали и почему одни части могут двигаться относительно других.",
+      "summary": "На примере настольной лампы или складной подставки для телефона разбери, какие детали соединены подвижно. Выполни задание в тетради.",
       "downloads": [
         {
           "label": "",
@@ -13962,7 +13972,7 @@
           1584
         ]
       ],
-      "summary": "По схемам в тетради рассчитай число слоёв и выясни, как на результат влияют заполнение детали и её положение.",
+      "summary": "Сравни две ориентации детали. В тетради рассчитай число слоёв для высоты 12 мм при толщине слоя 0,20 и 0,30 мм. Принтер не нужен.",
       "downloads": [
         {
           "label": "",
@@ -13986,19 +13996,29 @@
       "entry": "lessons/print-3d.html",
       "order": 1,
       "assets": [
-        "lessons/files/826f791703874b863c30.bin"
+        "lessons/files/826f791703874b863c30.bin",
+        "lessons/files/a399ebffb2294bf3b5f3.bin"
       ],
       "lessonNumber": "14–15",
-      "summary": "Разберись, зачем разделять трёхмерную модель на слои до того, как принтер начнёт создавать деталь.",
+      "summary": "Проследи путь от модели до готовой детали. В уроке № 14 разбери настройки печати, а в № 15 по схемам и фотографиям оцени качество печати.",
       "downloads": [
         {
-          "label": "Материал к уроку",
-          "caption": "К уроку · PDF",
+          "label": "№ 14 · Настройки",
+          "caption": "№ 14 · Настройки · PDF",
           "filename": "pdf-tech-9-014-lesson.pdf",
           "path": "materials/pdf-tech-9-014-lesson.pdf",
           "bytes": 657247,
           "sha256": "826f791703874b863c30729d66f4e00140dbbc13292107c432aa5d7f86f0db45",
           "pages": 6
+        },
+        {
+          "label": "№ 15 · Печать",
+          "caption": "№ 15 · Печать · PDF",
+          "filename": "pdf-tech-9-015-lesson.pdf",
+          "path": "materials/pdf-tech-9-015-lesson.pdf",
+          "bytes": 1638571,
+          "sha256": "a399ebffb2294bf3b5f381f51789813fae77b03fb3245f955ba80f7e691e6497",
+          "pages": 5
         }
       ]
     },
@@ -14017,11 +14037,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-bf/e12e22c5b0270d70d3b1e.js",
-        "media/course-5d/f9731eb32f49c577fb34e.js",
-        "media/course-99/e2688f44a90d58c6ccb4f.js",
-        "media/course-2f/1198601b12062b78cff26.js",
-        "lessons/files/3776816bbe6e87d9eceb.bin"
+        "media/course-bf/a399ebffb2-0-0.js",
+        "media/course-5d/a399ebffb2-0-1.js",
+        "media/course-99/a399ebffb2-1-0.js",
+        "media/course-2f/a399ebffb2-1-1.js",
+        "lessons/files/a399ebffb2294bf3b5f3.bin"
       ],
       "dimensions": [
         [
@@ -14047,15 +14067,15 @@
       ],
       "lessonDate": "2026-12-18",
       "classLabel": "9-Б",
-      "summary": "Проследи по схемам подготовку к 3D-печати, создание детали по слоям и обработку изделия после печати.",
+      "summary": "По схемам сравни варианты первого слоя. Запиши в тетради пять этапов изготовления детали и главное действие на каждом этапе. Печатать деталь дома не нужно.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-tech-9-015-lesson.pdf",
           "path": "materials/pdf-tech-9-015-lesson.pdf",
-          "bytes": 278642,
-          "sha256": "3776816bbe6e87d9eceb3be90d3b11c568721d3e357715fe36f42e2cab9b4e6d",
+          "bytes": 1638571,
+          "sha256": "a399ebffb2294bf3b5f381f51789813fae77b03fb3245f955ba80f7e691e6497",
           "pages": 5
         }
       ]
