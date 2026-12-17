@@ -6152,6 +6152,94 @@
         ]
       ],
       "sourceSha256": "eac6b40afc4a337b188e49ce360ac683c1083e2b5c6f0dbea51918c746e5c7ef"
+    },
+    {
+      "id": "5-tech-vegetables",
+      "title": "Овощи. Пищевая ценность и способы обработки",
+      "topic": "Овощи. Пищевая ценность и способы обработки",
+      "grade": 5,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "27",
+      "order": 33,
+      "entry": "collection/5-tech-vegetables.html",
+      "format": "tiled-html-v1",
+      "textMode": true,
+      "assets": [
+        "media/5-tech-vegetables/0-0.js",
+        "media/5-tech-vegetables/0-1.js",
+        "media/5-tech-vegetables/1-0.js",
+        "media/5-tech-vegetables/1-1.js"
+      ],
+      "dimensions": [
+        [
+          1440,
+          2037
+        ],
+        [
+          1440,
+          2037
+        ],
+        [
+          1440,
+          2037
+        ],
+        [
+          1440,
+          2037
+        ],
+        [
+          1440,
+          2037
+        ]
+      ],
+      "sourceSha256": "2c610d1c691dcd04300b234d25704fd086bf7f0e8b1e7e5131981be73e370388"
+    },
+    {
+      "id": "6-tech-plan",
+      "title": "Групповой проект. План на бумаге",
+      "topic": "Групповой проект. План на бумаге",
+      "grade": 6,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "28",
+      "order": 35,
+      "entry": "collection/6-tech-plan.html",
+      "format": "tiled-html-v1",
+      "textMode": true,
+      "assets": [
+        "media/6-tech-plan/0-0.js",
+        "media/6-tech-plan/0-1.js",
+        "media/6-tech-plan/1-0.js",
+        "media/6-tech-plan/1-1.js"
+      ],
+      "dimensions": [
+        [
+          1440,
+          2037
+        ],
+        [
+          1440,
+          2037
+        ],
+        [
+          1440,
+          2037
+        ],
+        [
+          1440,
+          2037
+        ],
+        [
+          1440,
+          2037
+        ]
+      ],
+      "sourceSha256": "d54cefa95eecc4dda521e4675c3bbf461de71a060366053bda16c7cf6e522518"
     }
   ]
 }
