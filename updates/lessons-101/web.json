@@ -6074,6 +6074,84 @@
           1584
         ]
       ]
+    },
+    {
+      "id": "pdf-it-5-015-lesson",
+      "title": "Работа с фрагментами текста. Практикум № 8",
+      "topic": "Работа с фрагментами текста. Практикум № 8",
+      "grade": 5,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 3,
+      "lessonNumber": "15",
+      "order": 15,
+      "entry": "collection/pdf-it-5-015-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-a5/73f9626f3a93fdaaeee95.js",
+        "media/course-94/497ea836232bc5ba17156.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ],
+      "sourceSha256": "e80f7282dffef19c28937180d1e3c3128da520c8b89f6e153a3b13db2043b2d7"
+    },
+    {
+      "id": "pdf-project-10-015-lesson",
+      "title": "Методы исследования",
+      "topic": "Методы исследования",
+      "grade": 10,
+      "subject": "project",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "15",
+      "order": 15,
+      "entry": "collection/pdf-project-10-015-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-26/85a5b2b665005203446d7.js",
+        "media/course-59/a8f07f6398b335fe9fb6d.js",
+        "media/course-df/6fe6ff10ce69f88a97e62.js",
+        "media/course-14/f7ba52d157e1256f07c92.js"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ],
+      "sourceSha256": "eac6b40afc4a337b188e49ce360ac683c1083e2b5c6f0dbea51918c746e5c7ef"
     }
   ]
 }
