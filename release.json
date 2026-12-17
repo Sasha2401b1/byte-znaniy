@@ -1,0 +1,25 @@
+{
+  "releaseFormat": "byte-static-v1",
+  "version": "1.1.0",
+  "author": "Бойко Александр Сергеевич",
+  "sourceCommits": {
+    "main": "79d6308eef0112a8fc1aa9788f0c577689103f32",
+    "materials": "ab6ad18d0b9a679550f400fb1f00499bd8107e27"
+  },
+  "counts": {
+    "materials": 253,
+    "comics": 20,
+    "pages": 1880
+  },
+  "hidden": [],
+  "required": [
+    "collection/5-tech-vegetables.html",
+    "collection/6-tech-plan.html",
+    "assets/bz-exit-101.js",
+    "assets/bz-exit-101.css"
+  ],
+  "notes": [
+    "Там, где кончаются ступени: уроки № 14–15",
+    "Незнакомец в белом: возвращён с разрешения автора, финальная версия v5, 35 страниц, 68 иллюстраций"
+  ]
+}

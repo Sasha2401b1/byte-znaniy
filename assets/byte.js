@@ -58,6 +58,13 @@
    if(!e.target.closest('#phone-nav,#menu-btn'))closePhone();
    if(!e.target.closest('.drop'))picker.open=false;
  });
+
+ $('[data-to-top]').forEach(a=>a.addEventListener('click',e=>{
+   if(!plain(e))return;
+   e.preventDefault();
+   history.replaceState?.(null,'',location.pathname+location.search+'#page-top');
+   window.scrollTo({top:0,left:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+ }));
  const about=$('#about-dialog');
  $$('[data-about]').forEach(a=>a.onclick=e=>{
    if(!plain(e)||!about.showModal)return;
