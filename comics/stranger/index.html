@@ -52,7 +52,7 @@ article.strip{width:min(100%,660px);aspect-ratio:auto;background:#0b2138;padding
 @media(max-width:720px){#full{display:none}nav{gap:5px;padding:5px 6px}select{width:0;min-width:47px}#mode{font-size:13px;padding:0 6px}output{font-size:12px}#zoom{font-size:13px}}
 @media(max-width:410px){body:not(.reading) output{display:none}}
 @media(max-width:340px){output{display:none}}
-#leave{font-size:15px;line-height:1;font-weight:750;background:#ffda80;color:#142238;border:1px solid #ffebbf;white-space:nowrap}
+#leave{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:0 12px;min-height:42px;border-radius:9px;font-size:15px;line-height:1;font-weight:750;background:#ffda80;color:#142238;border:1px solid #ffebbf;white-space:nowrap}
 #leave:hover{background:#ffedc1}
 #closed{padding:24px;max-width:min(420px,90vw);border:1px solid #456581;border-radius:16px;background:#10273d;color:#fff4db;text-align:center}
 #closed::backdrop{background:#031321f5}
@@ -69,7 +69,7 @@ article.strip{width:min(100%,660px);aspect-ratio:auto;background:#0b2138;padding
 <main><article aria-label="Страница комикса"></article></main>
 <button id="load-status" type="button" aria-live="polite" hidden>Загрузка…</button>
 <nav aria-label="Чтение комикса">
-<button id="leave" aria-label="Выйти из читалки" title="Выйти из читалки (Esc)">Выход</button>
+<a id="leave" href="../../index.html?section=comics&amp;grade=5#materials" aria-label="Выйти из читалки" title="Выйти из читалки (Esc)" aria-keyshortcuts="Escape">Выход</a>
 <a id="previous-episode" href="../stupeni/index.html" aria-label="Предыдущий выпуск: Там, где кончаются ступени">← Выпуск 2</a><span class="logo">СЛЕД ГИПЕРБОРЕИ</span>
 <button id="prev" aria-label="Предыдущая страница">←</button>
 <select aria-label="Перейти на страницу"></select>
@@ -172,7 +172,7 @@ function drawFrames(info){
  jump.onclick=()=>show(again?0:page+1)
  sheet.setAttribute('aria-label',info.title)
 }
-mode.onclick=()=>{strip=!strip;scale=1;show(page)}
+mode.onclick=()=>{strip=!strip;scale=1;show(requested)}
 
 function applyText(){
  const info=book?.pages?.[page]
@@ -247,9 +247,8 @@ window.addEventListener('resize',size)
 const closedBook=$('#closed')
 function leaveReader(){
  if(document.fullscreenElement){document.exitFullscreen().catch(()=>{});return}
- location.assign('../../index.html?section=comics&grade=5#materials');
+ $('#leave').click();
 }
-$('#leave').onclick=leaveReader
 closedBook.onclose=()=>{if(closedBook.returnValue==='first')show(0)}
 window.addEventListener('keydown',e=>{
  if(closedBook.open)return
