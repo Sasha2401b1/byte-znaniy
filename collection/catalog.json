@@ -8684,11 +8684,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-e6/0e0d90952968a30a6693e.js",
-        "media/course-c2/9f5d9afe3d13f4b457b1a.js",
-        "media/course-80/08221171ab6048db8f585.js",
-        "media/course-7a/58f498c69df09e36ccb85.js",
-        "lessons/files/d2d9ec03a29df9791de8.bin"
+        "media/course-e6/6a5a639445-0-0.js",
+        "media/course-c2/6a5a639445-0-1.js",
+        "media/course-80/6a5a639445-1-0.js",
+        "media/course-7a/6a5a639445-1-1.js",
+        "lessons/files/6a5a63944542e916162c.bin"
       ],
       "dimensions": [
         [
@@ -8731,8 +8731,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-tech-7-002-lesson.pdf",
           "path": "materials/pdf-tech-7-002-lesson.pdf",
-          "bytes": 77606,
-          "sha256": "d2d9ec03a29df9791de8b0b0e781f4b9a218909d9bbe52174d1595f9be4384aa",
+          "bytes": 74902,
+          "sha256": "6a5a63944542e916162c37c59619328333ceb1f944826819d25f5494e7d6db93",
           "pages": 8
         }
       ]
@@ -8810,7 +8810,8 @@
       "assets": [
         "media/course-29/b0feddb433fd8890259ce.js",
         "media/course-de/67419c480ec06a0fe8dda.js",
-        "lessons/files/14b90240b85535a4c257.bin"
+        "lessons/files/14b90240b85535a4c257.bin",
+        "lessons/files/fd9a4305210d9e0712ae.bin"
       ],
       "dimensions": [
         [
@@ -8830,15 +8831,24 @@
           1584
         ]
       ],
-      "summary": "На примере заказа на сто деталей для стола составь схему движения данных от заказа до проверки результата.",
+      "summary": "Проследи путь заказа на сто деталей для стола. В отдельной работе можно выбрать одну из шести цифровых технологий и описать её применение по образцу.",
       "downloads": [
         {
-          "label": "",
-          "caption": "Скачать PDF",
+          "label": "Схема заказа",
+          "caption": "Схема заказа · PDF",
           "filename": "pdf-tech-7-004-lesson.pdf",
           "path": "materials/pdf-tech-7-004-lesson.pdf",
           "bytes": 95634,
           "sha256": "14b90240b85535a4c2571b37e5f40bc50461dd5566e236198c5838972b561745",
+          "pages": 4
+        },
+        {
+          "label": "Технология на выбор",
+          "caption": "Технология на выбор · PDF",
+          "filename": "pdf-tech-7-004-choice.pdf",
+          "path": "materials/pdf-tech-7-004-choice.pdf",
+          "bytes": 247277,
+          "sha256": "fd9a4305210d9e0712aeaed10a655eecf6638feae562ee6cf72e23d3c90e4db5",
           "pages": 4
         }
       ]
@@ -8979,7 +8989,7 @@
           1584
         ]
       ],
-      "summary": "Рассмотри чертёж винтового зажима и объясни, как поворот рукоятки помогает закрепить заготовку.",
+      "summary": "Прочитай сборочный чертёж винтового зажима. В отдельном PDF показано, как оформить ответ на примере болтового соединения.",
       "downloads": [
         {
           "label": "",
@@ -9016,13 +9026,13 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-5a/bb6a16bf1222b6a2df6d1.js",
-        "media/course-5e/347d2906935b2c498b5cd.js",
-        "media/course-7d/c61a48d7ed287000f90a6.js",
-        "media/course-f8/dfe1f3208c9b3249eac8a.js",
-        "media/course-79/1da5423f8794ab5649170.js",
-        "media/course-8a/a56c726dd69fc313a74c1.js",
-        "lessons/files/1f5d4a5270cade63d649.bin"
+        "media/course-5a/577f36a027-0-0.js",
+        "media/course-5e/577f36a027-0-1.js",
+        "media/course-7d/577f36a027-1-0.js",
+        "media/course-f8/577f36a027-1-1.js",
+        "media/course-79/577f36a027-2-0.js",
+        "media/course-8a/577f36a027-2-1.js",
+        "lessons/files/577f36a0279b9a4895ab.bin"
       ],
       "dimensions": [
         [
@@ -9081,8 +9091,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-tech-7-007-lesson.pdf",
           "path": "materials/pdf-tech-7-007-lesson.pdf",
-          "bytes": 694041,
-          "sha256": "1f5d4a5270cade63d6498110540be1830ed20b82101807a6f4b929b706c4dcc0",
+          "bytes": 691572,
+          "sha256": "577f36a0279b9a4895ab4505816bde605c3db16aa80fa1a3c9848edeb90f4a13",
           "pages": 12
         }
       ]
@@ -9184,11 +9194,11 @@
         "media/course-bf/391b01f8d1f98df21b51e.js",
         "media/course-9b/5811c3c217d14402ff9b6.js",
         "media/course-88/103555ab2020d416087e3.js",
-        "media/course-48/738c95120fe627085c8c1.js",
-        "media/course-2d/c98ee2f0e20700d67ec56.js",
+        "media/course-48/d8bc27f7c3-2-0.js",
+        "media/course-2d/d8bc27f7c3-2-1.js",
         "media/course-ba/5170cee960695c09d7677.js",
         "media/course-db/7fd47bde44dc94aad2c77.js",
-        "lessons/files/8ea1d6512dc93a4cce4c.bin"
+        "lessons/files/d8bc27f7c35e1e805cef.bin"
       ],
       "dimensions": [
         [
@@ -9251,8 +9261,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-tech-7-009-lesson.pdf",
           "path": "materials/pdf-tech-7-009-lesson.pdf",
-          "bytes": 4955371,
-          "sha256": "8ea1d6512dc93a4cce4c47f215bc4b3548ba05fd51be7cb5d538c93a3a7ce9cb",
+          "bytes": 4939492,
+          "sha256": "d8bc27f7c35e1e805cef22d6d78f6b32e090198ff2eb75e4ad8fb1eb113c5a95",
           "pages": 13
         }
       ]
@@ -9759,7 +9769,7 @@
           1584
         ]
       ],
-      "summary": "Построй в КОМПАС-3D модель домика с двускатной крышей и сравни её детали с плоской развёрткой.",
+      "summary": "Построй модель домика в КОМПАС-3D и сравни её с развёрткой. Если работаешь без программы, распечатай шаблоны из второго PDF на листах А4 в масштабе 100 %.",
       "downloads": [
         {
           "label": "",
@@ -9864,7 +9874,7 @@
           1584
         ]
       ],
-      "summary": "Найди ошибки в готовом чертеже макета, внеси изменения и проверь, совпадают ли размеры деталей.",
+      "summary": "Исправь ошибки в чертеже макета и проверь размеры деталей. Если нет доступа к программе, открой задание на бумаге на странице 4.",
       "downloads": [
         {
           "label": "",
@@ -9970,7 +9980,7 @@
           1584
         ]
       ],
-      "summary": "Собери макет домика из подготовленных деталей и проверь точность соединений и аккуратность сборки.",
+      "summary": "Собери домик и проверь точность соединений. Если развёртка не сохранилась, воспользуйся запасным вариантом на странице 5.",
       "downloads": [
         {
           "label": "",
@@ -9998,11 +10008,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-71/eef1c13f09031799a3d92.js",
-        "media/course-11/57d0a4446cbf5e575f068.js",
+        "media/course-71/bba267dc62-0-0.js",
+        "media/course-11/bba267dc62-0-1.js",
         "media/course-c8/bb529d764403a79719518.js",
         "media/course-1e/a19521946ffaf9a181c21.js",
-        "lessons/files/fb15117cc5821e3a9f0b.bin"
+        "lessons/files/bba267dc6261c8b0d463.bin"
       ],
       "dimensions": [
         [
@@ -10041,8 +10051,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-tech-7-023-lesson.pdf",
           "path": "materials/pdf-tech-7-023-lesson.pdf",
-          "bytes": 1550743,
-          "sha256": "fb15117cc5821e3a9f0b37220bc3430161801838f8c438e89cb85f604ca6276c",
+          "bytes": 1550778,
+          "sha256": "bba267dc6261c8b0d463225ca5c2705a46f320bf4ed3b50c7ca93ec58ded1655",
           "pages": 7
         }
       ]
@@ -10112,7 +10122,8 @@
         "media/course-da/7c7d75d5d31ccbe1e21fc.js",
         "media/course-62/6aa32e7fda1c259a1c6a7.js",
         "media/course-88/856e81414d1f4f942f78b.js",
-        "lessons/files/bf8cb3f6391c73edca09.bin"
+        "lessons/files/bf8cb3f6391c73edca09.bin",
+        "lessons/files/bc810e9653c5be63bca9.bin"
       ],
       "dimensions": [
         [
@@ -10136,16 +10147,25 @@
           1584
         ]
       ],
-      "summary": "Выясни, как выбор способа обработки зависит от формы детали и чем проверить точность готового изделия.",
+      "summary": "Разберись, как выбрать способ обработки детали. В PDF для 7-А от 15 декабря есть задание в тетради об инструментах и правилах безопасности для своего проекта.",
       "downloads": [
         {
-          "label": "",
-          "caption": "Скачать PDF",
+          "label": "Общий конспект",
+          "caption": "Общий конспект · PDF",
           "filename": "pdf-tech-7-025-lesson.pdf",
           "path": "materials/pdf-tech-7-025-lesson.pdf",
           "bytes": 533840,
           "sha256": "bf8cb3f6391c73edca0916a8ef48a082cc26a46779749399b1e92bcebf3118bb",
           "pages": 5
+        },
+        {
+          "label": "7-А · 15 декабря",
+          "caption": "7-А · 15 декабря · PDF",
+          "filename": "pdf-tech-7-025-class-a.pdf",
+          "path": "materials/pdf-tech-7-025-class-a.pdf",
+          "bytes": 254105,
+          "sha256": "bc810e9653c5be63bca9b1ed84d6091b4c6b041b5895993640251b48ea08f4b9",
+          "pages": 4
         }
       ]
     },
@@ -10321,7 +10341,7 @@
       ],
       "lessonDate": "2026-12-17",
       "classLabel": "7-Б",
-      "summary": "На примере подставки для телефона разбери порядок пробной сборки, подгонки деталей и проверки качества.",
+      "summary": "По технологической карте подставки для телефона восстанови порядок сборки. В тетради раздели соединения на разъёмные и неразъёмные.",
       "downloads": [
         {
           "label": "",
