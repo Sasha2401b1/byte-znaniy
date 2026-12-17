@@ -1,5 +1,13 @@
 'use strict';
 (() => {
+  const script = document.currentScript;
+  if (!document.querySelector('link[data-bz-exit-101]')) {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = new URL('bz-exit-101.css', script?.src || location.href).href;
+    css.dataset.bzExit101 = '';
+    document.head.appendChild(css);
+  }
   if (document.getElementById('bz-exit-101')) return;
   const comic = location.pathname.includes('/comics/');
   const target = comic
