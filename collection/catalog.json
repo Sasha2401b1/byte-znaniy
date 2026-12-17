@@ -11450,11 +11450,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-23/de400fcd8b55bbf26e853.js",
-        "media/course-1b/0ba06676e7aeaaa812b08.js",
-        "media/course-3d/f1994cdbfc6b8ee628298.js",
-        "media/course-05/e1c17d7ae293f60988d5f.js",
-        "lessons/files/6cca19dc450a6b003bc9.bin"
+        "media/course-23/58988d7985-0-0.js",
+        "media/course-1b/58988d7985-0-1.js",
+        "media/course-3d/58988d7985-1-0.js",
+        "media/course-05/58988d7985-1-1.js",
+        "lessons/files/58988d798585d3bfbd97.bin"
       ],
       "dimensions": [
         [
@@ -11497,8 +11497,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-tech-8-001-lesson.pdf",
           "path": "materials/pdf-tech-8-001-lesson.pdf",
-          "bytes": 878649,
-          "sha256": "6cca19dc450a6b003bc971a7a2c9e7dc46b299dd3aa134c7ce4bbbb819104d3e",
+          "bytes": 864539,
+          "sha256": "58988d798585d3bfbd975ea98f81ad1222912a5bcbc875ddcceb0041e56cbce6",
           "pages": 8
         }
       ]
@@ -11610,7 +11610,7 @@
           1584
         ]
       ],
-      "summary": "Разберись, как связаны спрос и предложение на рынке труда и что помимо зарплаты важно при выборе работы.",
+      "summary": "Разбери объявление о вакансии, сравни навыки специалистов и узнай, как на примере региона рассчитать уровень безработицы.",
       "downloads": [
         {
           "label": "",
@@ -11638,13 +11638,13 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-c6/918b31c3ab6ebd6ac89d1.js",
-        "media/course-1a/ad03c04a0e7865fcd795c.js",
+        "media/course-c6/b8af09f514-0-0.js",
+        "media/course-1a/b8af09f514-0-1.js",
         "media/course-24/946f3a5b40e4065d6e2dd.js",
         "media/course-fe/2e3598d19d807183538a6.js",
         "media/course-12/6c2beaccfd9dcdab326b1.js",
         "media/course-df/10169f7d380bc392ea121.js",
-        "lessons/files/61edb4c1437e5bd1a401.bin"
+        "lessons/files/b8af09f514f2fe4f3bd1.bin"
       ],
       "dimensions": [
         [
@@ -11688,15 +11688,15 @@
           1584
         ]
       ],
-      "summary": "Узнай, как по эскизу создают объёмную модель и чертёж детали и кому из специалистов нужны эти навыки.",
+      "summary": "Проследи, как по эскизу строят трёхмерную модель детали. На странице 9 сравни задачи инженера-конструктора, моделлера и визуализатора.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-tech-8-005-lesson.pdf",
           "path": "materials/pdf-tech-8-005-lesson.pdf",
-          "bytes": 1247968,
-          "sha256": "61edb4c1437e5bd1a401b8ed536f469a774597bba84a3e89fae7a41946384621",
+          "bytes": 1241227,
+          "sha256": "b8af09f514f2fe4f3bd193e7f8ef5771c03fc1d51b745c2a2342665240e18258",
           "pages": 10
         }
       ]
@@ -11756,7 +11756,7 @@
           1584
         ]
       ],
-      "summary": "Создай трёхмерную модель в САПР и проверь форму и размеры детали до того, как начнётся её изготовление.",
+      "summary": "В КОМПАС-3D создай пластину размером 60 × 40 × 10 мм со сквозным отверстием диаметром 14 мм. Проверь размеры готовой модели.",
       "downloads": [
         {
           "label": "",
@@ -11844,7 +11844,7 @@
           1584
         ]
       ],
-      "summary": "Выясни, где применяют прототипы, и предложи два испытания для проверки собственного образца.",
+      "summary": "Нарисуй на листе А4 органайзер для канцелярских принадлежностей. Подпиши размеры и предложи два испытания для проверки прототипа.",
       "downloads": [
         {
           "label": "",
@@ -11871,11 +11871,11 @@
         "lessons/files/cfbafab6bf3d7aca8bfb.bin"
       ],
       "lessonNumber": "9",
-      "summary": "Продумай, как проверить идею держателя для двух кабелей, прежде чем изготавливать готовое изделие.",
+      "summary": "На примере держателя для двух кабелей разберись, что можно проверить на макете. В PDF к уроку дано задание про настольный органайзер.",
       "downloads": [
         {
-          "label": "Материал к уроку",
-          "caption": "К уроку · PDF",
+          "label": "Органайзер",
+          "caption": "Органайзер · PDF",
           "filename": "pdf-tech-8-009-lesson.pdf",
           "path": "materials/pdf-tech-8-009-lesson.pdf",
           "bytes": 55224,
@@ -11931,7 +11931,7 @@
           1584
         ]
       ],
-      "summary": "Сравни инструменты создания и подготовки 3D-модели к печати и выясни, как заранее заметить ошибку в конструкции.",
+      "summary": "Разбери, как из квадрата получается куб и зачем при подготовке модели к печати нужен слайсер. Задание без компьютера есть на странице 6.",
       "downloads": [
         {
           "label": "",
@@ -12009,11 +12009,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-f2/b59503181cabc450daf17.js",
-        "media/course-a7/aac1bc64dc29bd90a5f43.js",
+        "media/course-f2/9165846e58-0-0.js",
+        "media/course-a7/9165846e58-0-1.js",
         "media/course-a1/2e7bdb9abda84ca232709.js",
         "media/course-aa/80714d26153179cbcf60f.js",
-        "lessons/files/30a784f6b5c751e19d92.bin"
+        "lessons/files/9165846e58384482ffe2.bin"
       ],
       "dimensions": [
         [
@@ -12037,15 +12037,15 @@
           1584
         ]
       ],
-      "summary": "Обоснуй конструкцию держателя для двух кабелей и составь список ресурсов, необходимых для проверки идеи.",
+      "summary": "На примере держателя для двух кабелей сравни способы проверки идеи. В тетради обоснуй свой проект и перечисли нужные ресурсы.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-tech-8-012-lesson.pdf",
           "path": "materials/pdf-tech-8-012-lesson.pdf",
-          "bytes": 361851,
-          "sha256": "30a784f6b5c751e19d92f6e49260e666ba7bb9ca0a0b2bdc9006356ed85f1b8c",
+          "bytes": 360282,
+          "sha256": "9165846e58384482ffe2687e055ee8c852cca21be619f545da61f1c1e9d4dc62",
           "pages": 5
         }
       ]
@@ -12067,9 +12067,9 @@
       "assets": [
         "media/course-dd/c38f8c9f7b2d096c26663.js",
         "media/course-08/c0c5c9a0e2f818ce3c7d0.js",
-        "media/course-86/d60e302456f92989edf8e.js",
-        "media/course-9f/e68e4e78aeda7a69a8053.js",
-        "lessons/files/21b4b08d9aa83850820a.bin"
+        "media/course-86/18969851e8-1-0.js",
+        "media/course-9f/18969851e8-1-1.js",
+        "lessons/files/18969851e80697cfc4fa.bin"
       ],
       "dimensions": [
         [
@@ -12097,15 +12097,15 @@
           1584
         ]
       ],
-      "summary": "Сравни виды 3D-принтеров и нарисуй на бумаге эскиз держателя, который не даст кабелям соскользнуть за стол.",
+      "summary": "Сравни виды 3D-принтеров и нарисуй эскиз своего прототипа в тетради. Держатель для двух кабелей на странице 5 служит образцом.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-tech-8-013-lesson.pdf",
           "path": "materials/pdf-tech-8-013-lesson.pdf",
-          "bytes": 492866,
-          "sha256": "21b4b08d9aa83850820a590b2fc8f47eccc013ae9c385d7b594748933cdf27a2",
+          "bytes": 477087,
+          "sha256": "18969851e80697cfc4fac97f636db8fd85cc010d68ebb46f1723c13a3d1adf4a",
           "pages": 6
         }
       ]
@@ -12125,12 +12125,12 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-d6/67c3baad945c84ba26583.js",
-        "media/course-ad/4f6d86399bec0f30f1739.js",
-        "media/course-52/1f57a0a3d4ea4cd5f73bc.js",
-        "media/course-1f/3fba961f261649a394701.js",
-        "lessons/files/76e90dfa3287ab17248e.bin",
-        "lessons/files/13d4034a3bef0846c901.bin"
+        "media/course-d6/76329a8618-0-0.js",
+        "media/course-ad/76329a8618-0-1.js",
+        "media/course-52/76329a8618-1-0.js",
+        "media/course-1f/76329a8618-1-1.js",
+        "lessons/files/76329a86188a62619243.bin",
+        "lessons/files/73bfd80be05bf0cb9337.bin"
       ],
       "dimensions": [
         [
@@ -12171,11 +12171,11 @@
           "format": "tiled-html-v1",
           "textMode": false,
           "assets": [
-            "media/course-d6/67c3baad945c84ba26583.js",
-            "media/course-cc/4a8cb4480f633902f687a.js",
-            "media/course-52/1f57a0a3d4ea4cd5f73bc.js",
-            "media/course-76/0028e96a1ac982273a883.js",
-            "lessons/files/13d4034a3bef0846c901.bin"
+            "media/course-d6/73bfd80be0-0-0.js",
+            "media/course-cc/73bfd80be0-0-1.js",
+            "media/course-52/73bfd80be0-1-0.js",
+            "media/course-76/73bfd80be0-1-1.js",
+            "lessons/files/73bfd80be05bf0cb9337.bin"
           ],
           "dimensions": [
             [
@@ -12201,30 +12201,30 @@
           ],
           "classLabel": "8-Б",
           "lessonDate": "2026-12-18",
-          "summary": "Разбери по схеме устройство FDM-принтера и преврати эскиз прототипа в рабочий рисунок с размерами.",
+          "summary": "По фотографиям и схеме найди узлы 3D-принтера. В тетради выполни рабочий рисунок своего изделия в двух видах с размерами. Печатать деталь не нужно.",
           "downloads": [
             {
               "label": "8-Б",
               "caption": "8-Б · PDF",
               "filename": "pdf-tech-8-014-class-b.pdf",
               "path": "materials/pdf-tech-8-014-class-b.pdf",
-              "bytes": 269228,
-              "sha256": "13d4034a3bef0846c9019bf9481a8cf4d99b0a19d6ff59ebf8862519de31fb3e",
+              "bytes": 1428914,
+              "sha256": "73bfd80be05bf0cb9337e9f76bf8c57106e9984c437ec04ac14e3986c3ef9942",
               "pages": 5
             }
           ]
         }
       ],
       "lessonDate": "2026-12-18",
-      "summary": "Разбери по схеме устройство FDM-принтера и преврати эскиз прототипа в рабочий рисунок с размерами.",
+      "summary": "По фотографиям и схеме найди узлы 3D-принтера. В тетради выполни рабочий рисунок своего изделия в двух видах с размерами. Печатать деталь не нужно.",
       "downloads": [
         {
           "label": "8-А",
           "caption": "8-А · PDF",
           "filename": "pdf-tech-8-014-class-a.pdf",
           "path": "materials/pdf-tech-8-014-class-a.pdf",
-          "bytes": 269229,
-          "sha256": "76e90dfa3287ab17248ef5dd5d3c505be663874fa31a92da4de4ea0bd9dd3967",
+          "bytes": 1428928,
+          "sha256": "76329a86188a6261924305edd6076578e6ad6b4cd433e7e03d405f6c36962ff0",
           "pages": 5
         },
         {
@@ -12232,8 +12232,8 @@
           "caption": "8-Б · PDF",
           "filename": "pdf-tech-8-014-class-b.pdf",
           "path": "materials/pdf-tech-8-014-class-b.pdf",
-          "bytes": 269228,
-          "sha256": "13d4034a3bef0846c9019bf9481a8cf4d99b0a19d6ff59ebf8862519de31fb3e",
+          "bytes": 1428914,
+          "sha256": "73bfd80be05bf0cb9337e9f76bf8c57106e9984c437ec04ac14e3986c3ef9942",
           "pages": 5
         }
       ]
