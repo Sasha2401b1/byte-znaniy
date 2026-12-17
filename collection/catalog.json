@@ -5610,7 +5610,7 @@
       "topic": "Эскиз модели технического устройства",
       "grade": 6,
       "subject": "tech",
-      "kind": "n",
+      "kind": "p",
       "order": 3,
       "pages": 8,
       "entry": "collection/6-tech-device.html",
@@ -5658,7 +5658,7 @@
       ],
       "textMode": true,
       "lessonNumber": "2",
-      "summary": "На примере фонарика разберись, как передать на эскизе форму корпуса, расположение деталей и основные размеры.",
+      "summary": "На примере фонарика разбери, как показать форму и размеры устройства. На странице 8 выбери устройство и выполни эскиз от руки.",
       "downloads": [
         {
           "label": "",
@@ -6634,13 +6634,13 @@
       "entry": "collection/6-tech-print.html",
       "format": "tiled-html-v1",
       "assets": [
-        "media/cc8d5e34d6335a/47b991b16f-0-0.js",
-        "media/cc8d5e34d6335a/47b991b16f-0-1.js",
+        "media/cc8d5e34d6335a/5c1811c303-0-0.js",
+        "media/cc8d5e34d6335a/5c1811c303-0-1.js",
         "media/2af0d70dcb7d2f/47b991b16f-1-0.js",
         "media/2af0d70dcb7d2f/47b991b16f-1-1.js",
         "media/2af0d70dcb7d2f/47b991b16f-2-0.js",
         "media/2af0d70dcb7d2f/47b991b16f-2-1.js",
-        "lessons/files/17ce7145e9914d4dcb79.bin"
+        "lessons/files/5c1811c3031f0c6b8bea.bin"
       ],
       "dimensions": [
         [
@@ -6694,15 +6694,15 @@
       ],
       "textMode": true,
       "lessonNumber": "11",
-      "summary": "Сравни афишу, визитку и буклет и проследи путь печатного изделия от замысла до проверки макета.",
+      "summary": "Сравни афишу, визитку, буклет и приглашение. На страницах 8–11 разбери, как создают афишу школьной выставки. Сдавать этот пример не нужно.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "6-tech-print.pdf",
           "path": "materials/6-tech-print.pdf",
-          "bytes": 84984,
-          "sha256": "17ce7145e9914d4dcb79d287d60ae0d4b0c795386b661176e3e454c739fdf8a2",
+          "bytes": 69720,
+          "sha256": "5c1811c3031f0c6b8bea3e2e4e4bd0b1436673222dbb28a1f176398f90ac611d",
           "pages": 12
         }
       ]
@@ -6867,9 +6867,9 @@
       "entry": "collection/6-tech-properties.html",
       "format": "tiled-html-v1",
       "assets": [
-        "media/2a9b8c578b312f/8cd1145088-0-0.js",
-        "media/2a9b8c578b312f/8cd1145088-0-1.js",
-        "lessons/files/8cd1145088ab9818116f.bin"
+        "media/2a9b8c578b312f/a03f2fe973-0-0.js",
+        "media/2a9b8c578b312f/a03f2fe973-0-1.js",
+        "lessons/files/a03f2fe9735f04b54a54.bin"
       ],
       "dimensions": [
         [
@@ -6887,15 +6887,15 @@
       ],
       "textMode": true,
       "lessonNumber": "14",
-      "summary": "Сравни свойства стали, алюминия и меди по результатам опытов и объясни выбор материала для изделия.",
+      "summary": "Сравни подготовленные образцы стали, алюминия и меди. Для опыта нужен магнит. Запиши наблюдения в таблицу на странице 3.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "6-tech-properties.pdf",
           "path": "materials/6-tech-properties.pdf",
-          "bytes": 88179,
-          "sha256": "8cd1145088ab9818116f319e9c11c969e6274f81941dcb974111757ffa5e3407",
+          "bytes": 72659,
+          "sha256": "a03f2fe9735f04b54a54dbb73037a4dad4a94daae1b973fa4ce38961fcfa7c2e",
           "pages": 3
         }
       ]
@@ -7325,7 +7325,7 @@
       ],
       "textMode": true,
       "lessonNumber": "22",
-      "summary": "На примере подставки для книг проследи путь от проверки отдельных деталей по эскизу до сборки готового изделия.",
+      "summary": "Выполни проект подставки для смартфона на двух листах А4. Задание на странице 5. Подставка для книг дана как образец оформления.",
       "downloads": [
         {
           "label": "",
@@ -7642,11 +7642,11 @@
       "entry": "collection/6-tech-milk.html",
       "format": "tiled-html-v1",
       "assets": [
-        "media/605febbd24e787/3578e0c43b-0-0.js",
-        "media/605febbd24e787/3578e0c43b-0-1.js",
+        "media/605febbd24e787/744cdefc4e-0-0.js",
+        "media/605febbd24e787/744cdefc4e-0-1.js",
         "media/605febbd24e787/3578e0c43b-1-0.js",
         "media/605febbd24e787/3578e0c43b-1-1.js",
-        "lessons/files/3578e0c43bc18e3c6ca5.bin"
+        "lessons/files/744cdefc4edaf9caa6ba.bin"
       ],
       "dimensions": [
         [
@@ -7672,15 +7672,15 @@
       ],
       "textMode": true,
       "lessonNumber": "27",
-      "summary": "Узнай, как получают кефир и творог и какие сведения на упаковке помогут выбрать и хранить молочный продукт.",
+      "summary": "Сравни способы обработки молока и найди на упаковке два срока хранения — до вскрытия и после него. Узнай, как получают кефир и творог.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "6-tech-milk.pdf",
           "path": "materials/6-tech-milk.pdf",
-          "bytes": 548734,
-          "sha256": "3578e0c43bc18e3c6ca58194bc3176602376d007c584eaf98c3ffeec00b99df0",
+          "bytes": 532875,
+          "sha256": "744cdefc4edaf9caa6bab9652513339a379f604633273cfd278509cb426ecb47",
           "pages": 5
         }
       ]
@@ -7729,7 +7729,7 @@
         ]
       ],
       "sourceSha256": "d54cefa95eecc4dda521e4675c3bbf461de71a060366053bda16c7cf6e522518",
-      "summary": "Составь в тетради план памятки о молочном перекусе и распредели обязанности между участниками воображаемой группы.",
+      "summary": "Составь в тетради план памятки о молочном перекусе и распредели роли в воображаемой группе. Работу можно выполнить самостоятельно, без приготовления блюд.",
       "downloads": [
         {
           "label": "",
@@ -7781,7 +7781,7 @@
       ],
       "lessonDate": "2026-12-17",
       "classLabel": "6-А",
-      "summary": "По описаниям трёх продуктов реши, какие из них можно использовать в школьной столовой, и обоснуй свой выбор.",
+      "summary": "Узнай, какие блюда готовят из молока. Выполни лабораторную работу в тетради по трём описаниям продуктов. Пробовать продукты не нужно.",
       "downloads": [
         {
           "label": "",
