@@ -2455,11 +2455,11 @@
       "assets": [
         "media/4a8a3c21f1f32a/6b28262f71-0-0.js",
         "media/4a8a3c21f1f32a/6b28262f71-0-1.js",
-        "media/4a8a3c21f1f32a/6b28262f71-1-0.js",
-        "media/c38b00f95ca30e/6b28262f71-1-1.js",
+        "media/4a8a3c21f1f32a/38f1cee31e-1-0.js",
+        "media/c38b00f95ca30e/38f1cee31e-1-1.js",
         "media/c38b00f95ca30e/6b28262f71-2-0.js",
         "media/c38b00f95ca30e/6b28262f71-2-1.js",
-        "lessons/files/6b28262f71085fe83138.bin"
+        "lessons/files/38f1cee31eed82e6aadf.bin"
       ],
       "dimensions": [
         [
@@ -2501,15 +2501,15 @@
       ],
       "textMode": false,
       "lessonNumber": "5",
-      "summary": "На чертеже планки найди размеры детали и диаметр отверстия, а затем объясни, что означает указанный масштаб.",
+      "summary": "Прочитай чертёж детали «Планка». На странице 8 найди десять вопросов и ответь на них на отдельном листе А4.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "5-tech-drawing.pdf",
           "path": "materials/5-tech-drawing.pdf",
-          "bytes": 1535229,
-          "sha256": "6b28262f71085fe831389f464257a6627e8ac7c34601476a4c3fdb076d1c6187",
+          "bytes": 1541851,
+          "sha256": "38f1cee31eed82e6aadfa830a801eb736552abe4a49a08ad6821e1c57223de70",
           "pages": 9
         }
       ]
@@ -2526,9 +2526,9 @@
       "entry": "collection/5-tech-case.html",
       "format": "tiled-html-v1",
       "assets": [
-        "media/c38b00f95ca30e/3f947e3d2f-0-0.js",
-        "media/c38b00f95ca30e/3f947e3d2f-0-1.js",
-        "lessons/files/3f947e3d2fc08005a4bb.bin"
+        "media/c38b00f95ca30e/d1cfa7df3d-0-0.js",
+        "media/c38b00f95ca30e/d1cfa7df3d-0-1.js",
+        "lessons/files/d1cfa7df3ddf2b24e28b.bin"
       ],
       "dimensions": [
         [
@@ -2542,15 +2542,15 @@
       ],
       "textMode": true,
       "lessonNumber": "6",
-      "summary": "Рассмотри развёртку футляра размером 120 × 70 × 30 мм и определи, где бумагу нужно разрезать, а где согнуть.",
+      "summary": "Начерти развёртку футляра размером 120 × 70 × 30 мм. Найди четыре клапана и отличи линии разреза от линий сгиба.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "5-tech-case.pdf",
           "path": "materials/5-tech-case.pdf",
-          "bytes": 397893,
-          "sha256": "3f947e3d2fc08005a4bb5b6b811e1b711db97bcd53ce877fce95410913437e44",
+          "bytes": 254462,
+          "sha256": "d1cfa7df3ddf2b24e28b4919a9e8400cb633c3de69e8a59af0c0138dfa4589fc",
           "pages": 2
         }
       ]
@@ -2760,7 +2760,7 @@
       "topic": "Чертёжный шрифт",
       "grade": 5,
       "subject": "tech",
-      "kind": "n",
+      "kind": "p",
       "order": 13,
       "pages": 9,
       "entry": "collection/5-tech-lettering.html",
@@ -3064,7 +3064,7 @@
       ],
       "textMode": true,
       "lessonNumber": "14",
-      "summary": "Узнай, как менялось производство бумаги со времён Древнего Китая, и составь технологическую карту оригами «Лилия».",
+      "summary": "Проследи, как менялось производство бумаги. Для практикума по оригами «Лилия» понадобится отдельная видеозапись учителя.",
       "downloads": [
         {
           "label": "",
@@ -3330,8 +3330,8 @@
     },
     {
       "id": "5-tech-drilling",
-      "title": "Проект из древесины. Сверление",
-      "topic": "Проект из древесины. Сверление",
+      "title": "Проект из древесины. Операции с электроинструментами",
+      "topic": "Проект из древесины. Операции с электроинструментами",
       "grade": 5,
       "subject": "tech",
       "kind": "n",
@@ -3374,7 +3374,7 @@
       ],
       "textMode": true,
       "lessonNumber": "20",
-      "summary": "Сопоставь операции с инструментами и объясни, чем мастер сделает отверстие, а чем выпилит деталь нужной формы.",
+      "summary": "Подбери инструменты для пиления, сверления и шлифования. Запиши в тетради, в каком порядке мастер выполнит операции.",
       "downloads": [
         {
           "label": "",
@@ -3866,11 +3866,11 @@
       ],
       "fullVersion": "5-tech-board-work",
       "lessonNumber": "26",
-      "summary": "Подготовь короткий рассказ о разделочной доске и объясни слушателям, как её форма связана с назначением.",
+      "summary": "Составь короткий рассказ о проекте. В PDF есть план выступления и карта оценки разделочной доски.",
       "downloads": [
         {
-          "label": "Материал к уроку",
-          "caption": "К уроку · PDF",
+          "label": "План выступления",
+          "caption": "План выступления · PDF",
           "filename": "5-tech-evaluation.pdf",
           "path": "materials/5-tech-evaluation.pdf",
           "bytes": 254029,
