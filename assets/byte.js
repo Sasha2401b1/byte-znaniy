@@ -59,7 +59,7 @@
    if(!e.target.closest('.drop'))picker.open=false;
  });
 
- $('[data-to-top]').forEach(a=>a.addEventListener('click',e=>{
+ $$('[data-to-top]').forEach(a=>a.addEventListener('click',e=>{
    if(!plain(e))return;
    e.preventDefault();
    history.replaceState?.(null,'',location.pathname+location.search+'#page-top');
@@ -134,7 +134,12 @@
     });
     $('.grades').hidden=!available.length;
     $('.grades').classList.toggle('limited',gradeSet.size<7);
-    $('.courses').hidden=onlySaved||!['5','6'].includes(grade);
+    $('.courses').hidden=onlySaved||!grade||section==='comics';
+    for(const b of $$('[data-course]')) b.hidden=!!b.dataset.course&&!all.some(c=>c.dataset.grade===grade&&c.dataset.subject===b.dataset.course);
+    for(const a of $$('.material-days a')){
+      if(new URL(a.href).searchParams.get('q')===query)a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    }
     for(const b of $$('[data-course]')) b.setAttribute('aria-pressed',String(b.dataset.course===(section==='comics'?'':section)));
     const matches=new Set(query?find(query):all);
     const eligible=available.filter(el=>(!grade||el.dataset.grade===grade)&&matches.has(el));
@@ -146,7 +151,7 @@
     }
     const filtered=eligible.filter(el=>!format||el.dataset.kind===format);
     if(!grade&&!query&&!onlySaved&&!format&&!section){
-      const picks=['5-it-info','6-it-info-process','5-it-keyboard','5-tech-technology','6-tech-models','6-it-devices','5-it-input','6-it-concept','steps','5-tech-board-work','6-tech-phone-stand','6-it-silence'];
+      const picks=['white-v5','pdf-it-5-015-lesson','pdf-tech-6-029-lesson','pdf-tech-7-028-lesson','pdf-it-8-014-lesson','pdf-project-10-015-lesson','pdf-it-7-014-lesson','pdf-tech-8-014-class-a','pdf-tech-9-015-lesson','pdf-it-11-014-lesson','pdf-it-9-013-lesson','steps'];
       const priority=el=>{const n=picks.indexOf(el.dataset.id);return n<0?100:n};
       filtered.sort((a,b)=>priority(a)-priority(b));
     }
@@ -205,9 +210,13 @@
  }
  $$('[data-course]').forEach(b=>b.onclick=()=>{section=b.dataset.course;format='';limit=12;render();setURL();catalog.scrollIntoView()});
  $$('[data-kindpick]').forEach(b=>b.onclick=()=>{format=b.dataset.kindpick;limit=12;render();setURL();catalog.scrollIntoView()});
- grades.forEach(b=>b.onclick=()=>{grade=b.dataset.grade;limit=12;render();setURL();catalog.scrollIntoView()});
+ grades.forEach(b=>b.onclick=()=>{grade=b.dataset.grade;limit=12;if(grade&&section&&!all.some(c=>c.dataset.grade===grade&&(c.dataset.subject===section||c.dataset.section===section)))section='';render();setURL();catalog.scrollIntoView()});
  $$('#empty .reset,.clear-section,#search-summary button').forEach(b=>b.onclick=()=>display());
  search.onsubmit=e=>{e.preventDefault();const term=q.value.trim();q.blur();display('',false,term)};
+ $$('.material-days a,.bz-grades a').forEach(el=>el.onclick=e=>{
+   if(!plain(e))return;
+   e.preventDefault();history.pushState(null,'',el.href);sync();catalog.scrollIntoView();
+ });
  $$('[data-pick]').forEach(el=>el.onclick=e=>{
    if(!plain(e))return;
    e.preventDefault();display(el.dataset.pick==='all'?'':el.dataset.pick);
@@ -222,17 +231,17 @@
  };
  function resume(){
    for(const c of all){
-     if(!c.dataset.pages)continue;
+     if(!c.dataset.pages||!c.querySelector('.read')||c.dataset.id==='white-v5')continue;
      const a=c.querySelector('.read'),url=c.querySelector('h3 a').href;
      try{const n=Number(localStorage.getItem('byteznaniy-'+c.dataset.id+'-v1-page'));
      const on=Number.isInteger(n)&&n>1&&n<Number(c.dataset.pages);
-     a.href=url+(on?'#p'+n:'');a.lastChild.textContent=on?'Продолжить · '+n:'Читать'}catch{}
+     a.href=url+(on?'#p'+n:'');if(!c.dataset.id.endsWith('-class-a'))a.lastChild.textContent=on?'Продолжить · '+n:'Читать'}catch{}
    }
    const a=$('#featured-read');
    try{
-     const n=Number(localStorage.getItem('byteznaniy-steps-v1-page'));
+     const n=Number(localStorage.getItem('stranger-page'));
      if(Number.isInteger(n)&&n>=2&&n<35){
-       a.href='comics/stupeni/index.html#p'+n;
+       a.href='comics/white-v5/index.html#'+n;
        a.querySelector('b').textContent='Продолжить';
        $('#featured-size').textContent='Стр. '+n+' из 35';
      }
@@ -242,4 +251,11 @@
  window.addEventListener('popstate',sync);
  window.addEventListener('pageshow',()=>{saved=currentSaved();bookmarks();resume();render()});
  window.addEventListener('storage',e=>{if(e.key===KEY){saved=currentSaved();bookmarks();render()}});
+})();
+
+;(()=>{
+ if(document.querySelector('script[src*="assets/downloads.js"]'))return;
+ const s=document.createElement('script');
+ s.src=new URL('../assets/downloads.js?v=1.1.1',document.currentScript.src).href;
+ document.head.append(s);
 })();

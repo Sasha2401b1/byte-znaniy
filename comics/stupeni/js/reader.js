@@ -253,7 +253,7 @@ $('#prev').onclick=()=>{
  else if(startPage>1)showPage(startPage);
  else {openMenu();$('#manual').hidden=false;$('#help').textContent='Скрыть подсказку'}
 };
-$('#next').onclick=()=>current===last?location.assign('../stranger/index.html'):showPage(current+1);
+$('#next').onclick=()=>current===last?location.assign('../white-v5/index.html'):showPage(current+1);
 $('#menu').onclick=$('#index').onclick=()=>openMenu(false);
 $('#help').onclick=()=>{const el=$('#manual');el.hidden=!el.hidden;$('#help').textContent=el.hidden?'Как читать':'Скрыть подсказку'};
 $('#letters').onclick=()=>{large=!large;save('large',large?'1':'0');markLarge()};
