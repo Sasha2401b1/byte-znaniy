@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
-const $=q=>document.querySelector(q), body=document.body, key=body.dataset.id;
+const $=q=>document.querySelector(q), body=document.body, key=body.dataset.bookmarkId||body.dataset.id;
 const list=Array.from(document.querySelectorAll('.sheet')), pairs=JSON.parse($('#resources').textContent);
 const box=$('#viewport'), field=$('#page'), status=$('#status'), rail=$('#rail'), go=$('#forward'), prev=$('#back');
 const bookmark=$('#save'), mode=$('#mode'), progress=$('#progress'), count=list.length;
@@ -8,7 +8,7 @@ let page=0,zoom=1,reading=false,serial=0;
 const packs=new Map(),pending=new Map();
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}};
 const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
-const favorite='byte-znaniy:favorites:1', position='byteznaniy-'+key+'-v1-page';
+const favorite='byte-znaniy:favorites:1', position='byteznaniy-'+body.dataset.id+'-v1-page';
 function mark(){
  const on=read(favorite,[]).includes(key);
  bookmark.setAttribute('aria-pressed',String(on));bookmark.textContent=on?'В закладках':'В закладки';

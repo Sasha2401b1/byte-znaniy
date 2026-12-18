@@ -12209,12 +12209,12 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-7b/1754871842a3d743b7a44.js",
-        "media/course-27/a2686ac91280e48b4f386.js",
+        "media/course-7b/c890d1686e-0-0.js",
+        "media/course-27/c890d1686e-0-1.js",
         "media/course-f2/0f39c087349642fc0bbc9.js",
         "media/course-1e/e7c417ce622d242504b85.js",
-        "lessons/files/9f05bee9c6adb0417551.bin",
-        "lessons/files/44534d2d9b018c3e593b.bin"
+        "lessons/files/c890d1686e970b7b25e6.bin",
+        "lessons/files/ad1c104248c8697f49d5.bin"
       ],
       "dimensions": [
         [
@@ -12249,8 +12249,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-9-001-lesson.pdf",
           "path": "materials/pdf-it-9-001-lesson.pdf",
-          "bytes": 4426739,
-          "sha256": "9f05bee9c6adb0417551cb1f2a1923760ff53d1d9e97fbcdb8fa717ed3264c13",
+          "bytes": 699509,
+          "sha256": "c890d1686e970b7b25e6e8350e0590c8957a2f1750bf90f89e70261c9aa913e5",
           "pages": 6
         },
         {
@@ -12258,8 +12258,8 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-9-001-lesson-extra.pdf",
           "path": "materials/pdf-it-9-001-lesson-extra.pdf",
-          "bytes": 521215,
-          "sha256": "44534d2d9b018c3e593bf2c07ea71795d4a84ae1a715e6c32cd80d9f7aee85ba",
+          "bytes": 517317,
+          "sha256": "ad1c104248c8697f49d5f247bf7a6f20a881c026a243f6de7f7d1d698ca782ec",
           "pages": 10
         }
       ]
@@ -12279,12 +12279,12 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-03/58f41870be62d8d656b8c.js",
-        "media/course-2f/a461b5175ab90b35be341.js",
+        "media/course-03/c89eba7095-0-0.js",
+        "media/course-2f/c89eba7095-0-1.js",
         "media/course-f3/3419c5f5642ed224abddd.js",
         "media/course-26/0df752264156de1221abe.js",
-        "lessons/files/3bb76686efceb5ad2d62.bin",
-        "lessons/files/da38a9f173d1d002f5b7.bin"
+        "lessons/files/c89eba7095907567a3f5.bin",
+        "lessons/files/636c3b97ee30bad81cf5.bin"
       ],
       "dimensions": [
         [
@@ -12323,8 +12323,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-9-002-lesson.pdf",
           "path": "materials/pdf-it-9-002-lesson.pdf",
-          "bytes": 3272528,
-          "sha256": "3bb76686efceb5ad2d623010d50ae920ce864ee82326657e4bb4dcfbd66c702b",
+          "bytes": 452200,
+          "sha256": "c89eba7095907567a3f5f1b759d0307105639f623cdf72b6c4547b13feda015f",
           "pages": 7
         },
         {
@@ -12332,8 +12332,8 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-9-002-lesson-extra.pdf",
           "path": "materials/pdf-it-9-002-lesson-extra.pdf",
-          "bytes": 384550,
-          "sha256": "da38a9f173d1d002f5b76f772deb913db6733a64e03ac08b8ee97f2626606a87",
+          "bytes": 380568,
+          "sha256": "636c3b97ee30bad81cf56de9851a466ecdad50a0ae90ea188f069f4dfa683ff5",
           "pages": 10
         }
       ]
@@ -12353,12 +12353,12 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-05/7bbdaebf270c4a8eb539d.js",
-        "media/course-fb/c106cdb03ef8473eaf8e3.js",
+        "media/course-05/761e009ede-0-0.js",
+        "media/course-fb/761e009ede-0-1.js",
         "media/course-21/0d2836c3e7501fe9eaa90.js",
         "media/course-24/71032042973689e3a4db9.js",
-        "lessons/files/fcb8fc1507165a4d7fe9.bin",
-        "lessons/files/4f2a112d980f05234249.bin"
+        "lessons/files/761e009ede098274a872.bin",
+        "lessons/files/8772f4b14f6fa6cadeee.bin"
       ],
       "dimensions": [
         [
@@ -12397,8 +12397,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-9-003-lesson.pdf",
           "path": "materials/pdf-it-9-003-lesson.pdf",
-          "bytes": 2946567,
-          "sha256": "fcb8fc1507165a4d7fe93ae63fc3c62f2f10cd0555ce141bc7b10d1960061584",
+          "bytes": 407653,
+          "sha256": "761e009ede098274a8724e666d0fa45690abe67840d18588516e5cd6abdb3793",
           "pages": 7
         },
         {
@@ -12406,8 +12406,8 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-9-003-lesson-extra.pdf",
           "path": "materials/pdf-it-9-003-lesson-extra.pdf",
-          "bytes": 351300,
-          "sha256": "4f2a112d980f052342499294e564a00c9c2e4a174fda240b76206e4405030a52",
+          "bytes": 347485,
+          "sha256": "8772f4b14f6fa6cadeeed40917c4b5d2919e65b57fd8bb11692d6929218c23bd",
           "pages": 10
         }
       ]
@@ -12427,12 +12427,13 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-82/272bd264e431f1b8e4dba.js",
-        "media/course-45/d84b51e6ddfd322432cc9.js",
-        "media/course-1d/9a865348db5151bce1c40.js",
-        "media/course-17/3cc724611655977191b75.js",
-        "lessons/files/c3d3bc0cedee4c5afbdd.bin",
-        "lessons/files/541409598081a45d264d.bin"
+        "media/course-82/c8685b32a2-0-0.js",
+        "media/course-45/c8685b32a2-0-1.js",
+        "media/course-1d/c8685b32a2-1-0.js",
+        "media/course-17/c8685b32a2-1-1.js",
+        "lessons/files/c8685b32a20611ff39b9.bin",
+        "lessons/files/070e1b9780bad69ef276.bin",
+        "lessons/files/6938c947b85c4afea1c0.bin"
       ],
       "dimensions": [
         [
@@ -12464,15 +12465,15 @@
           1584
         ]
       ],
-      "summary": "Сравни способы использования Интернета для общения, учёбы, совместной работы и покупок.",
+      "summary": "Выбери интернет-сервисы для учёбы и совместной работы. В дополнительном конспекте узнай, как проверять ответы ИИ и готовить сайт к публикации.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-it-9-004-lesson.pdf",
           "path": "materials/pdf-it-9-004-lesson.pdf",
-          "bytes": 4034628,
-          "sha256": "c3d3bc0cedee4c5afbdd2f52e17e74c47c46e1cb5feff9fdbe25f4bedd7a307c",
+          "bytes": 555824,
+          "sha256": "c8685b32a20611ff39b900a6cd54a7c9878b541084f7e05f496f04725650eac6",
           "pages": 7
         },
         {
@@ -12480,9 +12481,18 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-9-004-lesson-extra.pdf",
           "path": "materials/pdf-it-9-004-lesson-extra.pdf",
-          "bytes": 448871,
-          "sha256": "541409598081a45d264dd60fb4d46a60b11af91f5dfa4560c8b4a6fff5d6017b",
+          "bytes": 444886,
+          "sha256": "070e1b9780bad69ef276b2dc80aba574218751e9bd07f3b750e2ae3d1c947414",
           "pages": 10
+        },
+        {
+          "label": "ИИ и создание сайтов",
+          "caption": "ИИ и создание сайтов · PDF",
+          "filename": "pdf-it-9-004-lesson-services.pdf",
+          "path": "materials/pdf-it-9-004-lesson-services.pdf",
+          "bytes": 95452,
+          "sha256": "6938c947b85c4afea1c0822834d7c4c8f9c09f4ef716f15fe18c5f94c8554569",
+          "pages": 9
         }
       ]
     },
@@ -12501,11 +12511,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-9f/faaaf11987ab422a4182e.js",
-        "media/course-7d/d61a2cb4cb29c41710f9a.js",
+        "media/course-9f/c7eccedb31-0-0.js",
+        "media/course-7d/c7eccedb31-0-1.js",
         "media/course-16/023dc80e64685a714fff0.js",
         "media/course-3b/3f45b58df6d787c384b85.js",
-        "lessons/files/f61748fc0b60077b6632.bin"
+        "lessons/files/c7eccedb318a8cc3e2d3.bin"
       ],
       "dimensions": [
         [
@@ -12548,8 +12558,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-9-005-lesson.pdf",
           "path": "materials/pdf-it-9-005-lesson.pdf",
-          "bytes": 102213,
-          "sha256": "f61748fc0b60077b663278df0850fb8c75e7d1c6a5c191e68bbdd27dece4698b",
+          "bytes": 86427,
+          "sha256": "c7eccedb318a8cc3e2d3d3dcd9ab3452facc72eee83003f08a68c8b25ce97c5e",
           "pages": 8
         }
       ]
@@ -12818,8 +12828,8 @@
     },
     {
       "id": "pdf-it-9-010-lesson",
-      "title": "Графы. Весовая матрица и длина пути",
-      "topic": "Графы. Весовая матрица и длина пути",
+      "title": "Графы. Весовая матрица, длина и количество путей",
+      "topic": "Графы. Весовая матрица, длина и количество путей",
       "grade": 9,
       "subject": "it",
       "kind": "n",
@@ -12871,7 +12881,7 @@
           1584
         ]
       ],
-      "summary": "Представь дороги от дома до школы в виде графа и научись вычислять длину маршрута по весовой матрице.",
+      "summary": "Найди кратчайший маршрут по весовой матрице и посчитай, сколько путей ведёт к цели в направленном графе без циклов.",
       "downloads": [
         {
           "label": "",
@@ -12963,7 +12973,8 @@
         "media/course-20/c22283990adb188f61b2f.js",
         "media/course-3a/9e0c3ca32835781fec926.js",
         "media/course-cf/5d431860964ab7109be8b.js",
-        "lessons/files/40e7da23c21b2263ea8d.bin"
+        "lessons/files/40e7da23c21b2263ea8d.bin",
+        "lessons/files/548f698e135ee3c638b5.bin"
       ],
       "dimensions": [
         [
@@ -12991,7 +13002,7 @@
           1584
         ]
       ],
-      "summary": "Запиши движение велосипедиста формулой и вычисли его положение через пять секунд по начальной отметке и скорости.",
+      "summary": "Опиши движение велосипедиста формулой. В дополнительном конспекте рассчитай время поездки на трамвае и сравни два тарифа на печать.",
       "downloads": [
         {
           "label": "",
@@ -13001,6 +13012,15 @@
           "bytes": 461614,
           "sha256": "40e7da23c21b2263ea8d8a6cef2a4c192d6631cae1025a37c4f1d6145a3f88fa",
           "pages": 6
+        },
+        {
+          "label": "Поездка и печать",
+          "caption": "Поездка и печать · PDF",
+          "filename": "pdf-it-9-012-lesson-tram.pdf",
+          "path": "materials/pdf-it-9-012-lesson-tram.pdf",
+          "bytes": 326319,
+          "sha256": "548f698e135ee3c638b58cf310e7dd7c13cf91ec853aac7cbcfd235e00f396a4",
+          "pages": 4
         }
       ]
     },
@@ -13094,6 +13114,68 @@
           "bytes": 346623,
           "sha256": "981208ed5565a193a470f34880233cb2343ec0528f1bee359806fe19601bfda9",
           "pages": 5
+        }
+      ],
+      "classLabel": "9-А",
+      "lessonDate": "2026-12-14",
+      "variants": [
+        {
+          "id": "pdf-it-9-013-class-b",
+          "title": "Этапы компьютерного моделирования",
+          "topic": "Этапы компьютерного моделирования",
+          "grade": 9,
+          "subject": "it",
+          "kind": "n",
+          "type": "Конспект",
+          "pages": 5,
+          "lessonNumber": "13",
+          "order": 13,
+          "entry": "collection/pdf-it-9-013-class-b.html",
+          "format": "tiled-html-v1",
+          "textMode": false,
+          "assets": [
+            "media/course-1a/981208ed55-0-0.js",
+            "media/course-7a/981208ed55-0-1.js",
+            "media/course-eb/981208ed55-1-0.js",
+            "media/course-8d/981208ed55-1-1.js",
+            "lessons/files/981208ed5565a193a470.bin"
+          ],
+          "dimensions": [
+            [
+              1120,
+              1584
+            ],
+            [
+              1120,
+              1584
+            ],
+            [
+              1120,
+              1584
+            ],
+            [
+              1120,
+              1584
+            ],
+            [
+              1120,
+              1584
+            ]
+          ],
+          "summary": "На примере школьной ярмарки проследи, как от постановки задачи перейти к расчётам на компьютере и выбору решения.",
+          "downloads": [
+            {
+              "label": "9-Б",
+              "caption": "9-Б · PDF",
+              "filename": "pdf-it-9-013-class-b.pdf",
+              "path": "materials/pdf-it-9-013-class-b.pdf",
+              "bytes": 346623,
+              "sha256": "981208ed5565a193a470f34880233cb2343ec0528f1bee359806fe19601bfda9",
+              "pages": 5
+            }
+          ],
+          "classLabel": "9-Б",
+          "lessonDate": "2026-12-15"
         }
       ]
     },
