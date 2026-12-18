@@ -50,7 +50,7 @@
    e.preventDefault();getPdf(a,a.hasAttribute('data-open'));
  });
  const body=document.body,where=body.querySelector('.title h1')||body.querySelector('article.page h1');
- // Ссылка на общие условия сама по себе не присваивает материалу лицензию.
+ // Ссылка на общие условия в читалке. У отдельной работы могут быть свои условия.
  if(where){
    const url=new URL('lessons/license.html',base);
    const footer=body.querySelector('footer .foot-info')||body.querySelector('footer');
@@ -59,18 +59,18 @@
      const link=document.createElement('a');
      link.href=url.href;
      link.className='read';
-     link.textContent='Условия использования материалов';
+     link.textContent='CC BY-NC-ND 4.0, если не указано иное';
      host.append(link);
    }
  }
  if(!where||document.querySelector(selector))return;
  const id=body.dataset.id||body.querySelector('article.page [data-bookmark]')?.dataset.bookmark;
  if(!id)return;
- fetch(new URL('collection/catalog.json?v=1.2.0',base)).then(r=>r.json()).then(data=>{
+ fetch(new URL('collection/catalog.json?v=1.2.1',base)).then(r=>r.json()).then(data=>{
    const entry=data.items.flatMap(x=>[x,...(x.variants||[])]).find(x=>x.id===id);
    if(!entry||entry.kind==='c'||!entry.downloads?.length)return;
    const box=document.createElement('div');box.className='lesson-downloads';
-   const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('assets/downloads.css?v=1.2.0',base);document.head.append(style);
+   const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('assets/downloads.css?v=1.2.1',base);document.head.append(style);
    const p=document.createElement('div');p.className='lesson-summary';
    p.textContent='№ '+entry.lessonNumber+' · '+entry.summary;box.append(p);
    for(const f of entry.downloads){
