@@ -15222,18 +15222,28 @@
       "format": "lesson-html",
       "pages": 6,
       "assets": [
-        "lessons/files/e84b75b10e5132e9120a.bin"
+        "lessons/files/e84b75b10e5132e9120a.bin",
+        "lessons/files/de8833d167d42039eed1.bin"
       ],
-      "summary": "Разбери шесть препятствий при защите проекта и узнай, как справиться с волнением и отвечать на вопросы слушателей.",
+      "summary": "Подготовь выступление о своём проекте. В подробном конспекте есть пример речи, ответы на вопросы и 10 заданий для репетиции.",
       "downloads": [
         {
-          "label": "",
-          "caption": "Скачать PDF",
+          "label": "Краткий конспект",
+          "caption": "Краткий · 6 стр.",
           "filename": "project-09.pdf",
           "path": "materials/project-09.pdf",
           "bytes": 118229,
           "sha256": "e84b75b10e5132e9120a3971e137d95ba3ece5a97b6851af1b8b973c7dfc8426",
           "pages": 6
+        },
+        {
+          "label": "Подробный конспект",
+          "caption": "Подробный · 12 стр.",
+          "filename": "project-09-full.pdf",
+          "path": "materials/project-09-full.pdf",
+          "bytes": 130114,
+          "sha256": "de8833d167d42039eed1a45dc44352ab46cbb57dce0bb148a26a439efc50837f",
+          "pages": 12
         }
       ]
     },
