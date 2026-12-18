@@ -50,6 +50,19 @@
    e.preventDefault();getPdf(a,a.hasAttribute('data-open'));
  });
  const body=document.body,where=body.querySelector('.title h1')||body.querySelector('article.page h1');
+ // Ссылка на общие условия сама по себе не присваивает материалу лицензию.
+ if(where){
+   const url=new URL('lessons/license.html',base);
+   const footer=body.querySelector('footer .foot-info')||body.querySelector('footer');
+   for(const host of [footer,body.querySelector('#about-dialog')]){
+     if(!host||host.querySelector('a[href$="license.html"]'))continue;
+     const link=document.createElement('a');
+     link.href=url.href;
+     link.className='read';
+     link.textContent='Условия использования материалов';
+     host.append(link);
+   }
+ }
  if(!where||document.querySelector(selector))return;
  const id=body.dataset.id||body.querySelector('article.page [data-bookmark]')?.dataset.bookmark;
  if(!id)return;
