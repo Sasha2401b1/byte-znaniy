@@ -8574,11 +8574,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-2b/2d812468e524ee0da489a.js",
-        "media/course-fa/841a61a5082254e9be4a5.js",
-        "media/course-48/e6155f32792e257f3f01a.js",
-        "media/course-40/92eb15c6e30096ca19e8d.js",
-        "lessons/files/9d9e4298ef9f67d2a720.bin"
+        "media/course-2b/c61617ad96-0-0.js",
+        "media/course-fa/c61617ad96-0-1.js",
+        "media/course-48/c61617ad96-1-0.js",
+        "media/course-40/c61617ad96-1-1.js",
+        "lessons/files/c61617ad96e59c17c8cb.bin"
       ],
       "dimensions": [
         [
@@ -8611,8 +8611,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-7-014-lesson.pdf",
           "path": "materials/pdf-it-7-014-lesson.pdf",
-          "bytes": 281881,
-          "sha256": "9d9e4298ef9f67d2a720bed028149988ff8c125d99d0efb94c2d4723068ac7e7",
+          "bytes": 1477441,
+          "sha256": "c61617ad96e59c17c8cbdf2985c542fcd8a597885a630297eef3127837e6bb69",
           "pages": 5
         }
       ]
@@ -13551,7 +13551,7 @@
         "media/course-30/298a0488f8-1-0.js",
         "media/course-ec/298a0488f8-1-1.js",
         "lessons/files/298a0488f8848c14fb71.bin",
-        "materials/9_klass_vtulka_s_burtikom_40_20_60.step"
+        "lessons/files/8366b6dc3d26cd388214.bin"
       ],
       "dimensions": [
         [
@@ -13593,7 +13593,7 @@
       ],
       "attachments": [
         {
-          "path": "materials/9_klass_vtulka_s_burtikom_40_20_60.step",
+          "path": "lessons/files/8366b6dc3d26cd388214.bin",
           "filename": "9_klass_vtulka_s_burtikom_40_20_60.step",
           "caption": "Втулка · STEP",
           "sha256": "8366b6dc3d26cd388214c2759b3feedb886ab4c33bcdcc50d8eb81303726b060",
