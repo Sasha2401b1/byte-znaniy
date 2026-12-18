@@ -15455,14 +15455,14 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-6f/8aef54e4fa8007db6890f.js",
-        "media/course-4b/aacf6bc290183e56ac2bd.js",
-        "media/course-35/ac509284196e15d05ec07.js",
-        "media/course-31/7d6612bbdeb5b560a5b7f.js",
+        "media/course-6f/42660264fa-0-0.js",
+        "media/course-4b/42660264fa-0-1.js",
+        "media/course-35/42660264fa-1-0.js",
+        "media/course-31/42660264fa-1-1.js",
         "media/course-23/46bbfb9e2b03c4dafac88.js",
         "media/course-f8/4439e477f445081adf847.js",
-        "lessons/files/6645fdca0ddc7189bdc2.bin",
-        "lessons/files/ac30c69d7af62b3feefd.bin"
+        "lessons/files/42660264fa2c48f90aaf.bin",
+        "lessons/files/215e210dbd382944953e.bin"
       ],
       "dimensions": [
         [
@@ -15506,15 +15506,15 @@
           1584
         ]
       ],
-      "summary": "Проследи путь данных до удалённого узла и выясни, как связаны сетевые протоколы, IP-адреса и доменные имена.",
+      "summary": "Проследи путь данных от компьютера до сервера. Разберись, как связаны сетевые протоколы, IP-адреса и доменные имена.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-it-11-001-lesson.pdf",
           "path": "materials/pdf-it-11-001-lesson.pdf",
-          "bytes": 3361021,
-          "sha256": "6645fdca0ddc7189bdc2a781d0baad0f259f46dfa6d4166bffac0933a0644b0f",
+          "bytes": 514368,
+          "sha256": "42660264fa2c48f90aafcf4fb08f32960e154390574999330265cd491745c3f7",
           "pages": 10
         },
         {
@@ -15522,8 +15522,8 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-11-001-lesson-extra.pdf",
           "path": "materials/pdf-it-11-001-lesson-extra.pdf",
-          "bytes": 475871,
-          "sha256": "ac30c69d7af62b3feefd2137d924e71ce82daeb945c8f5e51a0a10f37d2df1f1",
+          "bytes": 504419,
+          "sha256": "215e210dbd382944953e9962641b8fd6c59bbdfa6bff386b97d812bf94076e64",
           "pages": 14
         }
       ]
@@ -15543,12 +15543,13 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-f9/2f8f606b85e03fff45886.js",
-        "media/course-d5/67468f1d16cb0820fc8c2.js",
-        "media/course-76/c58d67f351ab67383f64f.js",
-        "media/course-60/247b1a0b72f15a96153c6.js",
-        "lessons/files/7eb89515a7c4a56499b4.bin",
-        "lessons/files/9e14f5ee0e56447f07f5.bin"
+        "media/course-f9/cec0c9d387-0-0.js",
+        "media/course-d5/cec0c9d387-0-1.js",
+        "media/course-76/cec0c9d387-1-0.js",
+        "media/course-60/cec0c9d387-1-1.js",
+        "lessons/files/cec0c9d3872a1ed2f8a1.bin",
+        "lessons/files/5b1392ee09f465f304e6.bin",
+        "lessons/files/ee07f1060f9751e381c1.bin"
       ],
       "dimensions": [
         [
@@ -15584,15 +15585,15 @@
           1584
         ]
       ],
-      "summary": "Разберись, как браузер, веб-сервер и база данных взаимодействуют при загрузке динамической страницы.",
+      "summary": "Узнай, как браузер получает страницу от сервера и где сайт хранит данные. В практической части разбери устройство знакомого сайта.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-it-11-002-lesson.pdf",
           "path": "materials/pdf-it-11-002-lesson.pdf",
-          "bytes": 3331535,
-          "sha256": "7eb89515a7c4a56499b46a4c484270311e2a0e3392da027be46b6a34def9d1f7",
+          "bytes": 529923,
+          "sha256": "cec0c9d3872a1ed2f8a1238961f7a79b10d0c93319b2f46ba36556293b006414",
           "pages": 8
         },
         {
@@ -15600,9 +15601,18 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-11-002-lesson-extra.pdf",
           "path": "materials/pdf-it-11-002-lesson-extra.pdf",
-          "bytes": 415335,
-          "sha256": "9e14f5ee0e56447f07f5de862fdee405bb76f72e7a50dbada7790fbf01dfc06a",
+          "bytes": 449284,
+          "sha256": "5b1392ee09f465f304e6503d193d144350b1d8878a2dae25fcd552a34d2042d6",
           "pages": 10
+        },
+        {
+          "label": "Разбор сайта",
+          "caption": "Разбор сайта · PDF",
+          "filename": "pdf-it-11-002-lesson-practice.pdf",
+          "path": "materials/pdf-it-11-002-lesson-practice.pdf",
+          "bytes": 414182,
+          "sha256": "ee07f1060f9751e381c16e470a9679fda9445c8eb31c6afee95a54bcb8f121bd",
+          "pages": 5
         }
       ]
     },
@@ -15621,12 +15631,12 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-3a/edd79f27b55bf7d51913a.js",
-        "media/course-09/ec73f2edf7849eaaba6b3.js",
+        "media/course-3a/92e7fd3117-0-0.js",
+        "media/course-09/92e7fd3117-0-1.js",
         "media/course-66/004aee48e70d2cf75e0e5.js",
         "media/course-87/593eb56f0b1fbf4a8d8d6.js",
-        "lessons/files/a045fde6e2fc18cf90e4.bin",
-        "lessons/files/cf329f68a60fb79d7a58.bin"
+        "lessons/files/92e7fd3117a71c4d11e8.bin",
+        "lessons/files/9c6ff60ece82c1e4d4ad.bin"
       ],
       "dimensions": [
         [
@@ -15665,8 +15675,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-11-003-lesson.pdf",
           "path": "materials/pdf-it-11-003-lesson.pdf",
-          "bytes": 3575515,
-          "sha256": "a045fde6e2fc18cf90e48e97c158e34eeac5d3a7301184a66cdd9da7de8cbad5",
+          "bytes": 579936,
+          "sha256": "92e7fd3117a71c4d11e8341a7452c0fa4262f85dc75d41c98154fb21c74f0264",
           "pages": 7
         },
         {
@@ -15674,8 +15684,8 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-11-003-lesson-extra.pdf",
           "path": "materials/pdf-it-11-003-lesson-extra.pdf",
-          "bytes": 440732,
-          "sha256": "cf329f68a60fb79d7a58a63dd36d6b64d97affbc0035df0257ecfa268f94a2f6",
+          "bytes": 475818,
+          "sha256": "9c6ff60ece82c1e4d4ad59efb3e13ef7fcbd64e7f3e3cd96ef969ee720df36ed",
           "pages": 10
         }
       ]
@@ -15695,12 +15705,13 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-c9/86337cf5eb0404f22e3ca.js",
-        "media/course-eb/dbb16d6d181750f55d8e8.js",
-        "media/course-c5/7389f13b0efc4547dbf4b.js",
-        "media/course-44/cc5463c39a7f2876fcbfd.js",
-        "lessons/files/cb1c4920f10e3cb64956.bin",
-        "lessons/files/e114fcd68837a2c7ca71.bin"
+        "media/course-c9/3696182edd-0-0.js",
+        "media/course-eb/3696182edd-0-1.js",
+        "media/course-c5/3696182edd-1-0.js",
+        "media/course-44/3696182edd-1-1.js",
+        "lessons/files/3696182eddf0f27ab485.bin",
+        "lessons/files/81eab8f8c7cacc31d94b.bin",
+        "lessons/files/674b0a4d10fd40bd3196.bin"
       ],
       "dimensions": [
         [
@@ -15732,15 +15743,15 @@
           1584
         ]
       ],
-      "summary": "Разбери правила общения в сети и проверь, можно ли доверять сообщению, прежде чем делиться им с другими.",
+      "summary": "Разберись, как общаться в сети и проверять сообщения. В практикуме оцени достоверность скриншота, видеозаписи и просьбы перевести деньги.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-it-11-004-lesson.pdf",
           "path": "materials/pdf-it-11-004-lesson.pdf",
-          "bytes": 3841178,
-          "sha256": "cb1c4920f10e3cb649569a3417f8af785b2e8ab774e5465ef319ac135ebad356",
+          "bytes": 598441,
+          "sha256": "3696182eddf0f27ab485499d3049ac1f610d19eef208969daf2fe7cc6b3906f9",
           "pages": 7
         },
         {
@@ -15748,9 +15759,18 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-11-004-lesson-extra.pdf",
           "path": "materials/pdf-it-11-004-lesson-extra.pdf",
-          "bytes": 466564,
-          "sha256": "e114fcd68837a2c7ca71c3f7ac00eecffb53c20cf583f3da6cdd94266a21fa90",
+          "bytes": 502190,
+          "sha256": "81eab8f8c7cacc31d94b2201235ce93a4af71d5a29d434366fb93edf1911b643",
           "pages": 10
+        },
+        {
+          "label": "Практикум",
+          "caption": "Практикум · PDF",
+          "filename": "pdf-it-11-004-lesson-practice.pdf",
+          "path": "materials/pdf-it-11-004-lesson-practice.pdf",
+          "bytes": 194733,
+          "sha256": "674b0a4d10fd40bd3196f8dfefc78b8bafd686a865c5cfe78636621cc09263dd",
+          "pages": 2
         }
       ]
     },
@@ -15769,13 +15789,13 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-57/11acda6e148aa7be99bcd.js",
-        "media/course-8e/7f557fb9f9c630dd36eea.js",
-        "media/course-11/dd6fbd147e096b357df31.js",
-        "media/course-d5/fe2aab9e2990dd545ea38.js",
+        "media/course-57/f20074af22-0-0.js",
+        "media/course-8e/f20074af22-0-1.js",
+        "media/course-11/f20074af22-1-0.js",
+        "media/course-d5/f20074af22-1-1.js",
         "media/course-2e/6f226e9eb3f98e2a7ab21.js",
         "media/course-fe/1d1e6d3a1a9cb9efd7554.js",
-        "lessons/files/0929401b902b1ff4b2cf.bin"
+        "lessons/files/f20074af2209fed10444.bin"
       ],
       "dimensions": [
         [
@@ -15822,8 +15842,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-11-005-lesson.pdf",
           "path": "materials/pdf-it-11-005-lesson.pdf",
-          "bytes": 654063,
-          "sha256": "0929401b902b1ff4b2cf8e37e91eff4b8d62710c6d8ed23cdeec6739b0190d45",
+          "bytes": 759094,
+          "sha256": "f20074af2209fed10444f93de02a6665a43ec95c62aa60835bd33b9354d97c46",
           "pages": 9
         }
       ]
@@ -15958,8 +15978,8 @@
     },
     {
       "id": "pdf-it-11-008-lesson",
-      "title": "Организация личного архива информации",
-      "topic": "Организация личного архива информации",
+      "title": "Личный архив и информационные технологии в профессиях",
+      "topic": "Личный архив и информационные технологии в профессиях",
       "grade": 11,
       "subject": "it",
       "kind": "n",
@@ -15973,11 +15993,11 @@
       "assets": [
         "media/course-53/8da64eda9f9692a48115f.js",
         "media/course-39/9fde162cf619df3c1616a.js",
-        "media/course-1a/8254bab5ea200232ae693.js",
-        "media/course-91/b899bfe8495a1145da062.js",
+        "media/course-1a/0ab723a475-1-0.js",
+        "media/course-91/0ab723a475-1-1.js",
         "media/course-62/1b7d23c29a14acce1265c.js",
         "media/course-a9/3e78a5841b95abee7df75.js",
-        "lessons/files/b13229446da3f9ac32af.bin"
+        "lessons/files/0ab723a475fc6d4fb2e0.bin"
       ],
       "dimensions": [
         [
@@ -16021,15 +16041,15 @@
           1584
         ]
       ],
-      "summary": "Продумай структуру личного архива, чтобы быстро находить учебные материалы и сохранять важные документы.",
+      "summary": "Организуй личный архив и выбери способ резервного копирования. Узнай, как специалисты разных профессий работают с данными.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-it-11-008-lesson.pdf",
           "path": "materials/pdf-it-11-008-lesson.pdf",
-          "bytes": 179196,
-          "sha256": "b13229446da3f9ac32af84fc972783a91734b8b9eec8e8a5df66ac2e63a124db",
+          "bytes": 162685,
+          "sha256": "0ab723a475fc6d4fb2e07c40d7cea72ece5d3b9790e76304e33bc0f8ae38f5d6",
           "pages": 10
         }
       ]
@@ -16049,11 +16069,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-ff/a73cc0fcc10757bd4fd2d.js",
-        "media/course-45/68570eeb422067db5ce82.js",
+        "media/course-ff/64255dd9df-0-0.js",
+        "media/course-45/64255dd9df-0-1.js",
         "media/course-b2/b6ba3a8b13513ce457387.js",
         "media/course-c0/2b3683b62c0515a356f79.js",
-        "lessons/files/39406245032ba4ee94c4.bin"
+        "lessons/files/64255dd9df8c883f352d.bin"
       ],
       "dimensions": [
         [
@@ -16092,8 +16112,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-11-009-lesson.pdf",
           "path": "materials/pdf-it-11-009-lesson.pdf",
-          "bytes": 102225,
-          "sha256": "39406245032ba4ee94c499ec9537c0eed78176e1e6c2f97ce42e5c0604415d7e",
+          "bytes": 85039,
+          "sha256": "64255dd9df8c883f352d2786978f7ad32df8e2d4cf8e5148acd0588225ab4878",
           "pages": 7
         }
       ]
@@ -16115,9 +16135,9 @@
       "assets": [
         "media/course-92/bc11081b102ec8a651458.js",
         "media/course-08/272c5bc273baac53c03d1.js",
-        "media/course-0b/a88c9e1ab2e3baffe20fd.js",
-        "media/course-fb/30aa4a33547fb63efb729.js",
-        "lessons/files/894a9f47c32426efda16.bin"
+        "media/course-0b/ae6b6afc14-1-0.js",
+        "media/course-fb/ae6b6afc14-1-1.js",
+        "lessons/files/ae6b6afc14757e311fa5.bin"
       ],
       "dimensions": [
         [
@@ -16153,15 +16173,15 @@
           1584
         ]
       ],
-      "summary": "По графу дорог найди самый выгодный маршрут между двумя городами и подсчитай число допустимых путей.",
+      "summary": "Найди кратчайший маршрут по взвешенному графу и подсчитай число допустимых путей в направленном графе.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-it-11-010-lesson.pdf",
           "path": "materials/pdf-it-11-010-lesson.pdf",
-          "bytes": 142236,
-          "sha256": "894a9f47c32426efda161214b753b6eb13d560e320a9580c75e895f8a5e96568",
+          "bytes": 125233,
+          "sha256": "ae6b6afc14757e311fa575f5c05e3a65fc5c03d322695dcb76b7257291aba04b",
           "pages": 8
         }
       ]
@@ -16290,7 +16310,7 @@
       "id": "graph",
       "grade": 11,
       "subject": "it",
-      "title": "Графы и деревья вокруг нас",
+      "title": "Какой путь между сёлами короче?",
       "kind": "b",
       "topic": "Из села А в село В можно добраться напрямую или через село Б. Какой путь короче?",
       "format": "short-html",
