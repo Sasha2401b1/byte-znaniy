@@ -16394,5 +16394,22 @@
   "approvedComics": [
     "white-v5"
   ],
-  "version": "1.1.1"
+  "version": "1.2.0",
+  "videos": [
+    {
+      "id": "kompas-vilka",
+      "title": "3D-модель детали «Вилка» по чертежу",
+      "entry": "lessons/videos.html",
+      "grades": [
+        7,
+        8
+      ],
+      "related": [
+        "pdf-tech-7-017-lesson",
+        "pdf-tech-8-005-lesson",
+        "pdf-tech-9-006-lesson"
+      ],
+      "thumbnail": "assets/kompas-vilka.jpg"
+    }
+  ]
 }

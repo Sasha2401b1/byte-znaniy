@@ -105,6 +105,13 @@
    if(!home||!value){suggested.hidden=true;return}
    const results=find(value);
    suggested.replaceChildren();
+   if(/(?:^| )(?:видео\S*|вилка|компас|kompas|сапр)(?: |$)/u.test(normalize(value))&&results.some(c=>c.querySelector('a.video-ref'))){
+     const link=document.createElement('a'),caption=document.createElement('small');
+     link.href='lessons/videos.html';
+     link.textContent='Деталь «Вилка» в КОМПАС-3D';
+     caption.textContent='Видео · 7–8 классы';
+     link.append(caption);suggested.append(link);
+   }
    for(const el of results.slice(0,4)){
      const a=document.createElement('a'),caption=document.createElement('small');
      a.href=el.querySelector('h3 a').href;
@@ -256,6 +263,6 @@
 ;(()=>{
  if(document.querySelector('script[src*="assets/downloads.js"]'))return;
  const s=document.createElement('script');
- s.src=new URL('../assets/downloads.js?v=1.1.1',document.currentScript.src).href;
+ s.src=new URL('../assets/downloads.js?v=1.2.0',document.currentScript.src).href;
  document.head.append(s);
 })();

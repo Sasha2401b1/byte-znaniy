@@ -1,17 +1,18 @@
 {
   "releaseFormat": "byte-static-v1",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "author": "Бойко Александр Сергеевич",
   "sourceCommits": {
-    "main": "79d6308eef0112a8fc1aa9788f0c577689103f32",
-    "materials": "ab6ad18d0b9a679550f400fb1f00499bd8107e27",
-    "base": "be0cb69a53c28832b48d8ee8d1d8d633188da21f"
+    "main": "227cc2e7a2305de523aefe34fdb3e92a3dc1db36",
+    "materials": "2cae1c8ac80e031e2995dbd7dbb20d691437e4b5",
+    "base": "227cc2e7a2305de523aefe34fdb3e92a3dc1db36"
   },
   "counts": {
     "materials": 256,
     "comics": 20,
     "pages": 1915,
-    "pdf": 272
+    "pdf": 272,
+    "videos": 1
   },
   "hidden": [],
   "required": [
@@ -24,9 +25,15 @@
     "lessons/license.html",
     "comics/white-v5/index.html",
     "comics/white-v5/parts/K6-portrait-a5a6b799-1.bin",
-    "comics/white-v5/parts/K6-portrait-a5a6b799-2.bin"
+    "comics/white-v5/parts/K6-portrait-a5a6b799-2.bin",
+    "lessons/videos.html",
+    "assets/videos.css",
+    "assets/kompas-vilka.jpg"
   ],
   "notes": [
+    "Раздел «Видео» с уроком по построению детали «Вилка» в КОМПАС-3D.",
+    "Добавлено 12 PDF, обновлено 36. Контрольные работы исключены из каталога.",
+    "Добавлены переходы между темами индивидуального проекта и отдельная читалка для 9-Б.",
     "Условия CC BY-NC-ND 4.0 действуют только для школьных материалов с соответствующей пометкой в документе или карточке.",
     "Редакция v5 «Незнакомца в белом» с утверждённым портретом на странице 25 доступна в comics/white-v5/. Предыдущий адрес отложенной редакции закрыт.",
     "Скачивание ученических PDF с сайта. Комиксы доступны в читалке.",

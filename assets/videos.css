@@ -1,0 +1,65 @@
+/* Страница «Видео» */
+.video-main{max-width:70rem;padding-bottom:3.6rem}
+.video-main .crumb{padding:1.55rem 0 1.15rem}
+.video-main h1{font-size:clamp(2rem,4vw,2.7rem);margin-bottom:1.45rem}
+.video-lesson{display:grid;grid-template-columns:46% minmax(0,1fr);align-items:center;background:white;border-radius:1.5rem;overflow:hidden;border:1px solid var(--line);box-shadow:0 12px 32px #15366b09}
+.video-preview{position:relative;display:block;align-self:stretch;overflow:hidden;min-height:21rem;background:#c9cbd0}
+.video-preview img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:4% 72%;transform:scale(1.05);transform-origin:left bottom}
+.video-preview:focus-visible{outline-offset:-5px}
+.video-play,.watch-icon,.lesson-mark,.video-note{display:inline-flex;align-items:center;justify-content:center;flex:none}
+.video-play{position:absolute;width:3.7rem;height:3.7rem;right:1.3rem;bottom:1.3rem;border-radius:50%;background:white;color:var(--blue);box-shadow:0 5px 16px #0e214a38}
+.video-play svg{width:1.7rem;height:1.7rem}
+.video-preview:is(:hover,:focus-visible) .video-play{background:var(--blue);color:white}
+.video-caption{padding:clamp(1.5rem,3.2vw,2.55rem)}
+.video-facts{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;font-size:.91rem;font-weight:700;color:var(--slate)}
+.video-note{border-radius:8px;padding:.3rem .6rem;color:#1949bd;background:#eaf1ff}
+.video-duration{display:inline-flex;align-items:center;gap:.35rem}
+.video-caption h2{font-size:clamp(1.75rem,3vw,2.32rem);margin:1rem 0 .85rem;line-height:1.15;letter-spacing:-.04em;text-wrap:balance}
+.video-caption p{color:#405677;line-height:1.6;font-size:1.05rem}
+.watch-links{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.5rem}
+.watch-links a{display:inline-flex;align-items:center;justify-content:center;gap:.58rem;border-radius:12px;min-height:3.12rem;padding:.7rem 1.12rem;text-align:center;font-weight:700;background:var(--blue);color:white}
+.watch-links a:hover{background:#1543c4}
+.watch-links a+a{color:#194ac9;background:#edf3ff}
+.watch-links a+a:hover{background:#dce8ff}
+.watch-icon svg{width:1.18rem;height:1.18rem}
+.video-caption .video-by{margin-top:1.2rem;font-size:.91rem;color:var(--slate)}
+.video-related h2{font-size:clamp(1.35rem,2.7vw,1.7rem);margin:2.5rem 0 1.05rem}
+.video-materials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.video-materials a{color:inherit;background:white;display:flex;flex-direction:column;justify-content:space-between;gap:1.15rem;border:1px solid var(--line);border-radius:1.05rem;padding:1.15rem 1.25rem}
+.video-materials a:hover{border-color:#9bb8f9;box-shadow:0 4px 14px #143d950c}
+.video-materials strong{font:700 1.08rem/1.36 var(--head);letter-spacing:-.025em}
+.video-class{display:flex;align-items:center;gap:.65rem;color:var(--slate);font-size:.875rem;font-weight:700}
+.lesson-mark{background:#edf3ff;color:#184ac5;border-radius:9px;min-width:2.28rem;height:2.28rem;font-size:1.15rem}
+.video-materials .open-link{font-weight:700;color:var(--blue);font-size:.95rem}
+@media(max-width:980px){
+ .video-lesson{grid-template-columns:42% minmax(0,1fr)}
+ .watch-links a{font-size:.95rem;padding-inline:.9rem}
+ .video-preview img{object-position:3% center}
+ .video-caption{padding:1.4rem}
+}
+@media(max-width:940px){
+ .video-lesson{display:block}
+ .video-preview{aspect-ratio:16/10;min-height:0}
+ .video-preview img{transform:none;object-position:center 34%}
+ .video-main{max-width:40rem}
+ .video-materials{grid-template-columns:1fr;gap:.75rem}
+ .video-materials a{gap:.65rem}
+ .video-class .lesson-mark{height:1.85rem;min-width:1.85rem;font-size:1rem}
+ .video-main h1{margin-bottom:1rem}
+}
+@media(max-width:500px){
+ .video-main .crumb{padding:1rem 0 .7rem}
+ .video-main h1{font-size:1.9rem}
+ .video-main{padding-bottom:2.4rem}
+ .video-lesson{border-radius:1.12rem}
+ .video-caption{padding:1.2rem}
+ .video-caption h2{font-size:1.58rem;margin:.75rem 0}
+ .video-caption p{font-size:1rem}
+ .video-play{width:3rem;height:3rem;right:.8rem;bottom:.8rem}
+ .watch-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin-top:1.1rem}
+ .watch-links a{min-height:3rem;padding:.56rem .2rem;gap:.35rem;font-size:.96rem}
+ .video-caption .video-by{margin-top:.95rem}
+ .video-related h2{margin-top:1.7rem}
+}
+@media print{.video-play{display:none}.video-lesson{break-inside:avoid}.watch-links a{color:var(--blue)}}
+
