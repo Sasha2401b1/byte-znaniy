@@ -14136,7 +14136,7 @@
         "media/course-20/8c4e23b977f37f37ce9fe.js",
         "media/course-ce/3a626a65162a0cf166771.js",
         "lessons/files/b3bafc165f01979c68c6.bin",
-        "lessons/files/2e276092a70f81bde8d0.bin"
+        "lessons/files/fca1ca7dd5fa13dfc641.bin"
       ],
       "dimensions": [
         [
@@ -14164,8 +14164,8 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-10-001-lesson-extra.pdf",
           "path": "materials/pdf-it-10-001-lesson-extra.pdf",
-          "bytes": 1235034,
-          "sha256": "2e276092a70f81bde8d09eedd26c77b8bb63b7d4fe01adeccaab959adfefbe16",
+          "bytes": 1250120,
+          "sha256": "fca1ca7dd5fa13dfc641a9aa2004a484559559f1bdaa3fa91a9358b13d21ab2a",
           "pages": 13
         }
       ]
@@ -14185,12 +14185,12 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-c6/4a3217cf326e761a78fdd.js",
-        "media/course-f0/5a48452f9324b9b1b4fa6.js",
-        "media/course-9c/46c3f751fb04bd40af62b.js",
-        "media/course-17/f1bb7b72f24ee22378a33.js",
-        "lessons/files/2e60329ee46cdfd55624.bin",
-        "lessons/files/e83ead02e9fa17b8a0b4.bin"
+        "media/course-c6/367a1f8ec2-0-0.js",
+        "media/course-f0/367a1f8ec2-0-1.js",
+        "media/course-9c/367a1f8ec2-1-0.js",
+        "media/course-17/367a1f8ec2-1-1.js",
+        "lessons/files/367a1f8ec2407725d5cf.bin",
+        "lessons/files/e3b8eaa58bef1ee99653.bin"
       ],
       "dimensions": [
         [
@@ -14233,8 +14233,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-10-002-lesson.pdf",
           "path": "materials/pdf-it-10-002-lesson.pdf",
-          "bytes": 3946412,
-          "sha256": "2e60329ee46cdfd55624b2de69d9fe090f8ca9db090242a922a6a139f07b180b",
+          "bytes": 709339,
+          "sha256": "367a1f8ec2407725d5cf32e31977b45f5c5b807819a6ff198f606fbd9c7e24a3",
           "pages": 8
         },
         {
@@ -14242,8 +14242,8 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-10-002-lesson-extra.pdf",
           "path": "materials/pdf-it-10-002-lesson-extra.pdf",
-          "bytes": 513562,
-          "sha256": "e83ead02e9fa17b8a0b4973bc0fff07af663fa5fbba153a547f7d06ddbe936a6",
+          "bytes": 509627,
+          "sha256": "e3b8eaa58bef1ee996535f8c601bd11599211b2f92ccd5e058b3eeaeece06d29",
           "pages": 10
         }
       ]
@@ -14263,12 +14263,13 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-b1/79fa12ad3ce46e6d7433a.js",
-        "media/course-e0/31ebacaff55b739193366.js",
+        "media/course-b1/a09d5b36d5-0-0.js",
+        "media/course-e0/a09d5b36d5-0-1.js",
         "media/course-7f/78990d7c71c52c03f2daf.js",
         "media/course-ef/3cf550279826da39e8f73.js",
-        "lessons/files/08dbe13a3e4a981e7aff.bin",
-        "lessons/files/03255f303ec5c6c7705b.bin"
+        "lessons/files/a09d5b36d5b8e571909a.bin",
+        "lessons/files/de9d0b679a7289eb94ba.bin",
+        "lessons/files/b2b9fab27f77e1dcec73.bin"
       ],
       "dimensions": [
         [
@@ -14304,15 +14305,15 @@
           1584
         ]
       ],
-      "summary": "Проследи связь между драйверами, операционной системой и приложениями и определи назначение программ каждого типа.",
+      "summary": "Разберись, как связаны операционная система, драйверы и приложения. В листе практики распредели 12 программ по трём группам.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-it-10-003-lesson.pdf",
           "path": "materials/pdf-it-10-003-lesson.pdf",
-          "bytes": 3654217,
-          "sha256": "08dbe13a3e4a981e7aff2948f6cead491a747eb83a3911ace51e1a120d3e4289",
+          "bytes": 634834,
+          "sha256": "a09d5b36d5b8e571909a7516f376a3315663f69751fcdbdfcc0c0f3302349fa9",
           "pages": 8
         },
         {
@@ -14320,9 +14321,18 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-10-003-lesson-extra.pdf",
           "path": "materials/pdf-it-10-003-lesson-extra.pdf",
-          "bytes": 477689,
-          "sha256": "03255f303ec5c6c7705b4e8d50d0f1e9031a9e468ae2423d81e77e4689236b6b",
+          "bytes": 473625,
+          "sha256": "de9d0b679a7289eb94bad67a5428cf6f855ec716c4a0c0f53bd63857a05f7063",
           "pages": 10
+        },
+        {
+          "label": "Памятка и практика",
+          "caption": "Памятка и практика · PDF",
+          "filename": "pdf-it-10-003-lesson-practice.pdf",
+          "path": "materials/pdf-it-10-003-lesson-practice.pdf",
+          "bytes": 48806,
+          "sha256": "b2b9fab27f77e1dcec7362e29bb013a11065e67292db096aa6ff80cad13ca943",
+          "pages": 2
         }
       ]
     },
@@ -14346,7 +14356,8 @@
         "media/course-ed/51d753223eda4e3f48f90.js",
         "media/course-a6/dbccca627c9a327f5d28a.js",
         "lessons/files/5333ff0a823a8e56552c.bin",
-        "lessons/files/8279b7b9a5870cbab2b9.bin"
+        "lessons/files/94b07e739f444fd9801e.bin",
+        "lessons/files/b4d165f0dfe8c0c33e08.bin"
       ],
       "dimensions": [
         [
@@ -14382,7 +14393,7 @@
           1584
         ]
       ],
-      "summary": "Разберись, как пути и форматы помогают находить файлы, а права доступа и резервные копии защищают данные.",
+      "summary": "Организуй папки учебного проекта. Запиши пути к файлам в Windows и Linux, распредели права доступа и продумай резервное копирование.",
       "downloads": [
         {
           "label": "",
@@ -14398,9 +14409,18 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-10-004-lesson-extra.pdf",
           "path": "materials/pdf-it-10-004-lesson-extra.pdf",
-          "bytes": 439055,
-          "sha256": "8279b7b9a5870cbab2b91d052e04b1b0543017c119cbbace3e44291968cfd4c3",
+          "bytes": 434903,
+          "sha256": "94b07e739f444fd9801e88a8a601eec26e25c86e52420be32bbe389dc31b7282",
           "pages": 10
+        },
+        {
+          "label": "Практика",
+          "caption": "Практика · PDF",
+          "filename": "pdf-it-10-004-lesson-practice.pdf",
+          "path": "materials/pdf-it-10-004-lesson-practice.pdf",
+          "bytes": 73417,
+          "sha256": "b4d165f0dfe8c0c33e08e9170c63ff55ae5f786bfcdc1b774ed78cbdd385f819",
+          "pages": 1
         }
       ]
     },
@@ -14419,14 +14439,15 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-be/2b7e33bb75b235b19bcdd.js",
-        "media/course-30/2e76fc5a6b1b495bf5eb4.js",
-        "media/course-0e/d44f4d1703c5559eb522b.js",
-        "media/course-b9/43712e256174102979b66.js",
-        "media/course-be/afb4a7decacbdd48ed0d0.js",
-        "media/course-fb/8287d73a994cf524e0c8d.js",
-        "lessons/files/a306c8b41c2af40e079b.bin",
-        "lessons/files/477beb7b157c8f968ed9.bin"
+        "media/course-be/b8cff2e279-0-0.js",
+        "media/course-30/b8cff2e279-0-1.js",
+        "media/course-0e/b8cff2e279-1-0.js",
+        "media/course-b9/b8cff2e279-1-1.js",
+        "media/course-be/b8cff2e279-2-0.js",
+        "media/course-fb/b8cff2e279-2-1.js",
+        "lessons/files/b8cff2e27978fcf43608.bin",
+        "lessons/files/16f8780dfb13d3973696.bin",
+        "lessons/files/c2b619ed3dce1bbd4a9d.bin"
       ],
       "dimensions": [
         [
@@ -14470,15 +14491,15 @@
           1584
         ]
       ],
-      "summary": "Подбери прикладные программы для работы с текстом, таблицами, изображениями и мультимедийными материалами.",
+      "summary": "Подбери программы для проекта об энергопотреблении кабинета. Спланируй таблицу расчётов, отчёт и презентацию.",
       "downloads": [
         {
           "label": "",
           "caption": "Скачать PDF",
           "filename": "pdf-it-10-005-lesson.pdf",
           "path": "materials/pdf-it-10-005-lesson.pdf",
-          "bytes": 443294,
-          "sha256": "a306c8b41c2af40e079bc799f6f8ea9482f23d1f455874b70e170bf4442648e5",
+          "bytes": 549359,
+          "sha256": "b8cff2e27978fcf436082695c90eccfff1dfdd34ef121b97e3b7a4f3af9d1100",
           "pages": 10
         },
         {
@@ -14486,9 +14507,18 @@
           "caption": "Презентация · PDF",
           "filename": "pdf-it-10-005-lesson-extra.pdf",
           "path": "materials/pdf-it-10-005-lesson-extra.pdf",
-          "bytes": 518416,
-          "sha256": "477beb7b157c8f968ed9a80f66f5f2b62b4e16b12cdb67b93ebf3f0d58efc27b",
+          "bytes": 514372,
+          "sha256": "16f8780dfb13d39736968c1c38381dbc879efb22c960827f7daf4f4fa0e78b94",
           "pages": 10
+        },
+        {
+          "label": "Практика",
+          "caption": "Практика · PDF",
+          "filename": "pdf-it-10-005-lesson-practice.pdf",
+          "path": "materials/pdf-it-10-005-lesson-practice.pdf",
+          "bytes": 70355,
+          "sha256": "c2b619ed3dce1bbd4a9d3df41c308e0efe7e931bb418ae15d4a3d4ddf73c0a92",
+          "pages": 1
         }
       ]
     },
@@ -14507,15 +14537,15 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-5d/449b26afc22d40a18a209.js",
-        "media/course-2b/e09119ed2ec1fa3217865.js",
-        "media/course-b2/4006e492f20968c757bc5.js",
-        "media/course-cf/d5c821a124b7752f2709b.js",
-        "media/course-9a/35e6d2dd55322de1cb79d.js",
-        "media/course-5a/ac77a18a8af5f8d551c67.js",
-        "media/course-0d/fe38175b421acdcbc0bda.js",
-        "media/course-f2/79cc882e002f4169c1b7b.js",
-        "lessons/files/c15a41820f179e31b43b.bin"
+        "media/course-5d/8e4a038b92-0-0.js",
+        "media/course-2b/8e4a038b92-0-1.js",
+        "media/course-b2/8e4a038b92-1-0.js",
+        "media/course-cf/8e4a038b92-1-1.js",
+        "media/course-9a/8e4a038b92-2-0.js",
+        "media/course-5a/8e4a038b92-2-1.js",
+        "media/course-0d/8e4a038b92-3-0.js",
+        "media/course-f2/8e4a038b92-3-1.js",
+        "lessons/files/8e4a038b92c210abbcc3.bin"
       ],
       "dimensions": [
         [
@@ -14590,8 +14620,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-10-006-lesson.pdf",
           "path": "materials/pdf-it-10-006-lesson.pdf",
-          "bytes": 748508,
-          "sha256": "c15a41820f179e31b43b8f52f2341df43f6c9099826ebe804492eee1fd623651",
+          "bytes": 851390,
+          "sha256": "8e4a038b92c210abbcc39cb066295212657d366c355a6b5ad5092107f9883bee",
           "pages": 16
         }
       ]
@@ -14673,7 +14703,8 @@
         "media/course-11/18f3d738a8473f843156c.js",
         "media/course-36/2a73d077fe62903154b95.js",
         "media/course-3b/c560a36eb0d0da0a2a4b6.js",
-        "lessons/files/8b6f83c9f0c244155ad1.bin"
+        "lessons/files/8b6f83c9f0c244155ad1.bin",
+        "lessons/files/b031e511d99df8382b39.bin"
       ],
       "dimensions": [
         [
@@ -14717,7 +14748,7 @@
           1584
         ]
       ],
-      "summary": "Сопоставь два способа измерить информацию и выясни, чем объём записи отличается от уменьшения неопределённости.",
+      "summary": "Сравни содержательный и алфавитный подходы к измерению информации. Реши шесть задач о выборе, кодировании и размере сообщения.",
       "downloads": [
         {
           "label": "",
@@ -14727,13 +14758,22 @@
           "bytes": 134855,
           "sha256": "8b6f83c9f0c244155ad16cdfb63fc2e3e59a8307d63ad6a28b33058b1b57171a",
           "pages": 10
+        },
+        {
+          "label": "6 задач",
+          "caption": "6 задач · PDF",
+          "filename": "pdf-it-10-008-lesson-practice.pdf",
+          "path": "materials/pdf-it-10-008-lesson-practice.pdf",
+          "bytes": 67531,
+          "sha256": "b031e511d99df8382b39f5488e8da7857a58358806b73c40174185191a91246d",
+          "pages": 1
         }
       ]
     },
     {
       "id": "pdf-it-10-009-lesson",
-      "title": "Передача и хранение информации",
-      "topic": "Передача и хранение информации",
+      "title": "Информационные процессы. Передача и хранение информации",
+      "topic": "Информационные процессы. Передача и хранение информации",
       "grade": 10,
       "subject": "it",
       "kind": "n",
@@ -14745,11 +14785,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-12/410a86e82205eb0218f1a.js",
-        "media/course-d5/c0a915f82081d7eda201e.js",
+        "media/course-12/171c3eb394-0-0.js",
+        "media/course-d5/171c3eb394-0-1.js",
         "media/course-12/fde0df14746a9c7dc4326.js",
         "media/course-0a/65063a5adad8ebc3cc36b.js",
-        "lessons/files/8f0959f3bd8ba07673f4.bin"
+        "lessons/files/171c3eb394c6acd83355.bin"
       ],
       "dimensions": [
         [
@@ -14792,8 +14832,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-10-009-lesson.pdf",
           "path": "materials/pdf-it-10-009-lesson.pdf",
-          "bytes": 124130,
-          "sha256": "8f0959f3bd8ba07673f46492781fb79776a332fc19960515778092bb91891c61",
+          "bytes": 107844,
+          "sha256": "171c3eb394c6acd83355d8f26d1c5120332fda81d4ac97185295a21d898b3639",
           "pages": 8
         }
       ]
@@ -14813,11 +14853,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-be/8183c1556099894aa1d14.js",
-        "media/course-e8/d7f94dd974ceb7efb2ba6.js",
-        "media/course-5c/03b6399b00331c8a7fee4.js",
-        "media/course-16/f2afd4ef83b6ce4badd9d.js",
-        "lessons/files/2e24cd0f89dd3d8f3deb.bin"
+        "media/course-be/109ed8dcba-0-0.js",
+        "media/course-e8/109ed8dcba-0-1.js",
+        "media/course-5c/109ed8dcba-1-0.js",
+        "media/course-16/109ed8dcba-1-1.js",
+        "lessons/files/109ed8dcba608d274e0e.bin"
       ],
       "dimensions": [
         [
@@ -14848,8 +14888,8 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-10-010-lesson.pdf",
           "path": "materials/pdf-it-10-010-lesson.pdf",
-          "bytes": 78108,
-          "sha256": "2e24cd0f89dd3d8f3deb1f6ff03a0f8275b192db61f1a0e8917c3d252518a18a",
+          "bytes": 82248,
+          "sha256": "109ed8dcba608d274e0e5664a732717cc80ddaf21bbebff68e1b1a6d5a9a5abe",
           "pages": 5
         }
       ]
@@ -14925,11 +14965,11 @@
       "format": "tiled-html-v1",
       "textMode": false,
       "assets": [
-        "media/course-02/ee6b5605e2a644b246d8a.js",
-        "media/course-4c/81ecace3e84a4d2aa2317.js",
-        "media/course-6c/1714340045f2f00fca990.js",
-        "media/course-ad/658c2352214f551c21f96.js",
-        "lessons/files/a20f189faea945178a1a.bin"
+        "media/course-02/ce71b3b61d-0-0.js",
+        "media/course-4c/ce71b3b61d-0-1.js",
+        "media/course-6c/ce71b3b61d-1-0.js",
+        "media/course-ad/ce71b3b61d-1-1.js",
+        "lessons/files/ce71b3b61d5794ada505.bin"
       ],
       "dimensions": [
         [
@@ -14972,16 +15012,16 @@
           "caption": "Скачать PDF",
           "filename": "pdf-it-10-012-lesson.pdf",
           "path": "materials/pdf-it-10-012-lesson.pdf",
-          "bytes": 5821502,
-          "sha256": "a20f189faea945178a1a3864c11ba8d9d5f86f640c91a6c77f0cc07940e554f0",
+          "bytes": 4782082,
+          "sha256": "ce71b3b61d5794ada505973be6debcf516c4fa7ddd12611b6e9ee5ac78d08d86",
           "pages": 8
         }
       ]
     },
     {
       "id": "pdf-it-10-013-lesson",
-      "title": "Перевод чисел между системами счисления",
-      "topic": "Перевод чисел между системами счисления",
+      "title": "Перевод чисел в десятичную систему и обратно",
+      "topic": "Перевод чисел в десятичную систему и обратно",
       "grade": 10,
       "subject": "it",
       "kind": "n",
@@ -15021,7 +15061,7 @@
           1584
         ]
       ],
-      "summary": "Потренируйся переводить целые неотрицательные числа в десятичную систему и обратно с сохранением их значения.",
+      "summary": "Переведи число в десятичную систему по весам разрядов. Для обратного перевода раздели число на основание новой системы и прочитай остатки снизу вверх.",
       "downloads": [
         {
           "label": "",
@@ -15038,7 +15078,7 @@
       "id": "numbers",
       "grade": 10,
       "subject": "it",
-      "title": "Перевод чисел между системами счисления",
+      "title": "Почему 1011₂ и 11₁₀ обозначают одно число?",
       "kind": "b",
       "topic": "Как убедиться, что двоичное число 1011 и десятичное число 11 обозначают одну величину?",
       "format": "short-html",
