@@ -158,7 +158,7 @@
     }
     const filtered=eligible.filter(el=>!format||el.dataset.kind===format);
     if(!grade&&!query&&!onlySaved&&!format&&!section){
-      const picks=['white-v5','pdf-it-5-015-lesson','pdf-tech-6-029-lesson','pdf-tech-7-028-lesson','pdf-it-8-014-lesson','pdf-project-10-015-lesson','pdf-it-7-014-lesson','pdf-tech-8-014-class-a','pdf-tech-9-015-lesson','pdf-it-11-014-lesson','pdf-it-9-013-lesson','steps'];
+      const picks=['white-v5','pdf-it-7-008-lesson','pdf-tech-8-004-lesson','pdf-tech-8-007-lesson','pdf-project-10-016-lesson','pdf-it-5-015-lesson','pdf-tech-6-029-lesson','pdf-tech-7-028-lesson','pdf-it-8-014-lesson','pdf-project-10-015-lesson','pdf-it-7-014-lesson','pdf-tech-8-014-class-a','pdf-tech-9-015-lesson','pdf-it-11-014-lesson','pdf-it-9-013-lesson','steps'];
       const priority=el=>{const n=picks.indexOf(el.dataset.id);return n<0?100:n};
       filtered.sort((a,b)=>priority(a)-priority(b));
     }
@@ -263,6 +263,6 @@
 ;(()=>{
  if(document.querySelector('script[src*="assets/downloads.js"]'))return;
  const s=document.createElement('script');
- s.src=new URL('../assets/downloads.js?v=1.2.1',document.currentScript.src).href;
+ s.src=new URL('../assets/downloads.js?v=1.2.2',document.currentScript.src).href;
  document.head.append(s);
 })();

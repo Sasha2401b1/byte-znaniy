@@ -118,6 +118,6 @@ if (!document.querySelector('script[data-bz-exit-101]')) {
 ;(()=>{
  if(document.querySelector('script[src*="assets/downloads.js"]'))return;
  const s=document.createElement('script');
- s.src=new URL('../assets/downloads.js?v=1.2.1',document.currentScript.src).href;
+ s.src=new URL('../assets/downloads.js?v=1.2.2',document.currentScript.src).href;
  document.head.append(s);
 })();

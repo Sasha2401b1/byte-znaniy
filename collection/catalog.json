@@ -8233,6 +8233,73 @@
       ]
     },
     {
+      "id": "pdf-it-7-008-lesson",
+      "title": "Сервисы интернет-коммуникаций. Сетевой этикет и безопасность в Интернете",
+      "topic": "Сервисы интернет-коммуникаций. Сетевой этикет. Стратегии безопасного поведения в Интернете",
+      "grade": 7,
+      "subject": "it",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "8",
+      "order": 8,
+      "entry": "collection/pdf-it-7-008-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-6b/6b11b8cecf-0-0.js",
+        "media/course-11/6b11b8cecf-0-1.js",
+        "media/course-b8/6b11b8cecf-1-0.js",
+        "media/course-ce/6b11b8cecf-1-1.js",
+        "lessons/files/6b11b8cecf337eccc8ee.bin",
+        "lessons/files/8fcdfe3eca20a14a2ec6.bin"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ],
+      "sourceSha256": "6b11b8cecf337eccc8eed7c591b7600b7addb6c74055198cf1bef4edf11228a5",
+      "summary": "Выбери способ связи для разных задач, исправь резкое сообщение и разберись, как распознать просьбу мошенника. Рабочий лист на странице 5.",
+      "downloads": [
+        {
+          "label": "",
+          "caption": "Конспект · PDF",
+          "filename": "pdf-it-7-008-lesson.pdf",
+          "path": "materials/pdf-it-7-008-lesson.pdf",
+          "bytes": 255284,
+          "sha256": "6b11b8cecf337eccc8eed7c591b7600b7addb6c74055198cf1bef4edf11228a5",
+          "pages": 5
+        },
+        {
+          "label": "Презентация",
+          "caption": "Презентация · PDF",
+          "filename": "pdf-it-7-008-lesson-extra.pdf",
+          "path": "materials/pdf-it-7-008-lesson-extra.pdf",
+          "bytes": 451244,
+          "sha256": "8fcdfe3eca20a14a2ec6dd40b58b719cb74190ea0f46ac93d329df620ef41f69",
+          "pages": 8
+        }
+      ]
+    },
+    {
       "id": "pdf-it-7-009-lesson",
       "title": "Информация и данные",
       "topic": "Информация и данные",
@@ -11580,6 +11647,73 @@
       ]
     },
     {
+      "id": "pdf-tech-8-004-lesson",
+      "title": "Мир профессий. Групповой проект",
+      "topic": "Мир профессий. Профориентационный групповой проект «Мир профессий»",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "4",
+      "order": 4,
+      "entry": "collection/pdf-tech-8-004-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-e0/e0196cdb1a-0-0.js",
+        "media/course-19/e0196cdb1a-0-1.js",
+        "media/course-6c/e0196cdb1a-1-0.js",
+        "media/course-db/e0196cdb1a-1-1.js",
+        "lessons/files/e0196cdb1a6a3f81b975.bin",
+        "lessons/files/ed2e895130abe31156f7.bin"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ],
+      "sourceSha256": "e0196cdb1a6a3f81b975f9469aa333e950080350c91c9989dfd17e2d75a3f7d9",
+      "summary": "Узнай, кто создаёт крепёжную пластину. Распределите роли в группе, сравните две профессии и подготовьте общий лист для защиты проекта. Шаблон на странице 5.",
+      "downloads": [
+        {
+          "label": "",
+          "caption": "Конспект · PDF",
+          "filename": "pdf-tech-8-004-lesson.pdf",
+          "path": "materials/pdf-tech-8-004-lesson.pdf",
+          "bytes": 338387,
+          "sha256": "e0196cdb1a6a3f81b975f9469aa333e950080350c91c9989dfd17e2d75a3f7d9",
+          "pages": 5
+        },
+        {
+          "label": "Презентация",
+          "caption": "Презентация · PDF",
+          "filename": "pdf-tech-8-004-lesson-extra.pdf",
+          "path": "materials/pdf-tech-8-004-lesson-extra.pdf",
+          "bytes": 646539,
+          "sha256": "ed2e895130abe31156f72c01cf9862de06ab11877449f2ba9aab51c28038ceb3",
+          "pages": 8
+        }
+      ]
+    },
+    {
       "id": "pdf-tech-8-005-lesson",
       "title": "Построение трёхмерных моделей в САПР. Профессии",
       "topic": "Построение трёхмерных моделей в САПР. Профессии",
@@ -11721,6 +11855,73 @@
           "path": "materials/pdf-tech-8-006-lesson.pdf",
           "bytes": 116557,
           "sha256": "a2bcae5b667102d494468a6c0b6587436cbc78d96264fe1109d81c3bc52dbc9d",
+          "pages": 8
+        }
+      ]
+    },
+    {
+      "id": "pdf-tech-8-007-lesson",
+      "title": "Построение чертежа в САПР",
+      "topic": "Построение чертежа в САПР",
+      "grade": 8,
+      "subject": "tech",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "7",
+      "order": 7,
+      "entry": "collection/pdf-tech-8-007-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-19/19be9bf763-0-0.js",
+        "media/course-be/19be9bf763-0-1.js",
+        "media/course-9b/19be9bf763-1-0.js",
+        "media/course-f7/19be9bf763-1-1.js",
+        "lessons/files/19be9bf763cfb2624c51.bin",
+        "lessons/files/834daea4b67492a7cd56.bin"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ],
+      "sourceSha256": "19be9bf763cfb2624c51df196ddba60ab6a07e2f51e0af3c0c1318fbe3e28be3",
+      "summary": "Построй чертёж пластины с отверстием в КОМПАС-3D или на бумаге. Нанеси размеры и проверь положение центра отверстия. Задание на странице 5.",
+      "downloads": [
+        {
+          "label": "",
+          "caption": "Конспект · PDF",
+          "filename": "pdf-tech-8-007-lesson.pdf",
+          "path": "materials/pdf-tech-8-007-lesson.pdf",
+          "bytes": 233369,
+          "sha256": "19be9bf763cfb2624c51df196ddba60ab6a07e2f51e0af3c0c1318fbe3e28be3",
+          "pages": 5
+        },
+        {
+          "label": "Презентация",
+          "caption": "Презентация · PDF",
+          "filename": "pdf-tech-8-007-lesson-extra.pdf",
+          "path": "materials/pdf-tech-8-007-lesson-extra.pdf",
+          "bytes": 331138,
+          "sha256": "834daea4b67492a7cd56b58988545a64f578e1799c5daa077b836f6da77a33b9",
           "pages": 8
         }
       ]
@@ -15441,6 +15642,73 @@
       ]
     },
     {
+      "id": "pdf-project-10-016-lesson",
+      "title": "Методы исследования. Часть 2",
+      "topic": "Методы исследования",
+      "grade": 10,
+      "subject": "project",
+      "kind": "n",
+      "type": "Конспект",
+      "pages": 5,
+      "lessonNumber": "16",
+      "order": 16,
+      "entry": "collection/pdf-project-10-016-lesson.html",
+      "format": "tiled-html-v1",
+      "textMode": false,
+      "assets": [
+        "media/course-74/740984aae6-0-0.js",
+        "media/course-09/740984aae6-0-1.js",
+        "media/course-84/740984aae6-1-0.js",
+        "media/course-aa/740984aae6-1-1.js",
+        "lessons/files/740984aae69dcb084bc9.bin",
+        "lessons/files/887ccf7f9ee8c788769b.bin"
+      ],
+      "dimensions": [
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ],
+        [
+          1120,
+          1584
+        ]
+      ],
+      "sourceSha256": "740984aae69dcb084bc9f4e3b0211d600203ad70ea9372d42877ff4d2fe13bf0",
+      "summary": "Сравни время поиска файлов, отдели ошибочные попытки от верных и сформулируй вывод по данным. На странице 5 — таблица для самостоятельной работы.",
+      "downloads": [
+        {
+          "label": "",
+          "caption": "Конспект · PDF",
+          "filename": "pdf-project-10-016-lesson.pdf",
+          "path": "materials/pdf-project-10-016-lesson.pdf",
+          "bytes": 237392,
+          "sha256": "740984aae69dcb084bc9f4e3b0211d600203ad70ea9372d42877ff4d2fe13bf0",
+          "pages": 5
+        },
+        {
+          "label": "Презентация",
+          "caption": "Презентация · PDF",
+          "filename": "pdf-project-10-016-lesson-extra.pdf",
+          "path": "materials/pdf-project-10-016-lesson-extra.pdf",
+          "bytes": 378106,
+          "sha256": "887ccf7f9ee8c788769b06c3f3a314c3ace68f7c272fe5e75b06a861fd05cc42",
+          "pages": 8
+        }
+      ]
+    },
+    {
       "id": "pdf-it-11-001-lesson",
       "title": "Компьютерные сети, протоколы и адресация",
       "topic": "Компьютерные сети, протоколы и адресация",
@@ -16394,7 +16662,7 @@
   "approvedComics": [
     "white-v5"
   ],
-  "version": "1.2.1",
+  "version": "1.2.2",
   "videos": [
     {
       "id": "kompas-vilka",

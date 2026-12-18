@@ -66,11 +66,11 @@
  if(!where||document.querySelector(selector))return;
  const id=body.dataset.id||body.querySelector('article.page [data-bookmark]')?.dataset.bookmark;
  if(!id)return;
- fetch(new URL('collection/catalog.json?v=1.2.1',base)).then(r=>r.json()).then(data=>{
+ fetch(new URL('collection/catalog.json?v=1.2.2',base)).then(r=>r.json()).then(data=>{
    const entry=data.items.flatMap(x=>[x,...(x.variants||[])]).find(x=>x.id===id);
    if(!entry||entry.kind==='c'||!entry.downloads?.length)return;
    const box=document.createElement('div');box.className='lesson-downloads';
-   const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('assets/downloads.css?v=1.2.1',base);document.head.append(style);
+   const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('assets/downloads.css?v=1.2.2',base);document.head.append(style);
    const p=document.createElement('div');p.className='lesson-summary';
    p.textContent='№ '+entry.lessonNumber+' · '+entry.summary;box.append(p);
    for(const f of entry.downloads){
