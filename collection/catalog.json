@@ -10428,7 +10428,8 @@
         "media/course-f0/24192b9980a1ee1bf4b98.js",
         "media/course-f0/0a73219bf2a54dee502cf.js",
         "lessons/files/2780d54c4b4a42364045.bin",
-        "lessons/files/6bcb7f1a7bcc8e6fe863.bin"
+        "lessons/files/6bcb7f1a7bcc8e6fe863.bin",
+        "lessons/files/a37e8ba5d262126df588.bin"
       ],
       "dimensions": [
         [
@@ -10444,7 +10445,7 @@
           1584
         ]
       ],
-      "summary": "Представь число в виде суммы разрядных слагаемых и проверь, какой вклад в его значение вносит каждая цифра.",
+      "summary": "Разложи число на разрядные слагаемые. Начни с десятичной записи, затем сравни её с записью в других системах счисления.",
       "downloads": [
         {
           "label": "",
@@ -10463,6 +10464,15 @@
           "bytes": 421994,
           "sha256": "6bcb7f1a7bcc8e6fe8638593d1d66f0fe9d963d139c9b280e7136f02480a0cc9",
           "pages": 9
+        },
+        {
+          "label": "Десятичная запись · 8-Б",
+          "caption": "Десятичная запись · 8-Б · 4 стр.",
+          "filename": "pdf-it-8-002-lesson-decimal.pdf",
+          "path": "materials/pdf-it-8-002-lesson-decimal.pdf",
+          "bytes": 90933,
+          "sha256": "a37e8ba5d262126df588e0940104a25ccc8773f2b3637a572d05576cb3f8fce5",
+          "pages": 4
         }
       ]
     },
@@ -10487,7 +10497,8 @@
         "lessons/files/5df9b90dba8042423376.bin",
         "lessons/files/feace343dac912d48d8b.bin",
         "lessons/files/63ecddd275eef41409de.bin",
-        "lessons/files/0e201e5068a68c2c634f.bin"
+        "lessons/files/0e201e5068a68c2c634f.bin",
+        "lessons/files/b3d92997ee7b5e54c859.bin"
       ],
       "dimensions": [
         [
@@ -10503,7 +10514,7 @@
           1584
         ]
       ],
-      "summary": "Узнай, почему компьютеру удобно работать с нулями и единицами, и выполни арифметические действия в двоичной системе.",
+      "summary": "Научись переводить числа из одной системы счисления в другую. В сборнике «Перевод и арифметика» тебя ждут 12 заданий на перевод и 12 примеров на вычисления.",
       "downloads": [
         {
           "label": "",
@@ -10549,6 +10560,15 @@
           "bytes": 114461,
           "sha256": "0e201e5068a68c2c634f65f71cd2509ef60d26fcd8ee8d5629a5359577478cd2",
           "pages": 8
+        },
+        {
+          "label": "Перевод и арифметика",
+          "caption": "Перевод и арифметика · 6 стр.",
+          "filename": "pdf-it-8-003-lesson-workbook.pdf",
+          "path": "materials/pdf-it-8-003-lesson-workbook.pdf",
+          "bytes": 113949,
+          "sha256": "b3d92997ee7b5e54c859054ea2392b52e6f91fe45978e41db89408b4b7634822",
+          "pages": 6
         }
       ]
     },
@@ -10570,7 +10590,8 @@
         "media/course-dd/5c689fc81df870b7fa267.js",
         "media/course-1a/a6683e5c00fe7f898eff0.js",
         "lessons/files/8d59fb6cc825bae84951.bin",
-        "lessons/files/2a4dd3b7c5e72bba9d7b.bin"
+        "lessons/files/2a4dd3b7c5e72bba9d7b.bin",
+        "lessons/files/7d77db04e0bed52b657e.bin"
       ],
       "dimensions": [
         [
@@ -10586,7 +10607,7 @@
           1584
         ]
       ],
-      "summary": "Разберись, почему одна восьмеричная цифра заменяет три двоичных разряда, и потренируйся переводить числа.",
+      "summary": "Узнай, почему одной восьмеричной цифре соответствуют три бита. В подробном конспекте есть задания, разбор ошибок и ответы для самопроверки.",
       "downloads": [
         {
           "label": "",
@@ -10605,6 +10626,15 @@
           "bytes": 364953,
           "sha256": "2a4dd3b7c5e72bba9d7be2994d1b2da36fe2c4ee3a3cd02a3a1c4b36dc0ff63b",
           "pages": 9
+        },
+        {
+          "label": "Подробный конспект",
+          "caption": "Подробный конспект · 7 стр.",
+          "filename": "pdf-it-8-004-lesson-extended.pdf",
+          "path": "materials/pdf-it-8-004-lesson-extended.pdf",
+          "bytes": 219273,
+          "sha256": "7d77db04e0bed52b657e78d90e3f4fd83929edcb6e70486135aeab17f95ea051",
+          "pages": 7
         }
       ]
     },
@@ -11248,7 +11278,8 @@
         "media/course-63/8026e64f6a353a07c2e37.js",
         "media/course-7a/958aa395b1915cadd245c.js",
         "media/course-e6/37b7e8b09c8f99239dc09.js",
-        "lessons/files/38b26d97ad64a97fe312.bin"
+        "lessons/files/38b26d97ad64a97fe312.bin",
+        "lessons/files/53d2d6a8debd78b14bd9.bin"
       ],
       "dimensions": [
         [
@@ -11272,7 +11303,7 @@
           1584
         ]
       ],
-      "summary": "Проследи, как электронные элементы выполняют операции НЕ, И, ИЛИ и какие сигналы появляются на выходе.",
+      "summary": "Проследи путь сигнала через элементы И, ИЛИ и НЕ. В дополнительном конспекте разбери две схемы и придумай, как должна работать охранная сигнализация.",
       "downloads": [
         {
           "label": "",
@@ -11281,6 +11312,15 @@
           "path": "materials/pdf-it-8-011-lesson.pdf",
           "bytes": 93840,
           "sha256": "38b26d97ad64a97fe312f5f9441e85a7efbdeed3a02675ecf2b21ac43c928f8d",
+          "pages": 5
+        },
+        {
+          "label": "Микросхемы и задачи",
+          "caption": "Микросхемы и задачи · 5 стр.",
+          "filename": "pdf-it-8-011-lesson-circuits.pdf",
+          "path": "materials/pdf-it-8-011-lesson-circuits.pdf",
+          "bytes": 93154,
+          "sha256": "53d2d6a8debd78b14bd9035fdabfe3f72bf2510e6ec00e587edc30cbfb91c654",
           "pages": 5
         }
       ]
